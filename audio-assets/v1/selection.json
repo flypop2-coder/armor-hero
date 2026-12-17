@@ -1,0 +1,72 @@
+{
+  "DT": {
+    "accent": "thrusterFire_000",
+    "boom": "lowFrequency_explosion_000",
+    "rate": 0.86
+  },
+  "HX": {
+    "accent": "slime_000",
+    "boom": "explosionCrunch_002",
+    "rate": 0.94
+  },
+  "XA": {
+    "accent": "laserLarge_003",
+    "boom": "explosionCrunch_001",
+    "rate": 0.88
+  },
+  "EM": {
+    "accent": "forceField_002",
+    "boom": "lowFrequency_explosion_001",
+    "rate": 1
+  },
+  "newVoices": [
+    {
+      "key": "EM_audio_voice_0",
+      "source": "original/HX_audio_effort_0.wav",
+      "start": 0,
+      "duration": 0.85,
+      "rate": 0.94,
+      "description": "沿用项目战斗喝声，轻微降低音高；非帝皇原剧报招台词"
+    },
+    {
+      "key": "EM_audio_effort_0",
+      "source": "original/HX_audio_effort_0.wav",
+      "start": 0,
+      "duration": 0.85,
+      "rate": 0.94,
+      "description": "沿用项目战斗喝声，轻微降低音高；非帝皇原剧报招台词"
+    },
+    {
+      "key": "EM_audio_voice_1",
+      "source": "original/DT_audio_effort_1.wav",
+      "start": 0,
+      "duration": 0.85,
+      "rate": 0.94,
+      "description": "沿用项目战斗喝声，轻微降低音高；非帝皇原剧报招台词"
+    },
+    {
+      "key": "EM_audio_effort_1",
+      "source": "original/DT_audio_effort_1.wav",
+      "start": 0,
+      "duration": 0.85,
+      "rate": 0.94,
+      "description": "沿用项目战斗喝声，轻微降低音高；非帝皇原剧报招台词"
+    },
+    {
+      "key": "EM_audio_voice_3",
+      "source": "original/XA_audio_effort_2.wav",
+      "start": 0,
+      "duration": 0.85,
+      "rate": 0.94,
+      "description": "沿用项目战斗喝声，轻微降低音高；非帝皇原剧报招台词"
+    },
+    {
+      "key": "EM_audio_effort_2",
+      "source": "original/XA_audio_effort_2.wav",
+      "start": 0,
+      "duration": 0.85,
+      "rate": 0.94,
+      "description": "沿用项目战斗喝声，轻微降低音高；非帝皇原剧报招台词"
+    }
+  ]
+}

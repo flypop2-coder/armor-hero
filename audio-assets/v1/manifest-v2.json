@@ -1,0 +1,3384 @@
+{
+  "revision": "0.124.0-combat-audio",
+  "sampleRate": 44100,
+  "clips": [
+    {
+      "key": "DT_audio_swing_p1",
+      "file": "audio-assets/v1/clips-v2/DT_audio_swing_p1.wav",
+      "duration": 0.18798185941043083,
+      "peak": 0.78,
+      "rms": 0.09779516916961989,
+      "layers": [
+        {
+          "source": "synth:procedural",
+          "gain": 0.62,
+          "delay": 0.0,
+          "synthesis": "v2"
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/thrusterFire_000.ogg",
+          "gain": 0.1,
+          "rate": 1.06,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": 0.16920000000000002
+        }
+      ],
+      "sha256": "1ce8674b9bb298cac355f09239761e02ac032ba204619587193d085cc7c4a588"
+    },
+    {
+      "key": "DT_audio_swing_p2",
+      "file": "audio-assets/v1/clips-v2/DT_audio_swing_p2.wav",
+      "duration": 0.2119954648526077,
+      "peak": 0.78,
+      "rms": 0.08447723437337973,
+      "layers": [
+        {
+          "source": "synth:procedural",
+          "gain": 0.62,
+          "delay": 0.0,
+          "synthesis": "v2"
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/thrusterFire_000.ogg",
+          "gain": 0.1,
+          "rate": 1.12,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": 0.19080000000000003
+        }
+      ],
+      "sha256": "38ef42c2147b34b0ccc3ba84535b90ad2d744113ffec3a977c246a9d5ca3e712"
+    },
+    {
+      "key": "DT_audio_swing_p3",
+      "file": "audio-assets/v1/clips-v2/DT_audio_swing_p3.wav",
+      "duration": 0.23598639455782314,
+      "peak": 0.78,
+      "rms": 0.10400402868550379,
+      "layers": [
+        {
+          "source": "synth:procedural",
+          "gain": 0.62,
+          "delay": 0.0,
+          "synthesis": "v2"
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/thrusterFire_000.ogg",
+          "gain": 0.1,
+          "rate": 1.18,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": 0.2124
+        }
+      ],
+      "sha256": "f421ce2aec22153d7494ce8570172fda6ab90f7765e44ba53ecf99b3bc4e9725"
+    },
+    {
+      "key": "DT_audio_swing_p4",
+      "file": "audio-assets/v1/clips-v2/DT_audio_swing_p4.wav",
+      "duration": 0.25997732426303855,
+      "peak": 0.78,
+      "rms": 0.09015660092827796,
+      "layers": [
+        {
+          "source": "synth:procedural",
+          "gain": 0.62,
+          "delay": 0.0,
+          "synthesis": "v2"
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/thrusterFire_000.ogg",
+          "gain": 0.1,
+          "rate": 1.24,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": 0.23399999999999996
+        }
+      ],
+      "sha256": "7530390539bc8d57fa22b47339adf070ab8f05f84ef42a38a68d3898172bf440"
+    },
+    {
+      "key": "DT_audio_swing_p5",
+      "file": "audio-assets/v1/clips-v2/DT_audio_swing_p5.wav",
+      "duration": 0.28399092970521544,
+      "peak": 0.7800000000000001,
+      "rms": 0.08389137235600033,
+      "layers": [
+        {
+          "source": "synth:procedural",
+          "gain": 0.62,
+          "delay": 0.0,
+          "synthesis": "v2"
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/thrusterFire_000.ogg",
+          "gain": 0.1,
+          "rate": 1.3,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": 0.2556
+        }
+      ],
+      "sha256": "832bad4c807876eb0df7226acd4f88f2b8e6625678a0904ca417b6d8e113cba0"
+    },
+    {
+      "key": "DT_audio_swing_k1",
+      "file": "audio-assets/v1/clips-v2/DT_audio_swing_k1.wav",
+      "duration": 0.24439909297052154,
+      "peak": 0.78,
+      "rms": 0.07424711496310549,
+      "layers": [
+        {
+          "source": "synth:procedural",
+          "gain": 0.62,
+          "delay": 0.0,
+          "synthesis": "v2"
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/thrusterFire_000.ogg",
+          "gain": 0.1,
+          "rate": 1.06,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": 0.21996000000000002
+        }
+      ],
+      "sha256": "54f9e2a8629420ec75bb8e5f701e25b4ff6343eefac8d4c832ec5785b350be68"
+    },
+    {
+      "key": "DT_audio_swing_k2",
+      "file": "audio-assets/v1/clips-v2/DT_audio_swing_k2.wav",
+      "duration": 0.275578231292517,
+      "peak": 0.78,
+      "rms": 0.10403469018767404,
+      "layers": [
+        {
+          "source": "synth:procedural",
+          "gain": 0.62,
+          "delay": 0.0,
+          "synthesis": "v2"
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/thrusterFire_000.ogg",
+          "gain": 0.1,
+          "rate": 1.12,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": 0.24804
+        }
+      ],
+      "sha256": "f2da058f21fe3c18aa2568244495ef9979202858f141c489dce703611595f246"
+    },
+    {
+      "key": "DT_audio_swing_k3",
+      "file": "audio-assets/v1/clips-v2/DT_audio_swing_k3.wav",
+      "duration": 0.3067800453514739,
+      "peak": 0.78,
+      "rms": 0.10321821211156139,
+      "layers": [
+        {
+          "source": "synth:procedural",
+          "gain": 0.62,
+          "delay": 0.0,
+          "synthesis": "v2"
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/thrusterFire_000.ogg",
+          "gain": 0.1,
+          "rate": 1.18,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": 0.27612000000000003
+        }
+      ],
+      "sha256": "0226baa08e6c6b15cc0e2df5ef7bd07470425995d9de7663022d29e59511edaf"
+    },
+    {
+      "key": "DT_audio_swing_k4",
+      "file": "audio-assets/v1/clips-v2/DT_audio_swing_k4.wav",
+      "duration": 0.33798185941043085,
+      "peak": 0.78,
+      "rms": 0.10613201290145753,
+      "layers": [
+        {
+          "source": "synth:procedural",
+          "gain": 0.62,
+          "delay": 0.0,
+          "synthesis": "v2"
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/thrusterFire_000.ogg",
+          "gain": 0.1,
+          "rate": 1.24,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": 0.28
+        }
+      ],
+      "sha256": "1ae3b6ffd2d5f718ed423e8de60c9beb3385cc085e55cdffc53e653763d53cc6"
+    },
+    {
+      "key": "DT_audio_swing_k5",
+      "file": "audio-assets/v1/clips-v2/DT_audio_swing_k5.wav",
+      "duration": 0.36918367346938774,
+      "peak": 0.78,
+      "rms": 0.09371071596520975,
+      "layers": [
+        {
+          "source": "synth:procedural",
+          "gain": 0.62,
+          "delay": 0.0,
+          "synthesis": "v2"
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/thrusterFire_000.ogg",
+          "gain": 0.1,
+          "rate": 1.3,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": 0.28
+        }
+      ],
+      "sha256": "5d1c3cf819311f15102252161297a20a57ee6e344bd530416ba1846e4ba881eb"
+    },
+    {
+      "key": "DT_audio_impact",
+      "file": "audio-assets/v1/clips-v2/DT_audio_impact.wav",
+      "duration": 0.612562358276644,
+      "peak": 0.78,
+      "rms": 0.08558481714602681,
+      "layers": [
+        {
+          "source": "audio-assets/v1/sources/impact/Audio/impactSoft_heavy_000.ogg",
+          "gain": 0.78,
+          "rate": 0.86,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "audio-assets/v1/sources/impact/Audio/impactMetal_medium_000.ogg",
+          "gain": 0.62,
+          "rate": 0.86,
+          "delay": 0.006,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "synth:procedural",
+          "gain": 0.55,
+          "delay": 0.0,
+          "synthesis": "v2"
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/thrusterFire_000.ogg",
+          "gain": 0.14,
+          "rate": 1.0,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": 0.3
+        }
+      ],
+      "sha256": "641e5f878d692db236cabc7c8f1ee99d80c8b640fe3a74290c954b2f4e0200cd"
+    },
+    {
+      "key": "DT_audio_skill_impact_0",
+      "file": "audio-assets/v1/clips-v2/DT_audio_skill_impact_0.wav",
+      "duration": 1.35,
+      "peak": 0.7201920114583374,
+      "rms": 0.08932653552753272,
+      "layers": [
+        {
+          "source": "audio-assets/v1/sources/impact/Audio/impactSoft_heavy_000.ogg",
+          "gain": 0.6,
+          "rate": 0.7912,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "audio-assets/v1/sources/impact/Audio/impactMetal_medium_000.ogg",
+          "gain": 0.76,
+          "rate": 0.8083999999999999,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/lowFrequency_explosion_000.ogg",
+          "gain": 0.62,
+          "rate": 1.0,
+          "delay": 0.012,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "synth:procedural",
+          "gain": 0.5,
+          "delay": 0.0,
+          "synthesis": "v2"
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/thrusterFire_000.ogg",
+          "gain": 0.3,
+          "rate": 1.0,
+          "delay": 0.02,
+          "start": 0.0,
+          "duration": null
+        }
+      ],
+      "sha256": "1233ccc027830555af090d401d883068f42fc8e1521958d15990b611c6646b64"
+    },
+    {
+      "key": "DT_audio_impact_1",
+      "file": "audio-assets/v1/clips-v2/DT_audio_impact_1.wav",
+      "duration": 0.6617913832199547,
+      "peak": 0.78,
+      "rms": 0.07827978868322784,
+      "layers": [
+        {
+          "source": "audio-assets/v1/sources/impact/Audio/impactSoft_heavy_001.ogg",
+          "gain": 0.78,
+          "rate": 0.86,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "audio-assets/v1/sources/impact/Audio/impactMetal_medium_001.ogg",
+          "gain": 0.62,
+          "rate": 0.86,
+          "delay": 0.006,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "synth:procedural",
+          "gain": 0.55,
+          "delay": 0.0,
+          "synthesis": "v2"
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/thrusterFire_000.ogg",
+          "gain": 0.14,
+          "rate": 1.04,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": 0.3
+        }
+      ],
+      "sha256": "1f6cc268d29b47a719237f4adb034ef44eedd60c92b5e4d45fb8f1d130f02040"
+    },
+    {
+      "key": "DT_audio_skill_impact_1",
+      "file": "audio-assets/v1/clips-v2/DT_audio_skill_impact_1.wav",
+      "duration": 1.35,
+      "peak": 0.744248826843579,
+      "rms": 0.07966394630448788,
+      "layers": [
+        {
+          "source": "audio-assets/v1/sources/impact/Audio/impactSoft_heavy_001.ogg",
+          "gain": 0.6,
+          "rate": 0.7912,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "audio-assets/v1/sources/impact/Audio/impactMetal_medium_001.ogg",
+          "gain": 0.76,
+          "rate": 0.8083999999999999,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/lowFrequency_explosion_000.ogg",
+          "gain": 0.62,
+          "rate": 0.97,
+          "delay": 0.012,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "synth:procedural",
+          "gain": 0.5,
+          "delay": 0.0,
+          "synthesis": "v2"
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/thrusterFire_000.ogg",
+          "gain": 0.3,
+          "rate": 1.03,
+          "delay": 0.02,
+          "start": 0.0,
+          "duration": null
+        }
+      ],
+      "sha256": "308b98373701bac982f9743342fc75e099ceb67b8b7c75071141bc6d05c64f05"
+    },
+    {
+      "key": "DT_audio_impact_2",
+      "file": "audio-assets/v1/clips-v2/DT_audio_impact_2.wav",
+      "duration": 0.662108843537415,
+      "peak": 0.78,
+      "rms": 0.08154841524806206,
+      "layers": [
+        {
+          "source": "audio-assets/v1/sources/impact/Audio/impactSoft_heavy_002.ogg",
+          "gain": 0.78,
+          "rate": 0.86,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "audio-assets/v1/sources/impact/Audio/impactMetal_medium_002.ogg",
+          "gain": 0.62,
+          "rate": 0.86,
+          "delay": 0.006,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "synth:procedural",
+          "gain": 0.55,
+          "delay": 0.0,
+          "synthesis": "v2"
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/thrusterFire_000.ogg",
+          "gain": 0.14,
+          "rate": 1.08,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": 0.3
+        }
+      ],
+      "sha256": "ac7ddacad204cddb78e97fc895d4317b69659f91bf45b699aebf1e2ac5a9154a"
+    },
+    {
+      "key": "DT_audio_skill_impact_2",
+      "file": "audio-assets/v1/clips-v2/DT_audio_skill_impact_2.wav",
+      "duration": 1.35,
+      "peak": 0.693356303876146,
+      "rms": 0.08872049409720774,
+      "layers": [
+        {
+          "source": "audio-assets/v1/sources/impact/Audio/impactSoft_heavy_002.ogg",
+          "gain": 0.6,
+          "rate": 0.7912,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "audio-assets/v1/sources/impact/Audio/impactMetal_medium_002.ogg",
+          "gain": 0.76,
+          "rate": 0.8083999999999999,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/lowFrequency_explosion_000.ogg",
+          "gain": 0.62,
+          "rate": 0.94,
+          "delay": 0.012,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "synth:procedural",
+          "gain": 0.5,
+          "delay": 0.0,
+          "synthesis": "v2"
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/thrusterFire_000.ogg",
+          "gain": 0.3,
+          "rate": 1.06,
+          "delay": 0.02,
+          "start": 0.0,
+          "duration": null
+        }
+      ],
+      "sha256": "b55507f9670237f64f9a1a886f9f6c978c4e76459da9cfc191d9efe10eff9fab"
+    },
+    {
+      "key": "DT_audio_heavy",
+      "file": "audio-assets/v1/clips-v2/DT_audio_heavy.wav",
+      "duration": 1.1,
+      "peak": 0.609133757017867,
+      "rms": 0.13399293450927974,
+      "layers": [
+        {
+          "source": "audio-assets/v1/original/DT_audio_heavy.wav",
+          "gain": 0.62,
+          "rate": 1.0,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/lowFrequency_explosion_000.ogg",
+          "gain": 0.5,
+          "rate": 0.86,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "synth:procedural",
+          "gain": 0.55,
+          "delay": 0.0,
+          "synthesis": "v2"
+        }
+      ],
+      "sha256": "c84d8dad63582cb73eeaf9d77f76c1012df0c811c72fb8ce36b213b51bf1c603"
+    },
+    {
+      "key": "DT_audio_release_0",
+      "file": "audio-assets/v1/clips-v2/DT_audio_release_0.wav",
+      "duration": 1.8,
+      "peak": 0.7799999999999999,
+      "rms": 0.10235622612788382,
+      "layers": [
+        {
+          "source": "audio-assets/v1/original/DT_audio_release_0.wav",
+          "gain": 0.78,
+          "rate": 1.0,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/thrusterFire_000.ogg",
+          "gain": 0.0,
+          "rate": 1.0,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/thrusterFire_000.ogg",
+          "gain": 0.5,
+          "rate": 1.0,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/lowFrequency_explosion_000.ogg",
+          "gain": 0.14,
+          "rate": 0.86,
+          "delay": 0.032,
+          "start": 0.0,
+          "duration": null
+        }
+      ],
+      "sha256": "57d2080b34a32e24416241c31efabbd5f014bce2de53aa1ddcb5b719a3c84f11"
+    },
+    {
+      "key": "DT_audio_release_1",
+      "file": "audio-assets/v1/clips-v2/DT_audio_release_1.wav",
+      "duration": 1.8,
+      "peak": 0.6765135615025752,
+      "rms": 0.12462219962638434,
+      "layers": [
+        {
+          "source": "audio-assets/v1/original/DT_audio_release_1.wav",
+          "gain": 0.78,
+          "rate": 1.0,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/thrusterFire_000.ogg",
+          "gain": 0.0,
+          "rate": 1.0,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/thrusterFire_000.ogg",
+          "gain": 0.5,
+          "rate": 1.045,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/lowFrequency_explosion_000.ogg",
+          "gain": 0.28,
+          "rate": 0.86,
+          "delay": 0.032,
+          "start": 0.0,
+          "duration": null
+        }
+      ],
+      "sha256": "2d00c3001d1b56f68804b95bb9fa3fcd7e9f587f1cb0b05151c57db3009af4e3"
+    },
+    {
+      "key": "DT_audio_release_2",
+      "file": "audio-assets/v1/clips-v2/DT_audio_release_2.wav",
+      "duration": 1.8,
+      "peak": 0.7799999999999999,
+      "rms": 0.10102287713539064,
+      "layers": [
+        {
+          "source": "audio-assets/v1/original/DT_audio_release_2.wav",
+          "gain": 0.78,
+          "rate": 1.0,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/thrusterFire_000.ogg",
+          "gain": 0.0,
+          "rate": 1.0,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/thrusterFire_000.ogg",
+          "gain": 0.5,
+          "rate": 1.09,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/lowFrequency_explosion_000.ogg",
+          "gain": 0.14,
+          "rate": 0.86,
+          "delay": 0.032,
+          "start": 0.0,
+          "duration": null
+        }
+      ],
+      "sha256": "906cfa41f46b16eb53b02a53f3365acf036fcd2197cd6ee69966874a706a0788"
+    },
+    {
+      "key": "DT_audio_release_3",
+      "file": "audio-assets/v1/clips-v2/DT_audio_release_3.wav",
+      "duration": 1.8,
+      "peak": 0.78,
+      "rms": 0.11396715138947397,
+      "layers": [
+        {
+          "source": "audio-assets/v1/original/DT_audio_release_3.wav",
+          "gain": 0.78,
+          "rate": 1.0,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/thrusterFire_000.ogg",
+          "gain": 0.0,
+          "rate": 1.0,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/thrusterFire_000.ogg",
+          "gain": 0.5,
+          "rate": 1.135,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/lowFrequency_explosion_000.ogg",
+          "gain": 0.28,
+          "rate": 0.86,
+          "delay": 0.032,
+          "start": 0.0,
+          "duration": null
+        }
+      ],
+      "sha256": "df950b56d8134b888bc391ab23affbe9ea6ef47c27142e87bfa0b6c39c151650"
+    },
+    {
+      "key": "HX_audio_swing_p1",
+      "file": "audio-assets/v1/clips-v2/HX_audio_swing_p1.wav",
+      "duration": 0.1973922902494331,
+      "peak": 0.78,
+      "rms": 0.11002104658358322,
+      "layers": [
+        {
+          "source": "synth:procedural",
+          "gain": 0.62,
+          "delay": 0.0,
+          "synthesis": "v2"
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/slime_000.ogg",
+          "gain": 0.1,
+          "rate": 1.06,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": 0.17765999999999998
+        }
+      ],
+      "sha256": "706a7178957de7336cfd4e886df0eb0a31276e26dc1dd95bbe402fa7f9a26d7a"
+    },
+    {
+      "key": "HX_audio_swing_p2",
+      "file": "audio-assets/v1/clips-v2/HX_audio_swing_p2.wav",
+      "duration": 0.22258503401360544,
+      "peak": 0.78,
+      "rms": 0.0899390795529775,
+      "layers": [
+        {
+          "source": "synth:procedural",
+          "gain": 0.62,
+          "delay": 0.0,
+          "synthesis": "v2"
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/slime_000.ogg",
+          "gain": 0.1,
+          "rate": 1.12,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": 0.20034
+        }
+      ],
+      "sha256": "b0715dfee4b93503f8e6a29759db9d751ad2bdd1531f1ccff9d2eaae5d144352"
+    },
+    {
+      "key": "HX_audio_swing_p3",
+      "file": "audio-assets/v1/clips-v2/HX_audio_swing_p3.wav",
+      "duration": 0.2477777777777778,
+      "peak": 0.78,
+      "rms": 0.08849861388751538,
+      "layers": [
+        {
+          "source": "synth:procedural",
+          "gain": 0.62,
+          "delay": 0.0,
+          "synthesis": "v2"
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/slime_000.ogg",
+          "gain": 0.1,
+          "rate": 1.18,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": 0.22301999999999997
+        }
+      ],
+      "sha256": "eac31951072a62cab6c10db6708dc60b781c7b0381b88ddaa533125140de2ebe"
+    },
+    {
+      "key": "HX_audio_swing_p4",
+      "file": "audio-assets/v1/clips-v2/HX_audio_swing_p4.wav",
+      "duration": 0.2729931972789116,
+      "peak": 0.78,
+      "rms": 0.11051393401701412,
+      "layers": [
+        {
+          "source": "synth:procedural",
+          "gain": 0.62,
+          "delay": 0.0,
+          "synthesis": "v2"
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/slime_000.ogg",
+          "gain": 0.1,
+          "rate": 1.24,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": 0.24569999999999997
+        }
+      ],
+      "sha256": "f1ed29630518d9364db2beab226ac688900e70f1e80c88e33d35171e510c0a5e"
+    },
+    {
+      "key": "HX_audio_swing_p5",
+      "file": "audio-assets/v1/clips-v2/HX_audio_swing_p5.wav",
+      "duration": 0.2981859410430839,
+      "peak": 0.78,
+      "rms": 0.10562129239763228,
+      "layers": [
+        {
+          "source": "synth:procedural",
+          "gain": 0.62,
+          "delay": 0.0,
+          "synthesis": "v2"
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/slime_000.ogg",
+          "gain": 0.1,
+          "rate": 1.3,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": 0.26837999999999995
+        }
+      ],
+      "sha256": "d2960b220e57b039cf58cb844a973efd9403ec7b23523de0635fdd4617012192"
+    },
+    {
+      "key": "HX_audio_swing_k1",
+      "file": "audio-assets/v1/clips-v2/HX_audio_swing_k1.wav",
+      "duration": 0.25378684807256235,
+      "peak": 0.78,
+      "rms": 0.10432359091629877,
+      "layers": [
+        {
+          "source": "synth:procedural",
+          "gain": 0.62,
+          "delay": 0.0,
+          "synthesis": "v2"
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/slime_000.ogg",
+          "gain": 0.1,
+          "rate": 1.06,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": 0.22842000000000004
+        }
+      ],
+      "sha256": "4cefa7a37dd77bbce639b2793e350efe62a24e3e36e99a491c4c3a924916c44e"
+    },
+    {
+      "key": "HX_audio_swing_k2",
+      "file": "audio-assets/v1/clips-v2/HX_audio_swing_k2.wav",
+      "duration": 0.2861904761904762,
+      "peak": 0.7319553453871162,
+      "rms": 0.11397269809726844,
+      "layers": [
+        {
+          "source": "synth:procedural",
+          "gain": 0.62,
+          "delay": 0.0,
+          "synthesis": "v2"
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/slime_000.ogg",
+          "gain": 0.1,
+          "rate": 1.12,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": 0.25758000000000003
+        }
+      ],
+      "sha256": "4c59a849fe02126c3692956a7e66cb01557f0f8ad2e68a3137e921a9c56885aa"
+    },
+    {
+      "key": "HX_audio_swing_k3",
+      "file": "audio-assets/v1/clips-v2/HX_audio_swing_k3.wav",
+      "duration": 0.31859410430839,
+      "peak": 0.78,
+      "rms": 0.10835198328620292,
+      "layers": [
+        {
+          "source": "synth:procedural",
+          "gain": 0.62,
+          "delay": 0.0,
+          "synthesis": "v2"
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/slime_000.ogg",
+          "gain": 0.1,
+          "rate": 1.18,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": 0.28
+        }
+      ],
+      "sha256": "859e1278cf1602da20834805b4ccfec614b08e4deca92b8d88e328fb2dedb0b1"
+    },
+    {
+      "key": "HX_audio_swing_k4",
+      "file": "audio-assets/v1/clips-v2/HX_audio_swing_k4.wav",
+      "duration": 0.35099773242630383,
+      "peak": 0.7800000000000001,
+      "rms": 0.09548463533407749,
+      "layers": [
+        {
+          "source": "synth:procedural",
+          "gain": 0.62,
+          "delay": 0.0,
+          "synthesis": "v2"
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/slime_000.ogg",
+          "gain": 0.1,
+          "rate": 1.24,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": 0.28
+        }
+      ],
+      "sha256": "733343464cc8b7d0e1cfddd98e392211c5ab7ff032a44a8fcf29566017287498"
+    },
+    {
+      "key": "HX_audio_swing_k5",
+      "file": "audio-assets/v1/clips-v2/HX_audio_swing_k5.wav",
+      "duration": 0.38337868480725623,
+      "peak": 0.78,
+      "rms": 0.11017712828995128,
+      "layers": [
+        {
+          "source": "synth:procedural",
+          "gain": 0.62,
+          "delay": 0.0,
+          "synthesis": "v2"
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/slime_000.ogg",
+          "gain": 0.1,
+          "rate": 1.3,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": 0.28
+        }
+      ],
+      "sha256": "106f4c873ee372825c82d1809df4716b0592a6e9c3494c10dcbba2930906dec5"
+    },
+    {
+      "key": "HX_audio_impact",
+      "file": "audio-assets/v1/clips-v2/HX_audio_impact.wav",
+      "duration": 0.5604308390022675,
+      "peak": 0.7800000000000001,
+      "rms": 0.09617162438308952,
+      "layers": [
+        {
+          "source": "audio-assets/v1/sources/impact/Audio/impactSoft_heavy_000.ogg",
+          "gain": 0.78,
+          "rate": 0.94,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "audio-assets/v1/sources/impact/Audio/impactMetal_medium_000.ogg",
+          "gain": 0.62,
+          "rate": 0.94,
+          "delay": 0.006,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "synth:procedural",
+          "gain": 0.55,
+          "delay": 0.0,
+          "synthesis": "v2"
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/slime_000.ogg",
+          "gain": 0.14,
+          "rate": 1.0,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": 0.3
+        }
+      ],
+      "sha256": "cdc336621c8113ce7080bdc40f071b09bdc0a9fac92f5692ca026211ca664cb9"
+    },
+    {
+      "key": "HX_audio_skill_impact_0",
+      "file": "audio-assets/v1/clips-v2/HX_audio_skill_impact_0.wav",
+      "duration": 1.2677551020408164,
+      "peak": 0.78,
+      "rms": 0.06164081912730002,
+      "layers": [
+        {
+          "source": "audio-assets/v1/sources/impact/Audio/impactSoft_heavy_000.ogg",
+          "gain": 0.6,
+          "rate": 0.8648,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "audio-assets/v1/sources/impact/Audio/impactMetal_medium_000.ogg",
+          "gain": 0.76,
+          "rate": 0.8835999999999999,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/explosionCrunch_002.ogg",
+          "gain": 0.62,
+          "rate": 1.0,
+          "delay": 0.012,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "synth:procedural",
+          "gain": 0.5,
+          "delay": 0.0,
+          "synthesis": "v2"
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/slime_000.ogg",
+          "gain": 0.3,
+          "rate": 1.0,
+          "delay": 0.02,
+          "start": 0.0,
+          "duration": null
+        }
+      ],
+      "sha256": "36e0c051804a7f4671d5921757fa8b5faf4e05c453053723ca1c2d3d43f7d78b"
+    },
+    {
+      "key": "HX_audio_impact_1",
+      "file": "audio-assets/v1/clips-v2/HX_audio_impact_1.wav",
+      "duration": 0.6054875283446712,
+      "peak": 0.78,
+      "rms": 0.08172888744708041,
+      "layers": [
+        {
+          "source": "audio-assets/v1/sources/impact/Audio/impactSoft_heavy_001.ogg",
+          "gain": 0.78,
+          "rate": 0.94,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "audio-assets/v1/sources/impact/Audio/impactMetal_medium_001.ogg",
+          "gain": 0.62,
+          "rate": 0.94,
+          "delay": 0.006,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "synth:procedural",
+          "gain": 0.55,
+          "delay": 0.0,
+          "synthesis": "v2"
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/slime_000.ogg",
+          "gain": 0.14,
+          "rate": 1.04,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": 0.3
+        }
+      ],
+      "sha256": "28c80e67db4138d2c77cddf24848ce88c34c667ed7037b1c194d7e507494cfb1"
+    },
+    {
+      "key": "HX_audio_skill_impact_1",
+      "file": "audio-assets/v1/clips-v2/HX_audio_skill_impact_1.wav",
+      "duration": 1.3065986394557823,
+      "peak": 0.78,
+      "rms": 0.06713373629225484,
+      "layers": [
+        {
+          "source": "audio-assets/v1/sources/impact/Audio/impactSoft_heavy_001.ogg",
+          "gain": 0.6,
+          "rate": 0.8648,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "audio-assets/v1/sources/impact/Audio/impactMetal_medium_001.ogg",
+          "gain": 0.76,
+          "rate": 0.8835999999999999,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/explosionCrunch_002.ogg",
+          "gain": 0.62,
+          "rate": 0.97,
+          "delay": 0.012,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "synth:procedural",
+          "gain": 0.5,
+          "delay": 0.0,
+          "synthesis": "v2"
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/slime_000.ogg",
+          "gain": 0.3,
+          "rate": 1.03,
+          "delay": 0.02,
+          "start": 0.0,
+          "duration": null
+        }
+      ],
+      "sha256": "3c00920df449a411bb3cad7c3b3d049acd084774a2247e3bb980eb79762e0727"
+    },
+    {
+      "key": "HX_audio_impact_2",
+      "file": "audio-assets/v1/clips-v2/HX_audio_impact_2.wav",
+      "duration": 0.6057596371882086,
+      "peak": 0.78,
+      "rms": 0.07867041195420792,
+      "layers": [
+        {
+          "source": "audio-assets/v1/sources/impact/Audio/impactSoft_heavy_002.ogg",
+          "gain": 0.78,
+          "rate": 0.94,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "audio-assets/v1/sources/impact/Audio/impactMetal_medium_002.ogg",
+          "gain": 0.62,
+          "rate": 0.94,
+          "delay": 0.006,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "synth:procedural",
+          "gain": 0.55,
+          "delay": 0.0,
+          "synthesis": "v2"
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/slime_000.ogg",
+          "gain": 0.14,
+          "rate": 1.08,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": 0.3
+        }
+      ],
+      "sha256": "d53edc658cfae5867f80eaa1f398f1edd6eac3e389a283da76f3d25a3a55f6ce"
+    },
+    {
+      "key": "HX_audio_skill_impact_2",
+      "file": "audio-assets/v1/clips-v2/HX_audio_skill_impact_2.wav",
+      "duration": 1.3479138321995465,
+      "peak": 0.78,
+      "rms": 0.06985377167363224,
+      "layers": [
+        {
+          "source": "audio-assets/v1/sources/impact/Audio/impactSoft_heavy_002.ogg",
+          "gain": 0.6,
+          "rate": 0.8648,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "audio-assets/v1/sources/impact/Audio/impactMetal_medium_002.ogg",
+          "gain": 0.76,
+          "rate": 0.8835999999999999,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/explosionCrunch_002.ogg",
+          "gain": 0.62,
+          "rate": 0.94,
+          "delay": 0.012,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "synth:procedural",
+          "gain": 0.5,
+          "delay": 0.0,
+          "synthesis": "v2"
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/slime_000.ogg",
+          "gain": 0.3,
+          "rate": 1.06,
+          "delay": 0.02,
+          "start": 0.0,
+          "duration": null
+        }
+      ],
+      "sha256": "6e4fa17491d285d92426bd2e12c2690546544171f561094f12416b57197774d5"
+    },
+    {
+      "key": "HX_audio_heavy",
+      "file": "audio-assets/v1/clips-v2/HX_audio_heavy.wav",
+      "duration": 1.1,
+      "peak": 0.6659065322951618,
+      "rms": 0.11180965784683966,
+      "layers": [
+        {
+          "source": "audio-assets/v1/original/HX_audio_heavy.wav",
+          "gain": 0.62,
+          "rate": 1.0,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/explosionCrunch_002.ogg",
+          "gain": 0.5,
+          "rate": 0.94,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "synth:procedural",
+          "gain": 0.55,
+          "delay": 0.0,
+          "synthesis": "v2"
+        }
+      ],
+      "sha256": "a2e19b1bbcede407c748c50215ecbd937a790a6692a5f69504b684e60490b289"
+    },
+    {
+      "key": "HX_audio_release_0",
+      "file": "audio-assets/v1/clips-v2/HX_audio_release_0.wav",
+      "duration": 1.3855555555555557,
+      "peak": 0.78,
+      "rms": 0.07188459682947615,
+      "layers": [
+        {
+          "source": "audio-assets/v1/original/HX_audio_release_0.wav",
+          "gain": 0.78,
+          "rate": 1.0,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/slime_000.ogg",
+          "gain": 0.0,
+          "rate": 1.0,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/slime_000.ogg",
+          "gain": 0.5,
+          "rate": 1.0,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/explosionCrunch_002.ogg",
+          "gain": 0.14,
+          "rate": 0.94,
+          "delay": 0.032,
+          "start": 0.0,
+          "duration": null
+        }
+      ],
+      "sha256": "13af5397f429ae43ae1691976a6e29d0c44258541920e4ceee6e81d1e577a90e"
+    },
+    {
+      "key": "HX_audio_release_1",
+      "file": "audio-assets/v1/clips-v2/HX_audio_release_1.wav",
+      "duration": 1.3679138321995465,
+      "peak": 0.5277178315186982,
+      "rms": 0.12499988652103565,
+      "layers": [
+        {
+          "source": "audio-assets/v1/original/HX_audio_release_1.wav",
+          "gain": 0.78,
+          "rate": 1.0,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/slime_000.ogg",
+          "gain": 0.0,
+          "rate": 1.0,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/slime_000.ogg",
+          "gain": 0.5,
+          "rate": 1.045,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/explosionCrunch_002.ogg",
+          "gain": 0.28,
+          "rate": 0.94,
+          "delay": 0.032,
+          "start": 0.0,
+          "duration": null
+        }
+      ],
+      "sha256": "cf01e969dfd878e5cff37040198c28f0f639dbee164fc8234961ff778d92e459"
+    },
+    {
+      "key": "HX_audio_release_2",
+      "file": "audio-assets/v1/clips-v2/HX_audio_release_2.wav",
+      "duration": 1.3570748299319728,
+      "peak": 0.78,
+      "rms": 0.09785232319072679,
+      "layers": [
+        {
+          "source": "audio-assets/v1/original/HX_audio_release_2.wav",
+          "gain": 0.78,
+          "rate": 1.0,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/slime_000.ogg",
+          "gain": 0.0,
+          "rate": 1.0,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/slime_000.ogg",
+          "gain": 0.5,
+          "rate": 1.09,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/explosionCrunch_002.ogg",
+          "gain": 0.14,
+          "rate": 0.94,
+          "delay": 0.032,
+          "start": 0.0,
+          "duration": null
+        }
+      ],
+      "sha256": "76695cdb6b7b78c6c0579739c47ec5e11a594ea727538b7526863b43c4c09d6b"
+    },
+    {
+      "key": "HX_audio_release_3",
+      "file": "audio-assets/v1/clips-v2/HX_audio_release_3.wav",
+      "duration": 1.5189795918367346,
+      "peak": 0.6618432550927773,
+      "rms": 0.12499958478142549,
+      "layers": [
+        {
+          "source": "audio-assets/v1/original/HX_audio_release_3.wav",
+          "gain": 0.78,
+          "rate": 1.0,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/slime_000.ogg",
+          "gain": 0.0,
+          "rate": 1.0,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/slime_000.ogg",
+          "gain": 0.5,
+          "rate": 1.135,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/explosionCrunch_002.ogg",
+          "gain": 0.28,
+          "rate": 0.94,
+          "delay": 0.032,
+          "start": 0.0,
+          "duration": null
+        }
+      ],
+      "sha256": "905bb1992edccd544edb8c21abe59b2ebc96fa9203c27a19640acb5824460418"
+    },
+    {
+      "key": "XA_audio_swing_p1",
+      "file": "audio-assets/v1/clips-v2/XA_audio_swing_p1.wav",
+      "duration": 0.1973922902494331,
+      "peak": 0.78,
+      "rms": 0.10181700720891598,
+      "layers": [
+        {
+          "source": "synth:procedural",
+          "gain": 0.62,
+          "delay": 0.0,
+          "synthesis": "v2"
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/laserLarge_003.ogg",
+          "gain": 0.1,
+          "rate": 1.06,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": 0.17765999999999998
+        }
+      ],
+      "sha256": "01e7be10958e103956f2aa7f0cba2469463f5a53767179c636ae4bcdff3146e3"
+    },
+    {
+      "key": "XA_audio_swing_p2",
+      "file": "audio-assets/v1/clips-v2/XA_audio_swing_p2.wav",
+      "duration": 0.22258503401360544,
+      "peak": 0.78,
+      "rms": 0.09185482720927916,
+      "layers": [
+        {
+          "source": "synth:procedural",
+          "gain": 0.62,
+          "delay": 0.0,
+          "synthesis": "v2"
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/laserLarge_003.ogg",
+          "gain": 0.1,
+          "rate": 1.12,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": 0.20034
+        }
+      ],
+      "sha256": "f6a9cd287769a596f7f6dedb9a7d0f10ef286a7093d6a86ddef48a1852eaa32a"
+    },
+    {
+      "key": "XA_audio_swing_p3",
+      "file": "audio-assets/v1/clips-v2/XA_audio_swing_p3.wav",
+      "duration": 0.2477777777777778,
+      "peak": 0.78,
+      "rms": 0.10371800075251357,
+      "layers": [
+        {
+          "source": "synth:procedural",
+          "gain": 0.62,
+          "delay": 0.0,
+          "synthesis": "v2"
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/laserLarge_003.ogg",
+          "gain": 0.1,
+          "rate": 1.18,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": 0.22301999999999997
+        }
+      ],
+      "sha256": "91754d14fbc76f153541510996d79449b5820122aeb957473dce5830eaa7f01d"
+    },
+    {
+      "key": "XA_audio_swing_p4",
+      "file": "audio-assets/v1/clips-v2/XA_audio_swing_p4.wav",
+      "duration": 0.2729931972789116,
+      "peak": 0.78,
+      "rms": 0.10661375917865044,
+      "layers": [
+        {
+          "source": "synth:procedural",
+          "gain": 0.62,
+          "delay": 0.0,
+          "synthesis": "v2"
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/laserLarge_003.ogg",
+          "gain": 0.1,
+          "rate": 1.24,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": 0.24569999999999997
+        }
+      ],
+      "sha256": "c9911a6bb41acdee7fffc5147bf24a287cbe236150f5f06de58ea87d97085446"
+    },
+    {
+      "key": "XA_audio_swing_p5",
+      "file": "audio-assets/v1/clips-v2/XA_audio_swing_p5.wav",
+      "duration": 0.2981859410430839,
+      "peak": 0.78,
+      "rms": 0.0882733565389258,
+      "layers": [
+        {
+          "source": "synth:procedural",
+          "gain": 0.62,
+          "delay": 0.0,
+          "synthesis": "v2"
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/laserLarge_003.ogg",
+          "gain": 0.1,
+          "rate": 1.3,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": 0.26837999999999995
+        }
+      ],
+      "sha256": "bcae1b7b19d9636dad02b672650f27caf2ba164055a375b9f4b8d793c117d4b5"
+    },
+    {
+      "key": "XA_audio_swing_k1",
+      "file": "audio-assets/v1/clips-v2/XA_audio_swing_k1.wav",
+      "duration": 0.25378684807256235,
+      "peak": 0.78,
+      "rms": 0.0890075271645516,
+      "layers": [
+        {
+          "source": "synth:procedural",
+          "gain": 0.62,
+          "delay": 0.0,
+          "synthesis": "v2"
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/laserLarge_003.ogg",
+          "gain": 0.1,
+          "rate": 1.06,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": 0.22842000000000004
+        }
+      ],
+      "sha256": "c8abd9f95a6d4ad590e489383839c0924f46977a6996f98a20b0b501bfd873a7"
+    },
+    {
+      "key": "XA_audio_swing_k2",
+      "file": "audio-assets/v1/clips-v2/XA_audio_swing_k2.wav",
+      "duration": 0.2861904761904762,
+      "peak": 0.78,
+      "rms": 0.09890987117884181,
+      "layers": [
+        {
+          "source": "synth:procedural",
+          "gain": 0.62,
+          "delay": 0.0,
+          "synthesis": "v2"
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/laserLarge_003.ogg",
+          "gain": 0.1,
+          "rate": 1.12,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": 0.25758000000000003
+        }
+      ],
+      "sha256": "13dc1bba22f5eceeb7eff025da894b24bc4811791670c93db77d38c46ab05ec0"
+    },
+    {
+      "key": "XA_audio_swing_k3",
+      "file": "audio-assets/v1/clips-v2/XA_audio_swing_k3.wav",
+      "duration": 0.31859410430839,
+      "peak": 0.7800000000000001,
+      "rms": 0.07647166912629809,
+      "layers": [
+        {
+          "source": "synth:procedural",
+          "gain": 0.62,
+          "delay": 0.0,
+          "synthesis": "v2"
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/laserLarge_003.ogg",
+          "gain": 0.1,
+          "rate": 1.18,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": 0.28
+        }
+      ],
+      "sha256": "c3610a03f7fd8b67a663b420127a9e75260838dcf6f87085f1b8c537d91d2225"
+    },
+    {
+      "key": "XA_audio_swing_k4",
+      "file": "audio-assets/v1/clips-v2/XA_audio_swing_k4.wav",
+      "duration": 0.35099773242630383,
+      "peak": 0.78,
+      "rms": 0.07542631683088444,
+      "layers": [
+        {
+          "source": "synth:procedural",
+          "gain": 0.62,
+          "delay": 0.0,
+          "synthesis": "v2"
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/laserLarge_003.ogg",
+          "gain": 0.1,
+          "rate": 1.24,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": 0.28
+        }
+      ],
+      "sha256": "6cd7b452824a0d238de457e8c495a1f72a2bb57787806f6e5436e21e5115e10c"
+    },
+    {
+      "key": "XA_audio_swing_k5",
+      "file": "audio-assets/v1/clips-v2/XA_audio_swing_k5.wav",
+      "duration": 0.38337868480725623,
+      "peak": 0.78,
+      "rms": 0.0991206664704751,
+      "layers": [
+        {
+          "source": "synth:procedural",
+          "gain": 0.62,
+          "delay": 0.0,
+          "synthesis": "v2"
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/laserLarge_003.ogg",
+          "gain": 0.1,
+          "rate": 1.3,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": 0.28
+        }
+      ],
+      "sha256": "9e26d02c52a4b5d0650a82a7344a0e66f7a0f2163c70789b2dd5a59b32bddfe2"
+    },
+    {
+      "key": "XA_audio_impact",
+      "file": "audio-assets/v1/clips-v2/XA_audio_impact.wav",
+      "duration": 0.5986394557823129,
+      "peak": 0.5658167594027869,
+      "rms": 0.07292665098554597,
+      "layers": [
+        {
+          "source": "audio-assets/v1/sources/impact/Audio/impactSoft_heavy_000.ogg",
+          "gain": 0.78,
+          "rate": 0.88,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "audio-assets/v1/sources/impact/Audio/impactMetal_heavy_000.ogg",
+          "gain": 0.62,
+          "rate": 0.88,
+          "delay": 0.006,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "synth:procedural",
+          "gain": 0.55,
+          "delay": 0.0,
+          "synthesis": "v2"
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/laserLarge_003.ogg",
+          "gain": 0.14,
+          "rate": 1.0,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": 0.3
+        }
+      ],
+      "sha256": "c10c9e2a88bcb93db5622d414fe137c75143c117600d489d4fa7fa7de411521c"
+    },
+    {
+      "key": "XA_audio_skill_impact_0",
+      "file": "audio-assets/v1/clips-v2/XA_audio_skill_impact_0.wav",
+      "duration": 1.35,
+      "peak": 0.4913357406304016,
+      "rms": 0.06984435465073194,
+      "layers": [
+        {
+          "source": "audio-assets/v1/sources/impact/Audio/impactSoft_heavy_000.ogg",
+          "gain": 0.6,
+          "rate": 0.8096,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "audio-assets/v1/sources/impact/Audio/impactMetal_heavy_000.ogg",
+          "gain": 0.76,
+          "rate": 0.8271999999999999,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/explosionCrunch_001.ogg",
+          "gain": 0.62,
+          "rate": 1.0,
+          "delay": 0.012,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "synth:procedural",
+          "gain": 0.5,
+          "delay": 0.0,
+          "synthesis": "v2"
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/laserLarge_003.ogg",
+          "gain": 0.3,
+          "rate": 1.0,
+          "delay": 0.02,
+          "start": 0.0,
+          "duration": null
+        }
+      ],
+      "sha256": "d48da7a5fed921f2435b3c29b11b8fb6a9a8ef977f0d0dd6ecac55cc8b216cd0"
+    },
+    {
+      "key": "XA_audio_impact_1",
+      "file": "audio-assets/v1/clips-v2/XA_audio_impact_1.wav",
+      "duration": 0.6467573696145125,
+      "peak": 0.5952574881055543,
+      "rms": 0.07319682359205643,
+      "layers": [
+        {
+          "source": "audio-assets/v1/sources/impact/Audio/impactSoft_heavy_001.ogg",
+          "gain": 0.78,
+          "rate": 0.88,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "audio-assets/v1/sources/impact/Audio/impactMetal_heavy_001.ogg",
+          "gain": 0.62,
+          "rate": 0.88,
+          "delay": 0.006,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "synth:procedural",
+          "gain": 0.55,
+          "delay": 0.0,
+          "synthesis": "v2"
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/laserLarge_003.ogg",
+          "gain": 0.14,
+          "rate": 1.04,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": 0.3
+        }
+      ],
+      "sha256": "21689f7bb9f8a1ab354d5fe7cd0a6e23e5025f0ea82e1dc11f23efe370ff7a1f"
+    },
+    {
+      "key": "XA_audio_skill_impact_1",
+      "file": "audio-assets/v1/clips-v2/XA_audio_skill_impact_1.wav",
+      "duration": 1.35,
+      "peak": 0.49681324500785057,
+      "rms": 0.07164611096127727,
+      "layers": [
+        {
+          "source": "audio-assets/v1/sources/impact/Audio/impactSoft_heavy_001.ogg",
+          "gain": 0.6,
+          "rate": 0.8096,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "audio-assets/v1/sources/impact/Audio/impactMetal_heavy_001.ogg",
+          "gain": 0.76,
+          "rate": 0.8271999999999999,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/explosionCrunch_001.ogg",
+          "gain": 0.62,
+          "rate": 0.97,
+          "delay": 0.012,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "synth:procedural",
+          "gain": 0.5,
+          "delay": 0.0,
+          "synthesis": "v2"
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/laserLarge_003.ogg",
+          "gain": 0.3,
+          "rate": 1.03,
+          "delay": 0.02,
+          "start": 0.0,
+          "duration": null
+        }
+      ],
+      "sha256": "827d65c4a6f666593458be9229c7c777d30817e04e1ec9d398b85995f2bcb401"
+    },
+    {
+      "key": "XA_audio_impact_2",
+      "file": "audio-assets/v1/clips-v2/XA_audio_impact_2.wav",
+      "duration": 0.6470748299319727,
+      "peak": 0.6747833947118916,
+      "rms": 0.08772052681254938,
+      "layers": [
+        {
+          "source": "audio-assets/v1/sources/impact/Audio/impactSoft_heavy_002.ogg",
+          "gain": 0.78,
+          "rate": 0.88,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "audio-assets/v1/sources/impact/Audio/impactMetal_heavy_002.ogg",
+          "gain": 0.62,
+          "rate": 0.88,
+          "delay": 0.006,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "synth:procedural",
+          "gain": 0.55,
+          "delay": 0.0,
+          "synthesis": "v2"
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/laserLarge_003.ogg",
+          "gain": 0.14,
+          "rate": 1.08,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": 0.3
+        }
+      ],
+      "sha256": "d04dc2ab3c40626ebcbba10bedbd5b6d3001b255e249b490f6760ae8d8bba72e"
+    },
+    {
+      "key": "XA_audio_skill_impact_2",
+      "file": "audio-assets/v1/clips-v2/XA_audio_skill_impact_2.wav",
+      "duration": 1.35,
+      "peak": 0.5709741900807203,
+      "rms": 0.07231684321251208,
+      "layers": [
+        {
+          "source": "audio-assets/v1/sources/impact/Audio/impactSoft_heavy_002.ogg",
+          "gain": 0.6,
+          "rate": 0.8096,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "audio-assets/v1/sources/impact/Audio/impactMetal_heavy_002.ogg",
+          "gain": 0.76,
+          "rate": 0.8271999999999999,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/explosionCrunch_001.ogg",
+          "gain": 0.62,
+          "rate": 0.94,
+          "delay": 0.012,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "synth:procedural",
+          "gain": 0.5,
+          "delay": 0.0,
+          "synthesis": "v2"
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/laserLarge_003.ogg",
+          "gain": 0.3,
+          "rate": 1.06,
+          "delay": 0.02,
+          "start": 0.0,
+          "duration": null
+        }
+      ],
+      "sha256": "fd410a870aa45c58840619377e0efe75eb614d8a7518064a42ab0b92c05d6511"
+    },
+    {
+      "key": "XA_audio_heavy",
+      "file": "audio-assets/v1/clips-v2/XA_audio_heavy.wav",
+      "duration": 1.1,
+      "peak": 0.5946854986218219,
+      "rms": 0.13277383168231713,
+      "layers": [
+        {
+          "source": "audio-assets/v1/original/XA_audio_heavy.wav",
+          "gain": 0.62,
+          "rate": 1.0,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/explosionCrunch_001.ogg",
+          "gain": 0.5,
+          "rate": 0.88,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "synth:procedural",
+          "gain": 0.55,
+          "delay": 0.0,
+          "synthesis": "v2"
+        }
+      ],
+      "sha256": "014013bc637585ba7cd671ffd5e80d6f0b30ebfe3486fe4f693c5fb1c081f22e"
+    },
+    {
+      "key": "XA_audio_release_0",
+      "file": "audio-assets/v1/clips-v2/XA_audio_release_0.wav",
+      "duration": 1.5738095238095238,
+      "peak": 0.78,
+      "rms": 0.09676699835711615,
+      "layers": [
+        {
+          "source": "audio-assets/v1/original/XA_audio_release_0.wav",
+          "gain": 0.78,
+          "rate": 1.0,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/laserLarge_003.ogg",
+          "gain": 0.0,
+          "rate": 1.0,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/laserLarge_003.ogg",
+          "gain": 0.5,
+          "rate": 1.0,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/explosionCrunch_001.ogg",
+          "gain": 0.14,
+          "rate": 0.88,
+          "delay": 0.032,
+          "start": 0.0,
+          "duration": null
+        }
+      ],
+      "sha256": "3d921b799c571f2edc6360ab386a2b7a07589a35733f25d83bdaeaf0cc9996df"
+    },
+    {
+      "key": "XA_audio_release_1",
+      "file": "audio-assets/v1/clips-v2/XA_audio_release_1.wav",
+      "duration": 1.5738095238095238,
+      "peak": 0.5847967765441684,
+      "rms": 0.1244318857731239,
+      "layers": [
+        {
+          "source": "audio-assets/v1/original/XA_audio_release_1.wav",
+          "gain": 0.78,
+          "rate": 1.0,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/laserLarge_003.ogg",
+          "gain": 0.0,
+          "rate": 1.0,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/laserLarge_003.ogg",
+          "gain": 0.5,
+          "rate": 1.045,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/explosionCrunch_001.ogg",
+          "gain": 0.28,
+          "rate": 0.88,
+          "delay": 0.032,
+          "start": 0.0,
+          "duration": null
+        }
+      ],
+      "sha256": "21e71084d0f73af0d5cfd8881f69e509d1342e60d48b88fc218fce81332ce1fd"
+    },
+    {
+      "key": "XA_audio_release_2",
+      "file": "audio-assets/v1/clips-v2/XA_audio_release_2.wav",
+      "duration": 1.5738095238095238,
+      "peak": 0.78,
+      "rms": 0.11962649600964377,
+      "layers": [
+        {
+          "source": "audio-assets/v1/original/XA_audio_release_2.wav",
+          "gain": 0.78,
+          "rate": 1.0,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/laserLarge_003.ogg",
+          "gain": 0.0,
+          "rate": 1.0,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/laserLarge_003.ogg",
+          "gain": 0.5,
+          "rate": 1.09,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/explosionCrunch_001.ogg",
+          "gain": 0.14,
+          "rate": 0.88,
+          "delay": 0.032,
+          "start": 0.0,
+          "duration": null
+        }
+      ],
+      "sha256": "dd54a856a8eef0647d5dab414db7a690ee68e2f9c5d010624eca6c450bf0e97b"
+    },
+    {
+      "key": "XA_audio_release_3",
+      "file": "audio-assets/v1/clips-v2/XA_audio_release_3.wav",
+      "duration": 1.5738095238095238,
+      "peak": 0.5619465320785811,
+      "rms": 0.12430980503265174,
+      "layers": [
+        {
+          "source": "audio-assets/v1/original/XA_audio_release_3.wav",
+          "gain": 0.78,
+          "rate": 1.0,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/laserLarge_003.ogg",
+          "gain": 0.0,
+          "rate": 1.0,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/laserLarge_003.ogg",
+          "gain": 0.5,
+          "rate": 1.135,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/explosionCrunch_001.ogg",
+          "gain": 0.28,
+          "rate": 0.88,
+          "delay": 0.032,
+          "start": 0.0,
+          "duration": null
+        }
+      ],
+      "sha256": "31cc70b658126b674ebb674aa768bc13b0021b6b1f36a0a174e5285563989f61"
+    },
+    {
+      "key": "EM_audio_swing_p1",
+      "file": "audio-assets/v1/clips-v2/EM_audio_swing_p1.wav",
+      "duration": 0.21619047619047618,
+      "peak": 0.7398490195608473,
+      "rms": 0.11249330652250494,
+      "layers": [
+        {
+          "source": "synth:procedural",
+          "gain": 0.62,
+          "delay": 0.0,
+          "synthesis": "v2"
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/forceField_002.ogg",
+          "gain": 0.1,
+          "rate": 1.06,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": 0.19458
+        }
+      ],
+      "sha256": "a24ffda69d92c550965213a72288bb5b539bfcc2f8d2abd77c9c18cda2afb6f9"
+    },
+    {
+      "key": "EM_audio_swing_p2",
+      "file": "audio-assets/v1/clips-v2/EM_audio_swing_p2.wav",
+      "duration": 0.24378684807256235,
+      "peak": 0.6695412300271222,
+      "rms": 0.11406592367723056,
+      "layers": [
+        {
+          "source": "synth:procedural",
+          "gain": 0.62,
+          "delay": 0.0,
+          "synthesis": "v2"
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/forceField_002.ogg",
+          "gain": 0.1,
+          "rate": 1.12,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": 0.21942000000000003
+        }
+      ],
+      "sha256": "7992d16b8edef9776de9ffe6c6b2814f48028f7ca113ed42dcc96931d58a305a"
+    },
+    {
+      "key": "EM_audio_swing_p3",
+      "file": "audio-assets/v1/clips-v2/EM_audio_swing_p3.wav",
+      "duration": 0.27138321995464854,
+      "peak": 0.7015460819569299,
+      "rms": 0.11394076903032657,
+      "layers": [
+        {
+          "source": "synth:procedural",
+          "gain": 0.62,
+          "delay": 0.0,
+          "synthesis": "v2"
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/forceField_002.ogg",
+          "gain": 0.1,
+          "rate": 1.18,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": 0.24425999999999998
+        }
+      ],
+      "sha256": "a177260e30c82de9f30261d55e30508cf335cd4ba9247fc305d8120e2688ad4d"
+    },
+    {
+      "key": "EM_audio_swing_p4",
+      "file": "audio-assets/v1/clips-v2/EM_audio_swing_p4.wav",
+      "duration": 0.29897959183673467,
+      "peak": 0.7294713679674335,
+      "rms": 0.11436045090056864,
+      "layers": [
+        {
+          "source": "synth:procedural",
+          "gain": 0.62,
+          "delay": 0.0,
+          "synthesis": "v2"
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/forceField_002.ogg",
+          "gain": 0.1,
+          "rate": 1.24,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": 0.2691
+        }
+      ],
+      "sha256": "aeff34ccb1c8a9c16419d5b8d54c031b973c45e86d64345c52530ec874dd87c9"
+    },
+    {
+      "key": "EM_audio_swing_p5",
+      "file": "audio-assets/v1/clips-v2/EM_audio_swing_p5.wav",
+      "duration": 0.3265986394557823,
+      "peak": 0.748165791464791,
+      "rms": 0.11454924264066296,
+      "layers": [
+        {
+          "source": "synth:procedural",
+          "gain": 0.62,
+          "delay": 0.0,
+          "synthesis": "v2"
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/forceField_002.ogg",
+          "gain": 0.1,
+          "rate": 1.3,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": 0.28
+        }
+      ],
+      "sha256": "6aed086886acfe6cfd50bad523b6c93fb7fe33c770907101688654fc8ee23d48"
+    },
+    {
+      "key": "EM_audio_swing_k1",
+      "file": "audio-assets/v1/clips-v2/EM_audio_swing_k1.wav",
+      "duration": 0.28199546485260774,
+      "peak": 0.6759898611321861,
+      "rms": 0.11410015418043061,
+      "layers": [
+        {
+          "source": "synth:procedural",
+          "gain": 0.62,
+          "delay": 0.0,
+          "synthesis": "v2"
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/forceField_002.ogg",
+          "gain": 0.1,
+          "rate": 1.06,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": 0.25379999999999997
+        }
+      ],
+      "sha256": "38ffa4902d730518ef63fda9d8356baf9ebc93527485156bf2f5be196dace6c2"
+    },
+    {
+      "key": "EM_audio_swing_k2",
+      "file": "audio-assets/v1/clips-v2/EM_audio_swing_k2.wav",
+      "duration": 0.31798185941043083,
+      "peak": 0.6948949838153757,
+      "rms": 0.11418551378688073,
+      "layers": [
+        {
+          "source": "synth:procedural",
+          "gain": 0.62,
+          "delay": 0.0,
+          "synthesis": "v2"
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/forceField_002.ogg",
+          "gain": 0.1,
+          "rate": 1.12,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": 0.28
+        }
+      ],
+      "sha256": "9924ff5ae5855263c34148f6b0c50d59a9a5b87d9a4474264ad702949663485e"
+    },
+    {
+      "key": "EM_audio_swing_k3",
+      "file": "audio-assets/v1/clips-v2/EM_audio_swing_k3.wav",
+      "duration": 0.3539909297052154,
+      "peak": 0.78,
+      "rms": 0.11448789634835102,
+      "layers": [
+        {
+          "source": "synth:procedural",
+          "gain": 0.62,
+          "delay": 0.0,
+          "synthesis": "v2"
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/forceField_002.ogg",
+          "gain": 0.1,
+          "rate": 1.18,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": 0.28
+        }
+      ],
+      "sha256": "8326b468c770f271b29188b7f483a997182c4e9167b39a4ca2c482c033fea888"
+    },
+    {
+      "key": "EM_audio_swing_k4",
+      "file": "audio-assets/v1/clips-v2/EM_audio_swing_k4.wav",
+      "duration": 0.38997732426303855,
+      "peak": 0.78,
+      "rms": 0.10741651964668991,
+      "layers": [
+        {
+          "source": "synth:procedural",
+          "gain": 0.62,
+          "delay": 0.0,
+          "synthesis": "v2"
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/forceField_002.ogg",
+          "gain": 0.1,
+          "rate": 1.24,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": 0.28
+        }
+      ],
+      "sha256": "e95cbe3eeb4a5b6b76d65d38ef17f90f09a518c14660f30acb3c256dc364fc73"
+    },
+    {
+      "key": "EM_audio_swing_k5",
+      "file": "audio-assets/v1/clips-v2/EM_audio_swing_k5.wav",
+      "duration": 0.4259863945578231,
+      "peak": 0.78,
+      "rms": 0.09909684795631431,
+      "layers": [
+        {
+          "source": "synth:procedural",
+          "gain": 0.62,
+          "delay": 0.0,
+          "synthesis": "v2"
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/forceField_002.ogg",
+          "gain": 0.1,
+          "rate": 1.3,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": 0.28
+        }
+      ],
+      "sha256": "8ae358fff0111ace77fd578e43d01525641b95a2216447643d60a0f7d04a6ae5"
+    },
+    {
+      "key": "EM_audio_impact",
+      "file": "audio-assets/v1/clips-v2/EM_audio_impact.wav",
+      "duration": 0.5268027210884354,
+      "peak": 0.7721641478003245,
+      "rms": 0.09469020707119875,
+      "layers": [
+        {
+          "source": "audio-assets/v1/sources/impact/Audio/impactSoft_heavy_000.ogg",
+          "gain": 0.78,
+          "rate": 1,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "audio-assets/v1/sources/impact/Audio/impactMetal_heavy_000.ogg",
+          "gain": 0.62,
+          "rate": 1,
+          "delay": 0.006,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "synth:procedural",
+          "gain": 0.55,
+          "delay": 0.0,
+          "synthesis": "v2"
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/forceField_002.ogg",
+          "gain": 0.14,
+          "rate": 1.0,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": 0.3
+        }
+      ],
+      "sha256": "e45bb962b635088e580af2139e413c60e0b050b7a82eba0f3969a7e39733a339"
+    },
+    {
+      "key": "EM_audio_skill_impact_0",
+      "file": "audio-assets/v1/clips-v2/EM_audio_skill_impact_0.wav",
+      "duration": 1.0120408163265306,
+      "peak": 0.6036594027691732,
+      "rms": 0.07865981942078155,
+      "layers": [
+        {
+          "source": "audio-assets/v1/sources/impact/Audio/impactSoft_heavy_000.ogg",
+          "gain": 0.6,
+          "rate": 0.92,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "audio-assets/v1/sources/impact/Audio/impactMetal_heavy_000.ogg",
+          "gain": 0.76,
+          "rate": 0.94,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/lowFrequency_explosion_001.ogg",
+          "gain": 0.62,
+          "rate": 1.0,
+          "delay": 0.012,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "synth:procedural",
+          "gain": 0.5,
+          "delay": 0.0,
+          "synthesis": "v2"
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/forceField_002.ogg",
+          "gain": 0.3,
+          "rate": 1.0,
+          "delay": 0.02,
+          "start": 0.0,
+          "duration": null
+        }
+      ],
+      "sha256": "24ae988a88855412d29ee7e0d56ed7f7cc1768dcba8a7ba2ac63f03a3026bab6"
+    },
+    {
+      "key": "EM_audio_impact_1",
+      "file": "audio-assets/v1/clips-v2/EM_audio_impact_1.wav",
+      "duration": 0.5691383219954649,
+      "peak": 0.78,
+      "rms": 0.09194726004669519,
+      "layers": [
+        {
+          "source": "audio-assets/v1/sources/impact/Audio/impactSoft_heavy_001.ogg",
+          "gain": 0.78,
+          "rate": 1,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "audio-assets/v1/sources/impact/Audio/impactMetal_heavy_001.ogg",
+          "gain": 0.62,
+          "rate": 1,
+          "delay": 0.006,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "synth:procedural",
+          "gain": 0.55,
+          "delay": 0.0,
+          "synthesis": "v2"
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/forceField_002.ogg",
+          "gain": 0.14,
+          "rate": 1.04,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": 0.3
+        }
+      ],
+      "sha256": "8d8391b34e1154557f4337d6bc6494004e97bc3b856ac17dce6ca7b4ea121112"
+    },
+    {
+      "key": "EM_audio_skill_impact_1",
+      "file": "audio-assets/v1/clips-v2/EM_audio_skill_impact_1.wav",
+      "duration": 1.04297052154195,
+      "peak": 0.5941757436970537,
+      "rms": 0.08293603874718558,
+      "layers": [
+        {
+          "source": "audio-assets/v1/sources/impact/Audio/impactSoft_heavy_001.ogg",
+          "gain": 0.6,
+          "rate": 0.92,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "audio-assets/v1/sources/impact/Audio/impactMetal_heavy_001.ogg",
+          "gain": 0.76,
+          "rate": 0.94,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/lowFrequency_explosion_001.ogg",
+          "gain": 0.62,
+          "rate": 0.97,
+          "delay": 0.012,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "synth:procedural",
+          "gain": 0.5,
+          "delay": 0.0,
+          "synthesis": "v2"
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/forceField_002.ogg",
+          "gain": 0.3,
+          "rate": 1.03,
+          "delay": 0.02,
+          "start": 0.0,
+          "duration": null
+        }
+      ],
+      "sha256": "f16785f70c6bbe6ea3aa1a2a1389a87dc2063812f41502a022e94c1885843e01"
+    },
+    {
+      "key": "EM_audio_impact_2",
+      "file": "audio-assets/v1/clips-v2/EM_audio_impact_2.wav",
+      "duration": 0.5694104308390022,
+      "peak": 0.78,
+      "rms": 0.0901876177413938,
+      "layers": [
+        {
+          "source": "audio-assets/v1/sources/impact/Audio/impactSoft_heavy_002.ogg",
+          "gain": 0.78,
+          "rate": 1,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "audio-assets/v1/sources/impact/Audio/impactMetal_heavy_002.ogg",
+          "gain": 0.62,
+          "rate": 1,
+          "delay": 0.006,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "synth:procedural",
+          "gain": 0.55,
+          "delay": 0.0,
+          "synthesis": "v2"
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/forceField_002.ogg",
+          "gain": 0.14,
+          "rate": 1.08,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": 0.3
+        }
+      ],
+      "sha256": "36d49d642d72007293a0780b3bfbf50f76d2f0338bb1f5e02c249908fc3a6ad0"
+    },
+    {
+      "key": "EM_audio_skill_impact_2",
+      "file": "audio-assets/v1/clips-v2/EM_audio_skill_impact_2.wav",
+      "duration": 1.0758956916099773,
+      "peak": 0.6298181079603293,
+      "rms": 0.08350825656598357,
+      "layers": [
+        {
+          "source": "audio-assets/v1/sources/impact/Audio/impactSoft_heavy_002.ogg",
+          "gain": 0.6,
+          "rate": 0.92,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "audio-assets/v1/sources/impact/Audio/impactMetal_heavy_002.ogg",
+          "gain": 0.76,
+          "rate": 0.94,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/lowFrequency_explosion_001.ogg",
+          "gain": 0.62,
+          "rate": 0.94,
+          "delay": 0.012,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "synth:procedural",
+          "gain": 0.5,
+          "delay": 0.0,
+          "synthesis": "v2"
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/forceField_002.ogg",
+          "gain": 0.3,
+          "rate": 1.06,
+          "delay": 0.02,
+          "start": 0.0,
+          "duration": null
+        }
+      ],
+      "sha256": "f2fdedb71a3c4a2350f4d54653631e0c4ac6edf2640ae5c3842f33b1ae4c1eb2"
+    },
+    {
+      "key": "EM_audio_heavy",
+      "file": "audio-assets/v1/clips-v2/EM_audio_heavy.wav",
+      "duration": 1.000045351473923,
+      "peak": 0.78,
+      "rms": 0.11651837499762632,
+      "layers": [
+        {
+          "source": "audio-assets/v1/original/EM_audio_heavy.wav",
+          "gain": 0.62,
+          "rate": 1.0,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/lowFrequency_explosion_001.ogg",
+          "gain": 0.5,
+          "rate": 1,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "synth:procedural",
+          "gain": 0.55,
+          "delay": 0.0,
+          "synthesis": "v2"
+        }
+      ],
+      "sha256": "efbcd7bdd08ac4f8ebb391e1fdf3d922e49bb1bb6cb29de38575a5da74b36e19"
+    },
+    {
+      "key": "EM_audio_release_0",
+      "file": "audio-assets/v1/clips-v2/EM_audio_release_0.wav",
+      "duration": 0.9379818594104309,
+      "peak": 0.6506680351289287,
+      "rms": 0.12499771548005514,
+      "layers": [
+        {
+          "source": "audio-assets/v1/original/EM_audio_release_0.wav",
+          "gain": 0.78,
+          "rate": 1.0,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "audio-assets/v1/sources/tv52-sword-727.6.wav",
+          "gain": 0.3,
+          "rate": 1.0,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/forceField_002.ogg",
+          "gain": 0.5,
+          "rate": 1.0,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/lowFrequency_explosion_001.ogg",
+          "gain": 0.14,
+          "rate": 1,
+          "delay": 0.032,
+          "start": 0.0,
+          "duration": null
+        }
+      ],
+      "sha256": "59e02b77311d8a0ec2b55aad613b12cd0dd6769a3920e1a512ba6153e50b6f74"
+    },
+    {
+      "key": "EM_audio_release_1",
+      "file": "audio-assets/v1/clips-v2/EM_audio_release_1.wav",
+      "duration": 1.4350113378684808,
+      "peak": 0.78,
+      "rms": 0.1015639995444373,
+      "layers": [
+        {
+          "source": "audio-assets/v1/original/EM_audio_release_1.wav",
+          "gain": 0.78,
+          "rate": 1.0,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/forceField_002.ogg",
+          "gain": 0.0,
+          "rate": 1.0,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/forceField_002.ogg",
+          "gain": 0.5,
+          "rate": 1.045,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/lowFrequency_explosion_001.ogg",
+          "gain": 0.28,
+          "rate": 1,
+          "delay": 0.032,
+          "start": 0.0,
+          "duration": null
+        }
+      ],
+      "sha256": "3145a00a6527cb737957fefd393ad744e16d6bacaa897428aee3a43499c5be17"
+    },
+    {
+      "key": "EM_audio_release_2",
+      "file": "audio-assets/v1/clips-v2/EM_audio_release_2.wav",
+      "duration": 1.5189795918367346,
+      "peak": 0.7022889016473177,
+      "rms": 0.12499986770747605,
+      "layers": [
+        {
+          "source": "audio-assets/v1/original/EM_audio_release_2.wav",
+          "gain": 0.78,
+          "rate": 1.0,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/forceField_002.ogg",
+          "gain": 0.0,
+          "rate": 1.0,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/forceField_002.ogg",
+          "gain": 0.5,
+          "rate": 1.09,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/lowFrequency_explosion_001.ogg",
+          "gain": 0.14,
+          "rate": 1,
+          "delay": 0.032,
+          "start": 0.0,
+          "duration": null
+        }
+      ],
+      "sha256": "b02f6b170bef16a97b32584da7cdc6c1349146037bf9662110ad8ea05f09bfed"
+    },
+    {
+      "key": "EM_audio_release_3",
+      "file": "audio-assets/v1/clips-v2/EM_audio_release_3.wav",
+      "duration": 0.9511564625850341,
+      "peak": 0.717199745112012,
+      "rms": 0.12499959219678929,
+      "layers": [
+        {
+          "source": "audio-assets/v1/original/EM_audio_release_3.wav",
+          "gain": 0.78,
+          "rate": 1.0,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/forceField_002.ogg",
+          "gain": 0.0,
+          "rate": 1.0,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/forceField_002.ogg",
+          "gain": 0.5,
+          "rate": 1.135,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/lowFrequency_explosion_001.ogg",
+          "gain": 0.28,
+          "rate": 1,
+          "delay": 0.032,
+          "start": 0.0,
+          "duration": null
+        }
+      ],
+      "sha256": "5cbdbbaac429361867f937abf75de9e2c11da0d3dbca4a41279fd465d1d85dc9"
+    },
+    {
+      "key": "EM_audio_release_4",
+      "file": "audio-assets/v1/clips-v2/EM_audio_release_4.wav",
+      "duration": 1.19,
+      "peak": 0.5903752159310192,
+      "rms": 0.12498886415595811,
+      "layers": [
+        {
+          "source": "audio-assets/v1/original/EM_audio_release_4.wav",
+          "gain": 0.78,
+          "rate": 1.0,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/forceField_002.ogg",
+          "gain": 0.0,
+          "rate": 1.0,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/forceField_002.ogg",
+          "gain": 0.5,
+          "rate": 1.18,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/lowFrequency_explosion_001.ogg",
+          "gain": 0.14,
+          "rate": 1,
+          "delay": 0.032,
+          "start": 0.0,
+          "duration": null
+        }
+      ],
+      "sha256": "139dbbc6eeeb7741fa08eef7e36dde12323b7c11c2db7272dff0b7b06addb043"
+    },
+    {
+      "key": "EM_audio_release_5",
+      "file": "audio-assets/v1/clips-v2/EM_audio_release_5.wav",
+      "duration": 1.5260090702947846,
+      "peak": 0.7793676825419162,
+      "rms": 0.12499983487690315,
+      "layers": [
+        {
+          "source": "audio-assets/v1/original/EM_audio_release_5.wav",
+          "gain": 0.78,
+          "rate": 1.0,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/forceField_002.ogg",
+          "gain": 0.0,
+          "rate": 1.0,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/forceField_002.ogg",
+          "gain": 0.5,
+          "rate": 1.225,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/lowFrequency_explosion_001.ogg",
+          "gain": 0.28,
+          "rate": 1,
+          "delay": 0.032,
+          "start": 0.0,
+          "duration": null
+        }
+      ],
+      "sha256": "9ffcdf19a48daab0705f0063406351f3dfb832fb96cf885fd14db3558525807e"
+    },
+    {
+      "key": "DT_audio_voice_0",
+      "file": "audio-assets/v1/clips-v2/DT_audio_voice_0.wav",
+      "duration": 1.7830612244897959,
+      "peak": 0.42432338908105277,
+      "rms": 0.09999906931546503,
+      "layers": [
+        {
+          "source": "audio-assets/v1/original/DT_audio_voice_0.wav",
+          "gain": 1.0,
+          "rate": 1.0,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        }
+      ],
+      "sha256": "65e3a4b3148bacfbc663dd274f7d1bbece6fa556cd8276397afa4e564fd02790"
+    },
+    {
+      "key": "DT_audio_voice_1",
+      "file": "audio-assets/v1/clips-v2/DT_audio_voice_1.wav",
+      "duration": 2.7876190476190477,
+      "peak": 0.6351183191859902,
+      "rms": 0.09999986882011036,
+      "layers": [
+        {
+          "source": "audio-assets/v1/original/DT_audio_voice_1.wav",
+          "gain": 1.0,
+          "rate": 1.0,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        }
+      ],
+      "sha256": "ca337178434a7e950fac14229f03a210dac3312357741dd08dc0e912345c6d67"
+    },
+    {
+      "key": "DT_audio_voice_2",
+      "file": "audio-assets/v1/clips-v2/DT_audio_voice_2.wav",
+      "duration": 1.9750113378684808,
+      "peak": 0.4077050801812822,
+      "rms": 0.09998459835819773,
+      "layers": [
+        {
+          "source": "audio-assets/v1/original/DT_audio_voice_2.wav",
+          "gain": 1.0,
+          "rate": 1.0,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        }
+      ],
+      "sha256": "52e3f623c9b6dd0441e9997abccaddd9941d364ff1a87927ad7670c9887a0da0"
+    },
+    {
+      "key": "DT_audio_voice_3",
+      "file": "audio-assets/v1/clips-v2/DT_audio_voice_3.wav",
+      "duration": 0.5750113378684807,
+      "peak": 0.3639378543971664,
+      "rms": 0.09996466494395422,
+      "layers": [
+        {
+          "source": "audio-assets/v1/original/DT_audio_voice_3.wav",
+          "gain": 1.0,
+          "rate": 1.0,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        }
+      ],
+      "sha256": "8407d96c007e24cffca2295909eec51a0e5f48741e7ecbea2f603d2ad264ca32"
+    },
+    {
+      "key": "EM_audio_voice_2",
+      "file": "audio-assets/v1/clips-v2/EM_audio_voice_2.wav",
+      "duration": 2.4150113378684805,
+      "peak": 0.5077816217636327,
+      "rms": 0.09998441066631474,
+      "layers": [
+        {
+          "source": "audio-assets/v1/original/EM_audio_voice_2.wav",
+          "gain": 1.0,
+          "rate": 1.0,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        }
+      ],
+      "sha256": "a6165716a37dd6fda2b7deafbfeb54d449a5712cbb545a5ed1753a96f856799e"
+    },
+    {
+      "key": "EM_audio_voice_4",
+      "file": "audio-assets/v1/clips-v2/EM_audio_voice_4.wav",
+      "duration": 2.1350113378684807,
+      "peak": 0.39722163936137644,
+      "rms": 0.09999548376406475,
+      "layers": [
+        {
+          "source": "audio-assets/v1/original/EM_audio_voice_4.wav",
+          "gain": 1.0,
+          "rate": 1.0,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        }
+      ],
+      "sha256": "9a03c38d54ad73d001be772e8d61bc0b5c8af65529f53a07b27cd0806cc8c4a7"
+    },
+    {
+      "key": "EM_audio_voice_5",
+      "file": "audio-assets/v1/clips-v2/EM_audio_voice_5.wav",
+      "duration": 1.7050113378684808,
+      "peak": 0.47564397129748087,
+      "rms": 0.09999996106479551,
+      "layers": [
+        {
+          "source": "audio-assets/v1/original/EM_audio_voice_5.wav",
+          "gain": 1.0,
+          "rate": 1.0,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        }
+      ],
+      "sha256": "370c89edfec6c47e1c351596352ff8040ad7208ccf214a3147ab38abcdeb2039"
+    },
+    {
+      "key": "HX_audio_voice_0",
+      "file": "audio-assets/v1/clips-v2/HX_audio_voice_0.wav",
+      "duration": 1.456575963718821,
+      "peak": 0.5106556469458893,
+      "rms": 0.09999999609119188,
+      "layers": [
+        {
+          "source": "audio-assets/v1/original/HX_audio_voice_0.wav",
+          "gain": 1.0,
+          "rate": 1.0,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        }
+      ],
+      "sha256": "bc414cc301adb32c2236ac0cfe8a1caa211850369e7a796b191aa24263539552"
+    },
+    {
+      "key": "HX_audio_voice_1",
+      "file": "audio-assets/v1/clips-v2/HX_audio_voice_1.wav",
+      "duration": 2.562403628117914,
+      "peak": 0.44250907533604994,
+      "rms": 0.09999999740691136,
+      "layers": [
+        {
+          "source": "audio-assets/v1/original/HX_audio_voice_1.wav",
+          "gain": 1.0,
+          "rate": 1.0,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        }
+      ],
+      "sha256": "613983934d257bf4f8d620e354a64d2fc7004d361c0e7bba221349e6f578f558"
+    },
+    {
+      "key": "HX_audio_voice_2",
+      "file": "audio-assets/v1/clips-v2/HX_audio_voice_2.wav",
+      "duration": 0.9950113378684807,
+      "peak": 0.3020905870480511,
+      "rms": 0.09999443408379054,
+      "layers": [
+        {
+          "source": "audio-assets/v1/original/HX_audio_voice_2.wav",
+          "gain": 1.0,
+          "rate": 1.0,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        }
+      ],
+      "sha256": "ff48f6366f1bf1dd4133bb988b270bc318b5448fb0ecc4161aebd5ef94217b71"
+    },
+    {
+      "key": "HX_audio_voice_3",
+      "file": "audio-assets/v1/clips-v2/HX_audio_voice_3.wav",
+      "duration": 1.1648979591836734,
+      "peak": 0.301414919896199,
+      "rms": 0.09999501747170664,
+      "layers": [
+        {
+          "source": "audio-assets/v1/original/HX_audio_voice_3.wav",
+          "gain": 1.0,
+          "rate": 1.0,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        }
+      ],
+      "sha256": "dd4e6a714b92b43dda68438dc379d522df8876bd076f809da668e67360089197"
+    },
+    {
+      "key": "XA_audio_voice_0",
+      "file": "audio-assets/v1/clips-v2/XA_audio_voice_0.wav",
+      "duration": 2.4359637188208616,
+      "peak": 0.5047189180595052,
+      "rms": 0.09999999515363703,
+      "layers": [
+        {
+          "source": "audio-assets/v1/original/XA_audio_voice_0.wav",
+          "gain": 1.0,
+          "rate": 1.0,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        }
+      ],
+      "sha256": "81fcb80456dcb0fb57678f7200108b85b8e943be28d244848e65e801a8f9e473"
+    },
+    {
+      "key": "XA_audio_voice_1",
+      "file": "audio-assets/v1/clips-v2/XA_audio_voice_1.wav",
+      "duration": 1.4129478458049887,
+      "peak": 0.3382459787627162,
+      "rms": 0.09999999143994891,
+      "layers": [
+        {
+          "source": "audio-assets/v1/original/XA_audio_voice_1.wav",
+          "gain": 1.0,
+          "rate": 1.0,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        }
+      ],
+      "sha256": "695df8a76df6de19d96c918ed9612c1dd7c522b500f71ca2b801d13142a25d7a"
+    },
+    {
+      "key": "XA_audio_voice_2",
+      "file": "audio-assets/v1/clips-v2/XA_audio_voice_2.wav",
+      "duration": 1.1172789115646258,
+      "peak": 0.5214223383227349,
+      "rms": 0.09999998619616034,
+      "layers": [
+        {
+          "source": "audio-assets/v1/original/XA_audio_voice_2.wav",
+          "gain": 1.0,
+          "rate": 1.0,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        }
+      ],
+      "sha256": "4069f6d1a27b851d463f1542b75a550174b33cebccce044dfe17fcc399329c36"
+    },
+    {
+      "key": "XA_audio_voice_3",
+      "file": "audio-assets/v1/clips-v2/XA_audio_voice_3.wav",
+      "duration": 1.1050113378684807,
+      "peak": 0.30137793981355543,
+      "rms": 0.09999155062673734,
+      "layers": [
+        {
+          "source": "audio-assets/v1/original/XA_audio_voice_3.wav",
+          "gain": 1.0,
+          "rate": 1.0,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        }
+      ],
+      "sha256": "c37e810d2785be256665dced3526f8d28879b80b394741144a9f056cf93999a6"
+    },
+    {
+      "key": "EM_audio_voice_0",
+      "file": "audio-assets/v1/clips-v2/EM_audio_voice_0.wav",
+      "duration": 0.6182993197278912,
+      "peak": 0.7789250357396654,
+      "rms": 0.09984686073803538,
+      "layers": [
+        {
+          "source": "audio-assets/v1/original/HX_audio_effort_0.wav",
+          "gain": 1.0,
+          "rate": 0.94,
+          "delay": 0.0,
+          "start": 0,
+          "duration": 0.85
+        }
+      ],
+      "sha256": "6dbc61bdaca2c85c6438fb46ab56cd8d647b6ac412310a650f29bcc405e37661"
+    },
+    {
+      "key": "EM_audio_effort_0",
+      "file": "audio-assets/v1/clips-v2/EM_audio_effort_0.wav",
+      "duration": 0.6182993197278912,
+      "peak": 0.7789250357396654,
+      "rms": 0.09984686073803538,
+      "layers": [
+        {
+          "source": "audio-assets/v1/original/HX_audio_effort_0.wav",
+          "gain": 1.0,
+          "rate": 0.94,
+          "delay": 0.0,
+          "start": 0,
+          "duration": 0.85
+        }
+      ],
+      "sha256": "6dbc61bdaca2c85c6438fb46ab56cd8d647b6ac412310a650f29bcc405e37661"
+    },
+    {
+      "key": "EM_audio_voice_1",
+      "file": "audio-assets/v1/clips-v2/EM_audio_voice_1.wav",
+      "duration": 0.6117233560090702,
+      "peak": 0.36375296426445036,
+      "rms": 0.09997397748776073,
+      "layers": [
+        {
+          "source": "audio-assets/v1/original/DT_audio_effort_1.wav",
+          "gain": 1.0,
+          "rate": 0.94,
+          "delay": 0.0,
+          "start": 0,
+          "duration": 0.85
+        }
+      ],
+      "sha256": "fd4adc22cfa21ba1432344ae6335aa928b04499e48542e8bcb7e4b531756b8e4"
+    },
+    {
+      "key": "EM_audio_effort_1",
+      "file": "audio-assets/v1/clips-v2/EM_audio_effort_1.wav",
+      "duration": 0.6117233560090702,
+      "peak": 0.36375296426445036,
+      "rms": 0.09997397748776073,
+      "layers": [
+        {
+          "source": "audio-assets/v1/original/DT_audio_effort_1.wav",
+          "gain": 1.0,
+          "rate": 0.94,
+          "delay": 0.0,
+          "start": 0,
+          "duration": 0.85
+        }
+      ],
+      "sha256": "fd4adc22cfa21ba1432344ae6335aa928b04499e48542e8bcb7e4b531756b8e4"
+    },
+    {
+      "key": "EM_audio_voice_3",
+      "file": "audio-assets/v1/clips-v2/EM_audio_voice_3.wav",
+      "duration": 0.85,
+      "peak": 0.3037418637818436,
+      "rms": 0.09872369113845283,
+      "layers": [
+        {
+          "source": "audio-assets/v1/original/XA_audio_effort_2.wav",
+          "gain": 1.0,
+          "rate": 0.94,
+          "delay": 0.0,
+          "start": 0,
+          "duration": 0.85
+        }
+      ],
+      "sha256": "8df0f07322c292d7b3410a0e331bda2c2f70f6ceb5cd138b61ecca5ba994d742"
+    },
+    {
+      "key": "EM_audio_effort_2",
+      "file": "audio-assets/v1/clips-v2/EM_audio_effort_2.wav",
+      "duration": 0.85,
+      "peak": 0.3037418637818436,
+      "rms": 0.09872369113845283,
+      "layers": [
+        {
+          "source": "audio-assets/v1/original/XA_audio_effort_2.wav",
+          "gain": 1.0,
+          "rate": 0.94,
+          "delay": 0.0,
+          "start": 0,
+          "duration": 0.85
+        }
+      ],
+      "sha256": "8df0f07322c292d7b3410a0e331bda2c2f70f6ceb5cd138b61ecca5ba994d742"
+    },
+    {
+      "key": "EM_audio_pulse",
+      "file": "audio-assets/v1/clips-v2/EM_audio_pulse.wav",
+      "duration": 1.09,
+      "peak": 0.7482381996762548,
+      "rms": 0.1299948046240771,
+      "layers": [
+        {
+          "source": "audio-assets/v1/original/EM_audio_pulse.wav",
+          "gain": 0.68,
+          "rate": 1.0,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/forceField_002.ogg",
+          "gain": 0.6,
+          "rate": 1.0,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/lowFrequency_explosion_001.ogg",
+          "gain": 0.32,
+          "rate": 1.0,
+          "delay": 0.028,
+          "start": 0.0,
+          "duration": null
+        }
+      ],
+      "sha256": "063c8838913bcd10ab27bf0dc11a1161c4266185ed9af45ffe371db16c2b677e"
+    },
+    {
+      "key": "EM_audio_guard_hit",
+      "file": "audio-assets/v1/clips-v2/EM_audio_guard_hit.wav",
+      "duration": 0.7999773242630386,
+      "peak": 0.4066821873350911,
+      "rms": 0.11817693637057772,
+      "layers": [
+        {
+          "source": "audio-assets/v1/sources/tv52-shield-750.8.wav",
+          "gain": 0.44,
+          "rate": 1.0,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "audio-assets/v1/sources/impact/Audio/impactMetal_heavy_003.ogg",
+          "gain": 0.66,
+          "rate": 1.0,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "audio-assets/v1/sources/scifi/Audio/forceField_002.ogg",
+          "gain": 0.6,
+          "rate": 1.0,
+          "delay": 0.0,
+          "start": 0.0,
+          "duration": null
+        },
+        {
+          "source": "synth:procedural",
+          "gain": 0.42,
+          "delay": 0.0,
+          "synthesis": "v2"
+        }
+      ],
+      "sha256": "c91da4861c2a5d6bcba353301976cc704c9cad5d6d2c09d7a18c0901de24d985"
+    }
+  ],
+  "notes": "0.124.0: 合成的挥击风声按动作重量变化，命中音加入低频体感，五连击每段独立采样。",
+  "sources": [
+    {
+      "name": "Kenney Impact Sounds",
+      "url": "https://kenney.nl/assets/impact-sounds",
+      "license": "CC0"
+    },
+    {
+      "name": "Kenney Sci-Fi Sounds",
+      "url": "https://opengameart.org/content/sci-fi-sounds",
+      "license": "CC0"
+    },
+    {
+      "name": "官方铠甲勇士第52集",
+      "url": "https://www.youtube.com/watch?v=QRxCGbkC1Qk",
+      "usage": "短音频片段，时间码见各条目；原剧音频非 CC0"
+    },
+    {
+      "name": "项目 0.122.0 内嵌语音与音效",
+      "usage": "从现有 SWF 中无损导出，仅重新混音；未改炎龙风鹰资源"
+    },
+    {
+      "name": "程序合成",
+      "usage": "带通噪声风声与低频体感，均由上述素材参数化生成"
+    }
+  ]
+}

@@ -1,0 +1,810 @@
+[
+  {
+    "key": "DT_audio_voice_0",
+    "id": 6824,
+    "format": 3,
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 1.7950113378684807
+  },
+  {
+    "key": "DT_audio_voice_1",
+    "id": 6825,
+    "format": 3,
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 3.0350113378684807
+  },
+  {
+    "key": "DT_audio_voice_2",
+    "id": 6826,
+    "format": 3,
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 1.9750113378684808
+  },
+  {
+    "key": "HX_audio_voice_0",
+    "id": 6827,
+    "format": 3,
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 1.5450113378684807
+  },
+  {
+    "key": "HX_audio_voice_1",
+    "id": 6828,
+    "format": 3,
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 2.715011337868481
+  },
+  {
+    "key": "XA_audio_voice_0",
+    "id": 6829,
+    "format": 3,
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 2.735011337868481
+  },
+  {
+    "key": "XA_audio_voice_1",
+    "id": 6830,
+    "format": 3,
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 1.7950113378684807
+  },
+  {
+    "key": "XA_audio_voice_2",
+    "id": 6831,
+    "format": 3,
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 1.9650113378684808
+  },
+  {
+    "key": "EM_audio_voice_2",
+    "id": 6832,
+    "format": 3,
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 2.4150113378684805
+  },
+  {
+    "key": "EM_audio_voice_4",
+    "id": 6833,
+    "format": 3,
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 2.1350113378684807
+  },
+  {
+    "key": "EM_audio_voice_5",
+    "id": 6834,
+    "format": 3,
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 1.7050113378684808
+  },
+  {
+    "key": "DT_audio_prepare_0",
+    "id": 6835,
+    "format": 3,
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 0.37501133786848073
+  },
+  {
+    "key": "DT_audio_release_0",
+    "id": 6836,
+    "format": 3,
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 0.7353061224489796
+  },
+  {
+    "key": "DT_audio_prepare_1",
+    "id": 6837,
+    "format": 3,
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 0.6150113378684807
+  },
+  {
+    "key": "DT_audio_release_1",
+    "id": 6838,
+    "format": 3,
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 1.2149886621315193
+  },
+  {
+    "key": "DT_audio_prepare_2",
+    "id": 6839,
+    "format": 3,
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 0.6150113378684807
+  },
+  {
+    "key": "DT_audio_release_2",
+    "id": 6840,
+    "format": 3,
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 0.7353061224489796
+  },
+  {
+    "key": "DT_audio_prepare_3",
+    "id": 6841,
+    "format": 3,
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 0.37501133786848073
+  },
+  {
+    "key": "DT_audio_release_3",
+    "id": 6842,
+    "format": 3,
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 0.6308163265306123
+  },
+  {
+    "key": "DT_audio_melee_0",
+    "id": 6843,
+    "format": 3,
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 0.2768934240362812
+  },
+  {
+    "key": "DT_audio_melee_1",
+    "id": 6844,
+    "format": 3,
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 0.2850113378684807
+  },
+  {
+    "key": "DT_audio_heavy",
+    "id": 6845,
+    "format": 3,
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 0.7353061224489796
+  },
+  {
+    "key": "DT_audio_dodge",
+    "id": 6846,
+    "format": 3,
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 0.45501133786848075
+  },
+  {
+    "key": "HX_audio_prepare_0",
+    "id": 6847,
+    "format": 3,
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 0.37501133786848073
+  },
+  {
+    "key": "HX_audio_release_0",
+    "id": 6848,
+    "format": 3,
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 1.5451020408163265
+  },
+  {
+    "key": "HX_audio_prepare_1",
+    "id": 6849,
+    "format": 3,
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 0.6150113378684807
+  },
+  {
+    "key": "HX_audio_release_1",
+    "id": 6850,
+    "format": 3,
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 1.2149886621315193
+  },
+  {
+    "key": "HX_audio_prepare_2",
+    "id": 6851,
+    "format": 3,
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 0.6150113378684807
+  },
+  {
+    "key": "HX_audio_release_2",
+    "id": 6852,
+    "format": 3,
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 0.7353061224489796
+  },
+  {
+    "key": "HX_audio_prepare_3",
+    "id": 6853,
+    "format": 3,
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 0.37501133786848073
+  },
+  {
+    "key": "HX_audio_release_3",
+    "id": 6854,
+    "format": 3,
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 1.5189795918367346
+  },
+  {
+    "key": "HX_audio_melee_0",
+    "id": 6855,
+    "format": 3,
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 0.2849886621315193
+  },
+  {
+    "key": "HX_audio_melee_1",
+    "id": 6856,
+    "format": 3,
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 0.2850113378684807
+  },
+  {
+    "key": "HX_audio_heavy",
+    "id": 6857,
+    "format": 3,
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 0.7353061224489796
+  },
+  {
+    "key": "HX_audio_dodge",
+    "id": 6858,
+    "format": 3,
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 0.45501133786848075
+  },
+  {
+    "key": "XA_audio_prepare_0",
+    "id": 6859,
+    "format": 3,
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 0.37501133786848073
+  },
+  {
+    "key": "XA_audio_release_0",
+    "id": 6860,
+    "format": 3,
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 0.9442857142857143
+  },
+  {
+    "key": "XA_audio_prepare_1",
+    "id": 6861,
+    "format": 3,
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 0.6150113378684807
+  },
+  {
+    "key": "XA_audio_release_1",
+    "id": 6862,
+    "format": 3,
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 1.2149886621315193
+  },
+  {
+    "key": "XA_audio_prepare_2",
+    "id": 6863,
+    "format": 3,
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 0.6150113378684807
+  },
+  {
+    "key": "XA_audio_release_2",
+    "id": 6864,
+    "format": 3,
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 0.7353061224489796
+  },
+  {
+    "key": "XA_audio_prepare_3",
+    "id": 6865,
+    "format": 3,
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 0.37501133786848073
+  },
+  {
+    "key": "XA_audio_release_3",
+    "id": 6866,
+    "format": 3,
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 1.0487755102040817
+  },
+  {
+    "key": "XA_audio_melee_0",
+    "id": 6867,
+    "format": 3,
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 0.2850113378684807
+  },
+  {
+    "key": "XA_audio_melee_1",
+    "id": 6868,
+    "format": 3,
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 0.2850113378684807
+  },
+  {
+    "key": "XA_audio_heavy",
+    "id": 6869,
+    "format": 3,
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 0.7353061224489796
+  },
+  {
+    "key": "XA_audio_dodge",
+    "id": 6870,
+    "format": 3,
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 0.45501133786848075
+  },
+  {
+    "key": "EM_audio_prepare_0",
+    "id": 6871,
+    "format": 3,
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 0.37501133786848073
+  },
+  {
+    "key": "EM_audio_release_0",
+    "id": 6872,
+    "format": 3,
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 1.2316326530612245
+  },
+  {
+    "key": "EM_audio_prepare_1",
+    "id": 6873,
+    "format": 3,
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 0.6150113378684807
+  },
+  {
+    "key": "EM_audio_release_1",
+    "id": 6874,
+    "format": 3,
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 1.4350113378684808
+  },
+  {
+    "key": "EM_audio_prepare_2",
+    "id": 6875,
+    "format": 3,
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 0.6150113378684807
+  },
+  {
+    "key": "EM_audio_release_2",
+    "id": 6876,
+    "format": 3,
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 1.5189795918367346
+  },
+  {
+    "key": "EM_audio_prepare_3",
+    "id": 6877,
+    "format": 3,
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 0.37501133786848073
+  },
+  {
+    "key": "EM_audio_release_3",
+    "id": 6878,
+    "format": 3,
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 0.6308163265306123
+  },
+  {
+    "key": "EM_audio_prepare_4",
+    "id": 6879,
+    "format": 3,
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 0.6150113378684807
+  },
+  {
+    "key": "EM_audio_release_4",
+    "id": 6880,
+    "format": 3,
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 1.19
+  },
+  {
+    "key": "EM_audio_prepare_5",
+    "id": 6881,
+    "format": 3,
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 0.6150113378684807
+  },
+  {
+    "key": "EM_audio_release_5",
+    "id": 6882,
+    "format": 3,
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 1.5451020408163265
+  },
+  {
+    "key": "EM_audio_melee_0",
+    "id": 6883,
+    "format": 3,
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 0.29122448979591836
+  },
+  {
+    "key": "EM_audio_melee_1",
+    "id": 6884,
+    "format": 3,
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 0.4479591836734694
+  },
+  {
+    "key": "EM_audio_heavy",
+    "id": 6885,
+    "format": 3,
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 0.4479591836734694
+  },
+  {
+    "key": "EM_audio_dodge",
+    "id": 6886,
+    "format": 3,
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 0.34346938775510205
+  },
+  {
+    "key": "EM_audio_pulse",
+    "id": 6887,
+    "format": 3,
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 1.09
+  },
+  {
+    "key": "EM_audio_guard_hit",
+    "id": 6888,
+    "format": 3,
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 0.34346938775510205
+  },
+  {
+    "key": "EM_audio_phase_sword",
+    "id": 6889,
+    "format": 3,
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 1.5189795918367346
+  },
+  {
+    "key": "EM_audio_phase_element_0",
+    "id": 6890,
+    "format": 3,
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 1.2149886621315193
+  },
+  {
+    "key": "EM_audio_phase_element_1",
+    "id": 6891,
+    "format": 3,
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 1.2149886621315193
+  },
+  {
+    "key": "EM_audio_phase_element_2",
+    "id": 6892,
+    "format": 3,
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 1.2149886621315193
+  },
+  {
+    "key": "EM_audio_phase_element_3",
+    "id": 6893,
+    "format": 3,
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 1.2149886621315193
+  },
+  {
+    "key": "EM_audio_phase_element_4",
+    "id": 6894,
+    "format": 3,
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 1.2149886621315193
+  },
+  {
+    "key": "DT_audio_voice_3",
+    "id": 6895,
+    "format": 3,
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 0.5750113378684807
+  },
+  {
+    "key": "DT_audio_effort_0",
+    "id": 6896,
+    "format": 3,
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 0.6850113378684807
+  },
+  {
+    "key": "DT_audio_effort_1",
+    "id": 6897,
+    "format": 3,
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 0.5750113378684807
+  },
+  {
+    "key": "DT_audio_effort_2",
+    "id": 6898,
+    "format": 3,
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 0.8250113378684807
+  },
+  {
+    "key": "HX_audio_voice_2",
+    "id": 6899,
+    "format": 3,
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 0.9950113378684807
+  },
+  {
+    "key": "HX_audio_voice_3",
+    "id": 6900,
+    "format": 3,
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 1.2037414965986395
+  },
+  {
+    "key": "HX_audio_effort_0",
+    "id": 6901,
+    "format": 3,
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 0.5834920634920635
+  },
+  {
+    "key": "HX_audio_effort_1",
+    "id": 6902,
+    "format": 3,
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 1.2037414965986395
+  },
+  {
+    "key": "HX_audio_effort_2",
+    "id": 6903,
+    "format": 3,
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 0.9950113378684807
+  },
+  {
+    "key": "XA_audio_voice_3",
+    "id": 6904,
+    "format": 3,
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 1.1050113378684807
+  },
+  {
+    "key": "XA_audio_effort_0",
+    "id": 6905,
+    "format": 3,
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 1.5550113378684807
+  },
+  {
+    "key": "XA_audio_effort_1",
+    "id": 6906,
+    "format": 3,
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 1.1050113378684807
+  },
+  {
+    "key": "XA_audio_effort_2",
+    "id": 6907,
+    "format": 3,
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 1.8250113378684807
+  },
+  {
+    "key": "DT_audio_impact",
+    "id": 6908,
+    "format": 3,
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 0.4450340136054422
+  },
+  {
+    "key": "HX_audio_impact",
+    "id": 6909,
+    "format": 3,
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 0.9304988662131519
+  },
+  {
+    "key": "XA_audio_impact",
+    "id": 6910,
+    "format": 3,
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 0.9550113378684807
+  },
+  {
+    "key": "EM_audio_impact",
+    "id": 6911,
+    "format": 3,
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 0.9550113378684807
+  },
+  {
+    "key": "EM_audio_phase_gate_open",
+    "id": 6912,
+    "format": 3,
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 1.3850113378684807
+  },
+  {
+    "key": "EM_audio_phase_gate_pass",
+    "id": 6913,
+    "format": 3,
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 0.8350113378684807
+  },
+  {
+    "key": "DT_audio_impact_1",
+    "id": 6914,
+    "format": 3,
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 0.3968934240362812
+  },
+  {
+    "key": "DT_audio_impact_2",
+    "id": 6915,
+    "format": 3,
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 0.9550113378684807
+  },
+  {
+    "key": "HX_audio_impact_1",
+    "id": 6916,
+    "format": 3,
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 0.9550113378684807
+  },
+  {
+    "key": "HX_audio_impact_2",
+    "id": 6917,
+    "format": 3,
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 0.9550113378684807
+  },
+  {
+    "key": "XA_audio_impact_1",
+    "id": 6918,
+    "format": 3,
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 0.9550113378684807
+  },
+  {
+    "key": "XA_audio_impact_2",
+    "id": 6919,
+    "format": 3,
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 0.9550113378684807
+  },
+  {
+    "key": "EM_audio_impact_1",
+    "id": 6920,
+    "format": 3,
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 0.9550113378684807
+  },
+  {
+    "key": "EM_audio_impact_2",
+    "id": 6921,
+    "format": 3,
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 0.643718820861678
+  },
+  {
+    "key": "EM_audio_charge_loop",
+    "id": 6922,
+    "format": 3,
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 1.51
+  },
+  {
+    "key": "HERO_audio_received_0",
+    "id": 6923,
+    "format": 3,
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 0.34346938775510205
+  },
+  {
+    "key": "HERO_audio_received_1",
+    "id": 6924,
+    "format": 3,
+    "sampleRate": 44100,
+    "channels": 2,
+    "duration": 0.34346938775510205
+  }
+]

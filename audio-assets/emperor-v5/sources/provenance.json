@@ -1,0 +1,117 @@
+[
+  {
+    "name": "film-saints",
+    "url": "https://www.youtube.com/watch?v=VWyBxp7Hq_E",
+    "start": 4832,
+    "end": 4866,
+    "stemMethod": "MVSEP CDX23 music/effect/dialog separation from original soundtrack",
+    "archivePrefix": "audio-v082/stems/EM-film",
+    "archivedWindowOffset": 4680,
+    "files": [
+      {
+        "file": "audio-assets/emperor-v5/sources/film-saints-dialog.wav",
+        "sha256": "c199e84ec5a50c06718a6eb9486ffaa066674e950a1980b3f39607b0698f8e10"
+      },
+      {
+        "file": "audio-assets/emperor-v5/sources/film-saints-music.wav",
+        "sha256": "9ecc9d30f8ea7d4a52dd80bf9898bda71540f32bcdd6c4b7a2c9eea240340208"
+      },
+      {
+        "file": "audio-assets/emperor-v5/sources/film-saints-effect.wav",
+        "sha256": "950f4ffa0c8d0198bb1cf6b4f7ab548db4b97fb56eda5cd72f905eea6b25c91b"
+      }
+    ]
+  },
+  {
+    "name": "film-hits",
+    "url": "https://www.youtube.com/watch?v=VWyBxp7Hq_E",
+    "start": 4700,
+    "end": 4714,
+    "stemMethod": "MVSEP CDX23 music/effect/dialog separation from original soundtrack",
+    "archivePrefix": "audio-v082/stems/EM-film",
+    "archivedWindowOffset": 4680,
+    "files": [
+      {
+        "file": "audio-assets/emperor-v5/sources/film-hits-dialog.wav",
+        "sha256": "baab4ebb1cd6056665e9ac69943bbce134f6923e3aecb1e22cc514ac2f2bb88a"
+      },
+      {
+        "file": "audio-assets/emperor-v5/sources/film-hits-effect.wav",
+        "sha256": "b1d8a46fdb1c41e3724ae9ea7d4cf1769317ce1a422420bead84e2271da36543"
+      },
+      {
+        "file": "audio-assets/emperor-v5/sources/film-hits-music.wav",
+        "sha256": "9358f975f05bfd50f907f999c13e9683406d7478636fa10757553c390ad2e8f6"
+      }
+    ]
+  },
+  {
+    "name": "tv-hits",
+    "url": "https://www.youtube.com/watch?v=Sf8ntK2i7to",
+    "start": 575,
+    "end": 586,
+    "stemMethod": "MVSEP CDX23 music/effect/dialog separation from original soundtrack",
+    "archivePrefix": "audio-v082/stems/EM51",
+    "archivedWindowOffset": 475,
+    "files": [
+      {
+        "file": "audio-assets/emperor-v5/sources/tv-hits-music.wav",
+        "sha256": "d1c10c0b1dee919d7c7dc0f21607b2fde3235a3660381f7197be3c1e2bfcf9df"
+      },
+      {
+        "file": "audio-assets/emperor-v5/sources/tv-hits-dialog.wav",
+        "sha256": "c8eee4481acc3f52a934ab318a2ea5e7903abb6479823be544a63b9961bc0bad"
+      },
+      {
+        "file": "audio-assets/emperor-v5/sources/tv-hits-effect.wav",
+        "sha256": "bca072ace9c9387aece050a23a52ced5d013bb90374837c12297ae859f17446d"
+      }
+    ]
+  },
+  {
+    "name": "tv-electric",
+    "url": "https://www.youtube.com/watch?v=Sf8ntK2i7to",
+    "start": 629,
+    "end": 642,
+    "stemMethod": "MVSEP CDX23 music/effect/dialog separation from original soundtrack",
+    "archivePrefix": "audio-v083/stems/EM51-electric",
+    "archivedWindowOffset": 620,
+    "files": [
+      {
+        "file": "audio-assets/emperor-v5/sources/tv-electric-music.wav",
+        "sha256": "2a68409b26ddebd326ca67f7888907ff19a6d78648c968e7b0b00ce8e32b8bfe"
+      },
+      {
+        "file": "audio-assets/emperor-v5/sources/tv-electric-effect.wav",
+        "sha256": "4cd2f0a4578ecafbe55f294dd44d6d6258f2ae0cf0c6125df5819c608aca92ca"
+      },
+      {
+        "file": "audio-assets/emperor-v5/sources/tv-electric-dialog.wav",
+        "sha256": "7d1e5a5766230c9c150f1e3b144f0fc409f95ae433ef20d62ef8c2abb8ae7832"
+      }
+    ]
+  },
+  {
+    "name": "film-gates",
+    "url": "https://www.youtube.com/watch?v=VWyBxp7Hq_E",
+    "start": 4975,
+    "end": 5028,
+    "stemMethod": "MVSEP CDX23 music/effect/dialog separation from original soundtrack",
+    "modelSha256": "dbb4db154df7e45a5cb72d1659c48937e757f6d6b0eef8ca4199e6e38f8d8f37",
+    "originalSha256": "7e777ca5ba436ceb3810788cc165ba724494893000b406e3a5fc1a5fe93ddf6b",
+    "files": [
+      {
+        "file": "audio-assets/emperor-v5/sources/film-gates-dialog.wav",
+        "sha256": "f446dc61cfc866670bd8c5fb7d2baa439808829135e5475daa679a85c3d6c3ce"
+      },
+      {
+        "file": "audio-assets/emperor-v5/sources/film-gates-music.wav",
+        "sha256": "d0272fabf5f665a1b1217a16ebb524f1cce5e72f6e54c909a85ae6da53b02da4"
+      },
+      {
+        "file": "audio-assets/emperor-v5/sources/film-gates-effect.wav",
+        "sha256": "22b56c493ec12537bd461739fe7994d7fc015ae68d1f8bbd862a55affa58330b"
+      }
+    ]
+  }
+]

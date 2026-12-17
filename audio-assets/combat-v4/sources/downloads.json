@@ -1,0 +1,41 @@
+[
+  {
+    "key": "punches",
+    "url": "https://opengameart.org/content/37-hitspunches",
+    "links": [
+      "https://opengameart.org/sites/default/files/independent_nu_ljudbank-hits_and_punches.7z"
+    ],
+    "cc0": true
+  },
+  {
+    "key": "metal",
+    "url": "https://opengameart.org/content/metal-impact-sounds",
+    "links": [
+      "https://opengameart.org/sites/default/files/bing1.wav",
+      "https://opengameart.org/sites/default/files/bong1.wav",
+      "https://opengameart.org/sites/default/files/clink1_0.wav",
+      "https://opengameart.org/sites/default/files/clink2.wav",
+      "https://opengameart.org/sites/default/files/clink3.wav",
+      "https://opengameart.org/sites/default/files/thud2.wav",
+      "https://opengameart.org/sites/default/files/thud3.wav"
+    ],
+    "cc0": true
+  },
+  {
+    "key": "earth",
+    "url": "https://opengameart.org/content/earth-element-magic-spell",
+    "links": [
+      "https://opengameart.org/sites/default/files/Earth%20Element%20Magic%20Spell_0.flac",
+      "https://opengameart.org/sites/default/files/Earth%20Element%20Magic%20Spell_3.ogg"
+    ],
+    "cc0": true
+  },
+  {
+    "key": "water",
+    "url": "https://opengameart.org/content/6-short-water-splashes",
+    "links": [
+      "https://opengameart.org/sites/default/files/ezwa-water_splash.7z"
+    ],
+    "cc0": true
+  }
+]

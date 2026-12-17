@@ -1,0 +1,1761 @@
+{
+  "version": "0.134.0",
+  "sampleRate": 44100,
+  "clips": [
+    {
+      "key": "EM_audio_impact",
+      "file": "audio-assets/emperor-v5/clips/EM_audio_impact.wav",
+      "duration": 0.29,
+      "category": "impact",
+      "loop": false,
+      "layers": [
+        {
+          "type": "original-screen-effect",
+          "source": "tv-hits",
+          "start": 578.99,
+          "end": 579.55,
+          "pitchChanged": false,
+          "musicAndDialogueSuppressed": true,
+          "contactAligned": true,
+          "highpass": 85,
+          "lowpass": 10500,
+          "mixGain": 1,
+          "delay": 0
+        },
+        {
+          "type": "licensed-foley",
+          "source": "audio-assets/v1/sources/impact/Audio/impactPunch_heavy_000.ogg",
+          "gain": 1,
+          "rate": 1,
+          "delay": 0.004,
+          "duration": 0.24,
+          "hp": 70,
+          "lp": 2300,
+          "attack": true,
+          "mixGain": 0.24
+        }
+      ],
+      "sha256": "6e9402b5033752eaa661ac10a9f0149bc85f990a4c477d5ba92454f436219e66",
+      "peak": 0.86,
+      "rms": 0.20635,
+      "attackRms": 0.36737,
+      "onsetMs": 0.02,
+      "peakAtMs": 3.99,
+      "bodyBandRatio": 0.99024,
+      "harshBandRatio": 0.0
+    },
+    {
+      "key": "EM_audio_kick_impact_0",
+      "file": "audio-assets/emperor-v5/clips/EM_audio_kick_impact_0.wav",
+      "duration": 0.35,
+      "category": "impact",
+      "loop": false,
+      "layers": [
+        {
+          "type": "original-screen-effect",
+          "source": "film-hits",
+          "start": 4702.05,
+          "end": 4702.65,
+          "pitchChanged": false,
+          "musicAndDialogueSuppressed": true,
+          "contactAligned": true,
+          "highpass": 85,
+          "lowpass": 10500,
+          "mixGain": 1,
+          "delay": 0
+        },
+        {
+          "type": "licensed-foley",
+          "source": "audio-assets/v1/sources/impact/Audio/impactPunch_heavy_000.ogg",
+          "gain": 1,
+          "rate": 1,
+          "delay": 0.003,
+          "duration": 0.24,
+          "hp": 70,
+          "lp": 2300,
+          "attack": true,
+          "mixGain": 0.38
+        }
+      ],
+      "sha256": "3d24539403c393d1ff827de850812375752a2180e503f5b10ec2ec1048c2b790",
+      "peak": 0.87,
+      "rms": 0.14846,
+      "attackRms": 0.2926,
+      "onsetMs": 0.05,
+      "peakAtMs": 25.69,
+      "bodyBandRatio": 0.34704,
+      "harshBandRatio": 0.0392
+    },
+    {
+      "key": "EM_audio_skill_impact_0",
+      "file": "audio-assets/emperor-v5/clips/EM_audio_skill_impact_0.wav",
+      "duration": 0.43,
+      "category": "contact",
+      "loop": false,
+      "layers": [
+        {
+          "type": "original-screen-effect",
+          "source": "tv-hits",
+          "start": 578.99,
+          "end": 579.55,
+          "pitchChanged": false,
+          "musicAndDialogueSuppressed": true,
+          "contactAligned": true,
+          "highpass": 85,
+          "lowpass": 10500,
+          "mixGain": 1,
+          "delay": 0
+        },
+        {
+          "type": "licensed-foley",
+          "source": "audio-assets/v1/sources/impact/Audio/impactPunch_heavy_000.ogg",
+          "gain": 1,
+          "rate": 1,
+          "delay": 0.005,
+          "duration": 0.24,
+          "hp": 70,
+          "lp": 2300,
+          "attack": true,
+          "mixGain": 0.28
+        }
+      ],
+      "sha256": "f97c36ca188e21a19a5e5685ebd37da297da82c60e0b6a85c78b936d27939cc1",
+      "peak": 0.84,
+      "rms": 0.18413,
+      "attackRms": 0.36301,
+      "onsetMs": 0.02,
+      "peakAtMs": 3.99,
+      "bodyBandRatio": 0.98903,
+      "harshBandRatio": 0.0
+    },
+    {
+      "key": "EM_audio_received_0",
+      "file": "audio-assets/emperor-v5/clips/EM_audio_received_0.wav",
+      "duration": 0.26,
+      "category": "impact",
+      "loop": false,
+      "layers": [
+        {
+          "type": "original-screen-effect",
+          "source": "tv-hits",
+          "start": 578.99,
+          "end": 579.55,
+          "pitchChanged": false,
+          "musicAndDialogueSuppressed": true,
+          "contactAligned": true,
+          "highpass": 85,
+          "lowpass": 10500,
+          "mixGain": 0.8,
+          "delay": 0
+        },
+        {
+          "type": "licensed-foley",
+          "source": "audio-assets/v1/sources/impact/Audio/impactPunch_heavy_000.ogg",
+          "gain": 1,
+          "rate": 1,
+          "delay": 0,
+          "duration": 0.24,
+          "hp": 70,
+          "lp": 2300,
+          "attack": true,
+          "mixGain": 0.18
+        }
+      ],
+      "sha256": "1d86e58d4c1f4cb824d6fb6453b127795408ce89a06309a2f418a6ccb82d43b3",
+      "peak": 0.58159,
+      "rms": 0.13929,
+      "attackRms": 0.24132,
+      "onsetMs": 0.05,
+      "peakAtMs": 3.99,
+      "bodyBandRatio": 0.99093,
+      "harshBandRatio": 0.0
+    },
+    {
+      "key": "EM_audio_impact_1",
+      "file": "audio-assets/emperor-v5/clips/EM_audio_impact_1.wav",
+      "duration": 0.29,
+      "category": "impact",
+      "loop": false,
+      "layers": [
+        {
+          "type": "original-screen-effect",
+          "source": "film-hits",
+          "start": 4702.05,
+          "end": 4702.65,
+          "pitchChanged": false,
+          "musicAndDialogueSuppressed": true,
+          "contactAligned": true,
+          "highpass": 85,
+          "lowpass": 10500,
+          "mixGain": 1,
+          "delay": 0
+        },
+        {
+          "type": "licensed-foley",
+          "source": "audio-assets/v1/sources/impact/Audio/impactPunch_heavy_001.ogg",
+          "gain": 1,
+          "rate": 1,
+          "delay": 0.004,
+          "duration": 0.24,
+          "hp": 70,
+          "lp": 2300,
+          "attack": true,
+          "mixGain": 0.24
+        }
+      ],
+      "sha256": "0ed976a9f93580ddaa5a8b71df6185de80c04fe7d9c5960b1113dbd8d42d628f",
+      "peak": 0.86,
+      "rms": 0.16107,
+      "attackRms": 0.29501,
+      "onsetMs": 0.05,
+      "peakAtMs": 3.99,
+      "bodyBandRatio": 0.3405,
+      "harshBandRatio": 0.03814
+    },
+    {
+      "key": "EM_audio_kick_impact_1",
+      "file": "audio-assets/emperor-v5/clips/EM_audio_kick_impact_1.wav",
+      "duration": 0.35,
+      "category": "impact",
+      "loop": false,
+      "layers": [
+        {
+          "type": "original-screen-effect",
+          "source": "film-hits",
+          "start": 4711.03,
+          "end": 4711.65,
+          "pitchChanged": false,
+          "musicAndDialogueSuppressed": true,
+          "contactAligned": true,
+          "highpass": 85,
+          "lowpass": 10500,
+          "mixGain": 1,
+          "delay": 0
+        },
+        {
+          "type": "licensed-foley",
+          "source": "audio-assets/v1/sources/impact/Audio/impactPunch_heavy_001.ogg",
+          "gain": 1,
+          "rate": 1,
+          "delay": 0.003,
+          "duration": 0.24,
+          "hp": 70,
+          "lp": 2300,
+          "attack": true,
+          "mixGain": 0.38
+        }
+      ],
+      "sha256": "6a0bda6e5641ca1f2b3fd5e235fe7246e04750cc5748902d82a8ec907a877418",
+      "peak": 0.87,
+      "rms": 0.15586,
+      "attackRms": 0.25936,
+      "onsetMs": 0.05,
+      "peakAtMs": 3.99,
+      "bodyBandRatio": 0.48262,
+      "harshBandRatio": 0.02
+    },
+    {
+      "key": "EM_audio_skill_impact_1",
+      "file": "audio-assets/emperor-v5/clips/EM_audio_skill_impact_1.wav",
+      "duration": 0.43,
+      "category": "contact",
+      "loop": false,
+      "layers": [
+        {
+          "type": "original-screen-effect",
+          "source": "film-hits",
+          "start": 4702.05,
+          "end": 4702.65,
+          "pitchChanged": false,
+          "musicAndDialogueSuppressed": true,
+          "contactAligned": true,
+          "highpass": 85,
+          "lowpass": 10500,
+          "mixGain": 1,
+          "delay": 0
+        },
+        {
+          "type": "licensed-foley",
+          "source": "audio-assets/v1/sources/impact/Audio/impactPunch_heavy_001.ogg",
+          "gain": 1,
+          "rate": 1,
+          "delay": 0.005,
+          "duration": 0.24,
+          "hp": 70,
+          "lp": 2300,
+          "attack": true,
+          "mixGain": 0.28
+        }
+      ],
+      "sha256": "44252e8f4adfcb0233574bb23a502a6a706b6bf8fd2ddf23af7bdc7bc429775c",
+      "peak": 0.84,
+      "rms": 0.13308,
+      "attackRms": 0.28813,
+      "onsetMs": 0.05,
+      "peakAtMs": 39.52,
+      "bodyBandRatio": 0.34234,
+      "harshBandRatio": 0.03801
+    },
+    {
+      "key": "EM_audio_received_1",
+      "file": "audio-assets/emperor-v5/clips/EM_audio_received_1.wav",
+      "duration": 0.26,
+      "category": "impact",
+      "loop": false,
+      "layers": [
+        {
+          "type": "original-screen-effect",
+          "source": "film-hits",
+          "start": 4702.05,
+          "end": 4702.65,
+          "pitchChanged": false,
+          "musicAndDialogueSuppressed": true,
+          "contactAligned": true,
+          "highpass": 85,
+          "lowpass": 10500,
+          "mixGain": 0.8,
+          "delay": 0
+        },
+        {
+          "type": "licensed-foley",
+          "source": "audio-assets/v1/sources/impact/Audio/impactPunch_heavy_001.ogg",
+          "gain": 1,
+          "rate": 1,
+          "delay": 0,
+          "duration": 0.24,
+          "hp": 70,
+          "lp": 2300,
+          "attack": true,
+          "mixGain": 0.18
+        }
+      ],
+      "sha256": "aa666aea3c31a0630364eb20ace220030171921e2f1a59cd075cd7f62678dbca",
+      "peak": 0.65,
+      "rms": 0.12141,
+      "attackRms": 0.21194,
+      "onsetMs": 0.05,
+      "peakAtMs": 3.99,
+      "bodyBandRatio": 0.35779,
+      "harshBandRatio": 0.03949
+    },
+    {
+      "key": "EM_audio_impact_2",
+      "file": "audio-assets/emperor-v5/clips/EM_audio_impact_2.wav",
+      "duration": 0.29,
+      "category": "impact",
+      "loop": false,
+      "layers": [
+        {
+          "type": "original-screen-effect",
+          "source": "film-hits",
+          "start": 4711.03,
+          "end": 4711.65,
+          "pitchChanged": false,
+          "musicAndDialogueSuppressed": true,
+          "contactAligned": true,
+          "highpass": 85,
+          "lowpass": 10500,
+          "mixGain": 1,
+          "delay": 0
+        },
+        {
+          "type": "licensed-foley",
+          "source": "audio-assets/v1/sources/impact/Audio/impactPunch_heavy_002.ogg",
+          "gain": 1,
+          "rate": 1,
+          "delay": 0.004,
+          "duration": 0.24,
+          "hp": 70,
+          "lp": 2300,
+          "attack": true,
+          "mixGain": 0.24
+        }
+      ],
+      "sha256": "2cc21bf521fd2f9bcb490ce89cf76a08ae4355eb0638cd639678b8c8e838bd17",
+      "peak": 0.86,
+      "rms": 0.15276,
+      "attackRms": 0.23864,
+      "onsetMs": 0.05,
+      "peakAtMs": 3.99,
+      "bodyBandRatio": 0.45475,
+      "harshBandRatio": 0.02275
+    },
+    {
+      "key": "EM_audio_kick_impact_2",
+      "file": "audio-assets/emperor-v5/clips/EM_audio_kick_impact_2.wav",
+      "duration": 0.35,
+      "category": "impact",
+      "loop": false,
+      "layers": [
+        {
+          "type": "original-screen-effect",
+          "source": "tv-hits",
+          "start": 578.99,
+          "end": 579.55,
+          "pitchChanged": false,
+          "musicAndDialogueSuppressed": true,
+          "contactAligned": true,
+          "highpass": 85,
+          "lowpass": 10500,
+          "mixGain": 1,
+          "delay": 0
+        },
+        {
+          "type": "licensed-foley",
+          "source": "audio-assets/v1/sources/impact/Audio/impactPunch_heavy_002.ogg",
+          "gain": 1,
+          "rate": 1,
+          "delay": 0.003,
+          "duration": 0.24,
+          "hp": 70,
+          "lp": 2300,
+          "attack": true,
+          "mixGain": 0.38
+        }
+      ],
+      "sha256": "723e71c963f311cf7eba603a6fd103185d2fe03aac212abffa26600b80093ab6",
+      "peak": 0.87,
+      "rms": 0.18687,
+      "attackRms": 0.34854,
+      "onsetMs": 0.02,
+      "peakAtMs": 21.27,
+      "bodyBandRatio": 0.95973,
+      "harshBandRatio": 0.0
+    },
+    {
+      "key": "EM_audio_skill_impact_2",
+      "file": "audio-assets/emperor-v5/clips/EM_audio_skill_impact_2.wav",
+      "duration": 0.43,
+      "category": "contact",
+      "loop": false,
+      "layers": [
+        {
+          "type": "original-screen-effect",
+          "source": "film-hits",
+          "start": 4711.03,
+          "end": 4711.65,
+          "pitchChanged": false,
+          "musicAndDialogueSuppressed": true,
+          "contactAligned": true,
+          "highpass": 85,
+          "lowpass": 10500,
+          "mixGain": 1,
+          "delay": 0
+        },
+        {
+          "type": "licensed-foley",
+          "source": "audio-assets/v1/sources/impact/Audio/impactPunch_heavy_002.ogg",
+          "gain": 1,
+          "rate": 1,
+          "delay": 0.005,
+          "duration": 0.24,
+          "hp": 70,
+          "lp": 2300,
+          "attack": true,
+          "mixGain": 0.28
+        }
+      ],
+      "sha256": "859eada043dd8dadbc75ca6a1824140caada23dc1a10e3e34c6de2826110599c",
+      "peak": 0.84,
+      "rms": 0.14006,
+      "attackRms": 0.25035,
+      "onsetMs": 0.05,
+      "peakAtMs": 3.99,
+      "bodyBandRatio": 0.45031,
+      "harshBandRatio": 0.01983
+    },
+    {
+      "key": "EM_audio_heavy",
+      "file": "audio-assets/emperor-v5/clips/EM_audio_heavy.wav",
+      "duration": 0.42,
+      "category": "heavy",
+      "loop": false,
+      "layers": [
+        {
+          "type": "original-screen-effect",
+          "source": "film-hits",
+          "start": 4702.05,
+          "end": 4702.65,
+          "pitchChanged": false,
+          "musicAndDialogueSuppressed": true,
+          "contactAligned": true,
+          "highpass": 85,
+          "lowpass": 10500,
+          "mixGain": 1,
+          "delay": 0
+        },
+        {
+          "type": "licensed-foley",
+          "source": "audio-assets/v1/sources/impact/Audio/impactPunch_heavy_002.ogg",
+          "gain": 1,
+          "rate": 1,
+          "delay": 0.004,
+          "duration": 0.34,
+          "hp": 60,
+          "lp": 2600,
+          "attack": true,
+          "mixGain": 0.42
+        }
+      ],
+      "sha256": "747810b1848bd11d878157941b5fed18bc2c360664cec14e8dff776bb6ffadd8",
+      "peak": 0.89,
+      "rms": 0.12682,
+      "attackRms": 0.26801,
+      "onsetMs": 0.05,
+      "peakAtMs": 28.98,
+      "bodyBandRatio": 0.34854,
+      "harshBandRatio": 0.0399
+    },
+    {
+      "key": "EM_audio_heavy_k",
+      "file": "audio-assets/emperor-v5/clips/EM_audio_heavy_k.wav",
+      "duration": 0.42,
+      "category": "heavy",
+      "loop": false,
+      "layers": [
+        {
+          "type": "original-screen-effect",
+          "source": "film-hits",
+          "start": 4711.03,
+          "end": 4711.65,
+          "pitchChanged": false,
+          "musicAndDialogueSuppressed": true,
+          "contactAligned": true,
+          "highpass": 85,
+          "lowpass": 10500,
+          "mixGain": 1,
+          "delay": 0
+        },
+        {
+          "type": "licensed-foley",
+          "source": "audio-assets/v1/sources/impact/Audio/impactPunch_heavy_003.ogg",
+          "gain": 1,
+          "rate": 1,
+          "delay": 0.004,
+          "duration": 0.34,
+          "hp": 60,
+          "lp": 2600,
+          "attack": true,
+          "mixGain": 0.42
+        }
+      ],
+      "sha256": "cd43901e2ac22a48c048744b0f8de138a4c75ca94ec3fa877ae85d7754368744",
+      "peak": 0.89,
+      "rms": 0.15543,
+      "attackRms": 0.28751,
+      "onsetMs": 0.05,
+      "peakAtMs": 3.99,
+      "bodyBandRatio": 0.43405,
+      "harshBandRatio": 0.01849
+    },
+    {
+      "key": "EM_audio_contact_blade_0",
+      "file": "audio-assets/emperor-v5/clips/EM_audio_contact_blade_0.wav",
+      "duration": 0.48,
+      "category": "contact",
+      "loop": false,
+      "layers": [
+        {
+          "type": "original-screen-effect",
+          "source": "film-saints",
+          "start": 4846.23,
+          "end": 4846.9,
+          "pitchChanged": false,
+          "musicAndDialogueSuppressed": true,
+          "contactAligned": true,
+          "highpass": 85,
+          "lowpass": 10500,
+          "mixGain": 1,
+          "delay": 0
+        },
+        {
+          "type": "original-screen-effect",
+          "source": "tv-hits",
+          "start": 578.99,
+          "end": 579.55,
+          "pitchChanged": false,
+          "musicAndDialogueSuppressed": true,
+          "contactAligned": true,
+          "highpass": 85,
+          "lowpass": 10500,
+          "mixGain": 0.18,
+          "delay": 0
+        }
+      ],
+      "sha256": "2d0a9394e016160efb20105e4877f19b5d2dc846cc4880124330c67f9df7170b",
+      "peak": 0.83,
+      "rms": 0.07811,
+      "attackRms": 0.19751,
+      "onsetMs": 0.05,
+      "peakAtMs": 3.99,
+      "bodyBandRatio": 0.8091,
+      "harshBandRatio": 0.00094
+    },
+    {
+      "key": "EM_audio_contact_blade_1",
+      "file": "audio-assets/emperor-v5/clips/EM_audio_contact_blade_1.wav",
+      "duration": 0.48,
+      "category": "contact",
+      "loop": false,
+      "layers": [
+        {
+          "type": "original-screen-effect",
+          "source": "film-saints",
+          "start": 4843.3,
+          "end": 4843.95,
+          "pitchChanged": false,
+          "musicAndDialogueSuppressed": true,
+          "contactAligned": true,
+          "highpass": 85,
+          "lowpass": 10500,
+          "mixGain": 1,
+          "delay": 0
+        },
+        {
+          "type": "original-screen-effect",
+          "source": "film-hits",
+          "start": 4702.05,
+          "end": 4702.65,
+          "pitchChanged": false,
+          "musicAndDialogueSuppressed": true,
+          "contactAligned": true,
+          "highpass": 85,
+          "lowpass": 10500,
+          "mixGain": 0.18,
+          "delay": 0
+        }
+      ],
+      "sha256": "04a7b0fdaf87c0994bd2435e27a3a77d1930cc569817369091600862f7d3ec2a",
+      "peak": 0.83,
+      "rms": 0.14516,
+      "attackRms": 0.30456,
+      "onsetMs": 0.02,
+      "peakAtMs": 3.99,
+      "bodyBandRatio": 0.02272,
+      "harshBandRatio": 0.0013
+    },
+    {
+      "key": "EM_audio_contact_seal_0",
+      "file": "audio-assets/emperor-v5/clips/EM_audio_contact_seal_0.wav",
+      "duration": 0.48,
+      "category": "contact",
+      "loop": false,
+      "layers": [
+        {
+          "type": "original-screen-effect",
+          "source": "tv-electric",
+          "start": 630.45,
+          "end": 631.1,
+          "pitchChanged": false,
+          "musicAndDialogueSuppressed": true,
+          "contactAligned": false,
+          "highpass": 150,
+          "lowpass": 6500,
+          "mixGain": 1,
+          "delay": 0
+        },
+        {
+          "type": "original-screen-effect",
+          "source": "tv-hits",
+          "start": 578.99,
+          "end": 579.55,
+          "pitchChanged": false,
+          "musicAndDialogueSuppressed": true,
+          "contactAligned": true,
+          "highpass": 85,
+          "lowpass": 10500,
+          "mixGain": 0.18,
+          "delay": 0
+        }
+      ],
+      "sha256": "b55fa8525529605b563adebecc7637ac74068a316ab7eef7c82415545887848b",
+      "peak": 0.83,
+      "rms": 0.15881,
+      "attackRms": 0.21782,
+      "onsetMs": 0.05,
+      "peakAtMs": 319.37,
+      "bodyBandRatio": 0.99238,
+      "harshBandRatio": 0.0
+    },
+    {
+      "key": "EM_audio_contact_seal_1",
+      "file": "audio-assets/emperor-v5/clips/EM_audio_contact_seal_1.wav",
+      "duration": 0.48,
+      "category": "contact",
+      "loop": false,
+      "layers": [
+        {
+          "type": "original-screen-effect",
+          "source": "tv-electric",
+          "start": 640.02,
+          "end": 640.7,
+          "pitchChanged": false,
+          "musicAndDialogueSuppressed": true,
+          "contactAligned": true,
+          "highpass": 140,
+          "lowpass": 7500,
+          "mixGain": 1,
+          "delay": 0
+        },
+        {
+          "type": "original-screen-effect",
+          "source": "film-hits",
+          "start": 4702.05,
+          "end": 4702.65,
+          "pitchChanged": false,
+          "musicAndDialogueSuppressed": true,
+          "contactAligned": true,
+          "highpass": 85,
+          "lowpass": 10500,
+          "mixGain": 0.18,
+          "delay": 0
+        }
+      ],
+      "sha256": "0ff7a0c8344c585eb2459446e9c194863f82aeded9e44b84ad90bc46a54f3fe1",
+      "peak": 0.83,
+      "rms": 0.14212,
+      "attackRms": 0.25567,
+      "onsetMs": 0.16,
+      "peakAtMs": 3.99,
+      "bodyBandRatio": 0.96585,
+      "harshBandRatio": 0.00103
+    },
+    {
+      "key": "EM_audio_contact_shot_0",
+      "file": "audio-assets/emperor-v5/clips/EM_audio_contact_shot_0.wav",
+      "duration": 0.48,
+      "category": "contact",
+      "loop": false,
+      "layers": [
+        {
+          "type": "original-screen-effect",
+          "source": "tv-electric",
+          "start": 640.02,
+          "end": 640.7,
+          "pitchChanged": false,
+          "musicAndDialogueSuppressed": true,
+          "contactAligned": true,
+          "highpass": 140,
+          "lowpass": 7500,
+          "mixGain": 1,
+          "delay": 0
+        },
+        {
+          "type": "original-screen-effect",
+          "source": "tv-hits",
+          "start": 578.99,
+          "end": 579.55,
+          "pitchChanged": false,
+          "musicAndDialogueSuppressed": true,
+          "contactAligned": true,
+          "highpass": 85,
+          "lowpass": 10500,
+          "mixGain": 0.18,
+          "delay": 0
+        }
+      ],
+      "sha256": "502b3b8584ff5cd901bb6153d7b7a2b0e3e2116e3419fd9448dcbbd960f86f29",
+      "peak": 0.83,
+      "rms": 0.14597,
+      "attackRms": 0.26566,
+      "onsetMs": 0.18,
+      "peakAtMs": 3.99,
+      "bodyBandRatio": 0.98243,
+      "harshBandRatio": 0.0
+    },
+    {
+      "key": "EM_audio_contact_shot_1",
+      "file": "audio-assets/emperor-v5/clips/EM_audio_contact_shot_1.wav",
+      "duration": 0.48,
+      "category": "contact",
+      "loop": false,
+      "layers": [
+        {
+          "type": "original-screen-effect",
+          "source": "film-gates",
+          "start": 5003.34,
+          "end": 5004.1,
+          "pitchChanged": false,
+          "musicAndDialogueSuppressed": true,
+          "contactAligned": true,
+          "highpass": 85,
+          "lowpass": 10500,
+          "mixGain": 1,
+          "delay": 0
+        },
+        {
+          "type": "original-screen-effect",
+          "source": "film-hits",
+          "start": 4702.05,
+          "end": 4702.65,
+          "pitchChanged": false,
+          "musicAndDialogueSuppressed": true,
+          "contactAligned": true,
+          "highpass": 85,
+          "lowpass": 10500,
+          "mixGain": 0.18,
+          "delay": 0
+        }
+      ],
+      "sha256": "418db292437d47644b16f829591e6ec53a4af79a2fe39133f8dd65c53b823e4f",
+      "peak": 0.83,
+      "rms": 0.1134,
+      "attackRms": 0.26052,
+      "onsetMs": 0.02,
+      "peakAtMs": 3.79,
+      "bodyBandRatio": 0.49689,
+      "harshBandRatio": 0.08465
+    },
+    {
+      "key": "EM_audio_contact_finisher_0",
+      "file": "audio-assets/emperor-v5/clips/EM_audio_contact_finisher_0.wav",
+      "duration": 0.65,
+      "category": "contact",
+      "loop": false,
+      "layers": [
+        {
+          "type": "original-screen-effect",
+          "source": "film-gates",
+          "start": 5003.34,
+          "end": 5004.1,
+          "pitchChanged": false,
+          "musicAndDialogueSuppressed": true,
+          "contactAligned": true,
+          "highpass": 85,
+          "lowpass": 10500,
+          "mixGain": 1,
+          "delay": 0
+        },
+        {
+          "type": "original-screen-effect",
+          "source": "tv-hits",
+          "start": 578.99,
+          "end": 579.55,
+          "pitchChanged": false,
+          "musicAndDialogueSuppressed": true,
+          "contactAligned": true,
+          "highpass": 85,
+          "lowpass": 10500,
+          "mixGain": 0.18,
+          "delay": 0
+        }
+      ],
+      "sha256": "c80f30cbba79d855c331ee8d8082bf716ab993a7e849bdef02a618e09dbaa290",
+      "peak": 0.83,
+      "rms": 0.0998,
+      "attackRms": 0.26469,
+      "onsetMs": 0.02,
+      "peakAtMs": 8.89,
+      "bodyBandRatio": 0.54128,
+      "harshBandRatio": 0.0803
+    },
+    {
+      "key": "EM_audio_contact_finisher_1",
+      "file": "audio-assets/emperor-v5/clips/EM_audio_contact_finisher_1.wav",
+      "duration": 0.65,
+      "category": "contact",
+      "loop": false,
+      "layers": [
+        {
+          "type": "original-screen-effect",
+          "source": "film-saints",
+          "start": 4854.0,
+          "end": 4854.85,
+          "pitchChanged": false,
+          "musicAndDialogueSuppressed": true,
+          "contactAligned": true,
+          "highpass": 85,
+          "lowpass": 10500,
+          "mixGain": 1,
+          "delay": 0
+        },
+        {
+          "type": "original-screen-effect",
+          "source": "film-hits",
+          "start": 4702.05,
+          "end": 4702.65,
+          "pitchChanged": false,
+          "musicAndDialogueSuppressed": true,
+          "contactAligned": true,
+          "highpass": 85,
+          "lowpass": 10500,
+          "mixGain": 0.18,
+          "delay": 0
+        }
+      ],
+      "sha256": "1112d1300525247dca9ccd1db6163206af3be5f85a5a0e296a2145e2c13eb9c4",
+      "peak": 0.83,
+      "rms": 0.10425,
+      "attackRms": 0.2468,
+      "onsetMs": 0.16,
+      "peakAtMs": 3.99,
+      "bodyBandRatio": 0.3658,
+      "harshBandRatio": 0.03817
+    },
+    {
+      "key": "EM_audio_prepare_2",
+      "file": "audio-assets/emperor-v5/clips/EM_audio_prepare_2.wav",
+      "duration": 0.28,
+      "category": "prepare",
+      "loop": false,
+      "layers": [
+        {
+          "type": "original-screen-effect",
+          "source": "film-gates",
+          "start": 4997.02,
+          "end": 4997.3,
+          "pitchChanged": false,
+          "musicAndDialogueSuppressed": true,
+          "contactAligned": false,
+          "highpass": 110,
+          "lowpass": 10500,
+          "mixGain": 1,
+          "delay": 0
+        }
+      ],
+      "sha256": "6b675f707f5816f0e610925638d3a1fdc066b2213db11d40b0b22088f5068a50",
+      "peak": 0.5,
+      "rms": 0.05569,
+      "attackRms": 0.01144,
+      "onsetMs": 0.7,
+      "peakAtMs": 115.06,
+      "bodyBandRatio": 0.4682,
+      "harshBandRatio": 0.14121
+    },
+    {
+      "key": "EM_audio_phase_gate_open",
+      "file": "audio-assets/emperor-v5/clips/EM_audio_phase_gate_open.wav",
+      "duration": 0.5,
+      "category": "release",
+      "loop": false,
+      "layers": [
+        {
+          "type": "original-screen-effect",
+          "source": "film-gates",
+          "start": 5001.78,
+          "end": 5002.3,
+          "pitchChanged": false,
+          "musicAndDialogueSuppressed": true,
+          "contactAligned": false,
+          "highpass": 75,
+          "lowpass": 10500,
+          "mixGain": 1,
+          "delay": 0
+        }
+      ],
+      "sha256": "9c0b6dde6fc33ad4bfb9582685720330582c3024d9cba5ae81558a0cfe61c906",
+      "peak": 0.82,
+      "rms": 0.15691,
+      "attackRms": 0.09698,
+      "onsetMs": 0.16,
+      "peakAtMs": 196.37,
+      "bodyBandRatio": 0.4318,
+      "harshBandRatio": 0.03515
+    },
+    {
+      "key": "EM_audio_phase_gate_pass",
+      "file": "audio-assets/emperor-v5/clips/EM_audio_phase_gate_pass.wav",
+      "duration": 0.2,
+      "category": "release",
+      "loop": false,
+      "layers": [
+        {
+          "type": "original-screen-effect",
+          "source": "film-gates",
+          "start": 4997.85,
+          "end": 4998.07,
+          "pitchChanged": false,
+          "musicAndDialogueSuppressed": true,
+          "contactAligned": false,
+          "highpass": 75,
+          "lowpass": 10500,
+          "mixGain": 1,
+          "delay": 0
+        }
+      ],
+      "sha256": "ab9f8745dcd8e2d5f7d5390d09683009bd8464d6f68feff66ff7a47fc34f8d10",
+      "peak": 0.58,
+      "rms": 0.05012,
+      "attackRms": 0.01356,
+      "onsetMs": 0.77,
+      "peakAtMs": 115.19,
+      "bodyBandRatio": 0.5323,
+      "harshBandRatio": 0.12462
+    },
+    {
+      "key": "EM_audio_release_2",
+      "file": "audio-assets/emperor-v5/clips/EM_audio_release_2.wav",
+      "duration": 0.85,
+      "category": "release",
+      "loop": false,
+      "layers": [
+        {
+          "type": "original-screen-effect",
+          "source": "film-gates",
+          "start": 5003.3,
+          "end": 5004.16,
+          "pitchChanged": false,
+          "musicAndDialogueSuppressed": true,
+          "contactAligned": false,
+          "highpass": 75,
+          "lowpass": 10500,
+          "mixGain": 1,
+          "delay": 0
+        }
+      ],
+      "sha256": "e1142e2c87293a9fffdde1dc5b5e1a5c29c266e3f930d4e6c4f5efa76814ea8f",
+      "peak": 0.82,
+      "rms": 0.1157,
+      "attackRms": 0.05878,
+      "onsetMs": 0.68,
+      "peakAtMs": 188.82,
+      "bodyBandRatio": 0.4221,
+      "harshBandRatio": 0.09148
+    },
+    {
+      "key": "EM_audio_prepare_5",
+      "file": "audio-assets/emperor-v5/clips/EM_audio_prepare_5.wav",
+      "duration": 0.52,
+      "category": "prepare",
+      "loop": false,
+      "layers": [
+        {
+          "type": "original-screen-effect",
+          "source": "film-saints",
+          "start": 4833.58,
+          "end": 4834.1,
+          "pitchChanged": false,
+          "musicAndDialogueSuppressed": true,
+          "contactAligned": false,
+          "highpass": 110,
+          "lowpass": 10500,
+          "mixGain": 1,
+          "delay": 0
+        }
+      ],
+      "sha256": "f84ab493ec5370c75e068dc2da8169176bc09c5479f4cf1ea81885f28a50341a",
+      "peak": 0.5,
+      "rms": 0.06969,
+      "attackRms": 0.01435,
+      "onsetMs": 0.7,
+      "peakAtMs": 230.16,
+      "bodyBandRatio": 0.27459,
+      "harshBandRatio": 0.0397
+    },
+    {
+      "key": "EM_audio_phase_sword",
+      "file": "audio-assets/emperor-v5/clips/EM_audio_phase_sword.wav",
+      "duration": 0.65,
+      "category": "release",
+      "loop": false,
+      "layers": [
+        {
+          "type": "original-screen-effect",
+          "source": "film-saints",
+          "start": 4846.2,
+          "end": 4846.88,
+          "pitchChanged": false,
+          "musicAndDialogueSuppressed": true,
+          "contactAligned": false,
+          "highpass": 75,
+          "lowpass": 10500,
+          "mixGain": 1,
+          "delay": 0
+        }
+      ],
+      "sha256": "322ad88294f97dd40e2c36777df32eb9f9616ed602cc54fd5d33114594ce3503",
+      "peak": 0.82,
+      "rms": 0.10539,
+      "attackRms": 0.06351,
+      "onsetMs": 0.27,
+      "peakAtMs": 221.38,
+      "bodyBandRatio": 0.81256,
+      "harshBandRatio": 0.0021
+    },
+    {
+      "key": "EM_audio_release_5",
+      "file": "audio-assets/emperor-v5/clips/EM_audio_release_5.wav",
+      "duration": 1.0,
+      "category": "release",
+      "loop": false,
+      "layers": [
+        {
+          "type": "original-screen-effect",
+          "source": "film-saints",
+          "start": 4853.96,
+          "end": 4855.0,
+          "pitchChanged": false,
+          "musicAndDialogueSuppressed": true,
+          "contactAligned": false,
+          "highpass": 75,
+          "lowpass": 10500,
+          "mixGain": 1,
+          "delay": 0
+        }
+      ],
+      "sha256": "198362e158bad0c27e5c1b509084b11c87144882f86a39cef81f240c290ac945",
+      "peak": 0.82,
+      "rms": 0.1689,
+      "attackRms": 0.13319,
+      "onsetMs": 0.23,
+      "peakAtMs": 84.63,
+      "bodyBandRatio": 0.31675,
+      "harshBandRatio": 0.02472
+    },
+    {
+      "key": "EM_audio_prepare_0",
+      "file": "audio-assets/emperor-v5/clips/EM_audio_prepare_0.wav",
+      "duration": 0.22,
+      "category": "prepare",
+      "loop": false,
+      "layers": [
+        {
+          "type": "original-screen-effect",
+          "source": "film-saints",
+          "start": 4841.32,
+          "end": 4841.56,
+          "pitchChanged": false,
+          "musicAndDialogueSuppressed": true,
+          "contactAligned": false,
+          "highpass": 110,
+          "lowpass": 10500,
+          "mixGain": 1,
+          "delay": 0
+        }
+      ],
+      "sha256": "9c8b10f44ce751b584f964cb800287a96f4f40d97e27fc27b97b99366718e265",
+      "peak": 0.39663,
+      "rms": 0.0839,
+      "attackRms": 0.05758,
+      "onsetMs": 0.14,
+      "peakAtMs": 159.71,
+      "bodyBandRatio": 0.57745,
+      "harshBandRatio": 0.0003
+    },
+    {
+      "key": "EM_audio_release_0",
+      "file": "audio-assets/emperor-v5/clips/EM_audio_release_0.wav",
+      "duration": 0.5,
+      "category": "release",
+      "loop": false,
+      "layers": [
+        {
+          "type": "original-screen-effect",
+          "source": "film-saints",
+          "start": 4843.3,
+          "end": 4843.85,
+          "pitchChanged": false,
+          "musicAndDialogueSuppressed": true,
+          "contactAligned": false,
+          "highpass": 75,
+          "lowpass": 10500,
+          "mixGain": 1,
+          "delay": 0
+        }
+      ],
+      "sha256": "1e2454c2bf999bee8d9323c1e8e6cc15598039b976eba128d3aacb15e8a5773a",
+      "peak": 0.46284,
+      "rms": 0.16596,
+      "attackRms": 0.11943,
+      "onsetMs": 0.36,
+      "peakAtMs": 171.2,
+      "bodyBandRatio": 0.01077,
+      "harshBandRatio": 5e-05
+    },
+    {
+      "key": "EM_audio_prepare_1",
+      "file": "audio-assets/emperor-v5/clips/EM_audio_prepare_1.wav",
+      "duration": 0.36,
+      "category": "prepare",
+      "loop": false,
+      "layers": [
+        {
+          "type": "original-screen-effect",
+          "source": "tv-electric",
+          "start": 630.45,
+          "end": 630.83,
+          "pitchChanged": false,
+          "musicAndDialogueSuppressed": true,
+          "contactAligned": false,
+          "highpass": 110,
+          "lowpass": 10500,
+          "mixGain": 1,
+          "delay": 0
+        }
+      ],
+      "sha256": "aad06ef5360124201d6423b1ea397bbdb981c5bc7a8e71a9257364ee4a5bcdbc",
+      "peak": 0.5,
+      "rms": 0.05417,
+      "attackRms": 0.01165,
+      "onsetMs": 0.43,
+      "peakAtMs": 319.37,
+      "bodyBandRatio": 0.97949,
+      "harshBandRatio": 0.0
+    },
+    {
+      "key": "EM_audio_release_1",
+      "file": "audio-assets/emperor-v5/clips/EM_audio_release_1.wav",
+      "duration": 0.62,
+      "category": "release",
+      "loop": false,
+      "layers": [
+        {
+          "type": "original-screen-effect",
+          "source": "tv-electric",
+          "start": 633.08,
+          "end": 633.75,
+          "pitchChanged": false,
+          "musicAndDialogueSuppressed": true,
+          "contactAligned": false,
+          "highpass": 75,
+          "lowpass": 10500,
+          "mixGain": 1,
+          "delay": 0
+        }
+      ],
+      "sha256": "f305badfd95c2bbaf8de945a94515744e8d5b2a62fbc7c02e9a30099cb6f318c",
+      "peak": 0.77929,
+      "rms": 0.16627,
+      "attackRms": 0.23233,
+      "onsetMs": 0.07,
+      "peakAtMs": 60.2,
+      "bodyBandRatio": 0.39739,
+      "harshBandRatio": 4e-05
+    },
+    {
+      "key": "EM_audio_prepare_3",
+      "file": "audio-assets/emperor-v5/clips/EM_audio_prepare_3.wav",
+      "duration": 0.23,
+      "category": "prepare",
+      "loop": false,
+      "layers": [
+        {
+          "type": "original-screen-effect",
+          "source": "tv-electric",
+          "start": 639.76,
+          "end": 640.02,
+          "pitchChanged": false,
+          "musicAndDialogueSuppressed": true,
+          "contactAligned": false,
+          "highpass": 110,
+          "lowpass": 10500,
+          "mixGain": 1,
+          "delay": 0
+        }
+      ],
+      "sha256": "f822b04bef2a75605e156264d8a6d08cc87768fff531413cd16d2c183786430a",
+      "peak": 0.26569,
+      "rms": 0.08655,
+      "attackRms": 0.10117,
+      "onsetMs": 0.09,
+      "peakAtMs": 19.14,
+      "bodyBandRatio": 0.99258,
+      "harshBandRatio": 0.0
+    },
+    {
+      "key": "EM_audio_release_3",
+      "file": "audio-assets/emperor-v5/clips/EM_audio_release_3.wav",
+      "duration": 0.48,
+      "category": "release",
+      "loop": false,
+      "layers": [
+        {
+          "type": "original-screen-effect",
+          "source": "tv-electric",
+          "start": 640.02,
+          "end": 640.55,
+          "pitchChanged": false,
+          "musicAndDialogueSuppressed": true,
+          "contactAligned": false,
+          "highpass": 75,
+          "lowpass": 10500,
+          "mixGain": 1,
+          "delay": 0
+        }
+      ],
+      "sha256": "dfaf154cc3812a6188dd72d9e2bdbd9adc879fcc65af0f2a4fc9f9a882dc76a5",
+      "peak": 0.63546,
+      "rms": 0.16711,
+      "attackRms": 0.14287,
+      "onsetMs": 0.14,
+      "peakAtMs": 298.44,
+      "bodyBandRatio": 0.98195,
+      "harshBandRatio": 0.0
+    },
+    {
+      "key": "EM_audio_prepare_4",
+      "file": "audio-assets/emperor-v5/clips/EM_audio_prepare_4.wav",
+      "duration": 0.48,
+      "category": "prepare",
+      "loop": false,
+      "layers": [
+        {
+          "type": "original-screen-effect",
+          "source": "tv-electric",
+          "start": 630.45,
+          "end": 630.95,
+          "pitchChanged": false,
+          "musicAndDialogueSuppressed": true,
+          "contactAligned": false,
+          "highpass": 110,
+          "lowpass": 10500,
+          "mixGain": 1,
+          "delay": 0
+        }
+      ],
+      "sha256": "e6b63be7f1e60d37c6ba1573af542067faaa2c08931ee7b15e8e0514d9f1ebf5",
+      "peak": 0.5,
+      "rms": 0.07748,
+      "attackRms": 0.01049,
+      "onsetMs": 0.45,
+      "peakAtMs": 363.08,
+      "bodyBandRatio": 0.98743,
+      "harshBandRatio": 0.0
+    },
+    {
+      "key": "EM_audio_release_4",
+      "file": "audio-assets/emperor-v5/clips/EM_audio_release_4.wav",
+      "duration": 0.78,
+      "category": "release",
+      "loop": false,
+      "layers": [
+        {
+          "type": "original-screen-effect",
+          "source": "tv-electric",
+          "start": 633.08,
+          "end": 633.9,
+          "pitchChanged": false,
+          "musicAndDialogueSuppressed": true,
+          "contactAligned": false,
+          "highpass": 75,
+          "lowpass": 10500,
+          "mixGain": 1,
+          "delay": 0
+        }
+      ],
+      "sha256": "9aaaf78dbe62182710e92b7acd298d66cc97b3a2b20554fe21f8bea1a58aa12a",
+      "peak": 0.82,
+      "rms": 0.11006,
+      "attackRms": 0.09095,
+      "onsetMs": 0.09,
+      "peakAtMs": 737.23,
+      "bodyBandRatio": 0.51266,
+      "harshBandRatio": 1e-05
+    },
+    {
+      "key": "EM_audio_pulse",
+      "file": "audio-assets/emperor-v5/clips/EM_audio_pulse.wav",
+      "duration": 0.58,
+      "category": "release",
+      "loop": false,
+      "layers": [
+        {
+          "type": "original-screen-effect",
+          "source": "tv-electric",
+          "start": 640.02,
+          "end": 640.65,
+          "pitchChanged": false,
+          "musicAndDialogueSuppressed": true,
+          "contactAligned": false,
+          "highpass": 75,
+          "lowpass": 10500,
+          "mixGain": 1,
+          "delay": 0
+        }
+      ],
+      "sha256": "b1041bdebcb5117db5b558d21552640e58c1994ad355322147ed0977954358a9",
+      "peak": 0.62518,
+      "rms": 0.1673,
+      "attackRms": 0.14054,
+      "onsetMs": 0.14,
+      "peakAtMs": 298.44,
+      "bodyBandRatio": 0.98435,
+      "harshBandRatio": 0.0
+    },
+    {
+      "key": "EM_audio_phase_element_0",
+      "file": "audio-assets/emperor-v5/clips/EM_audio_phase_element_0.wav",
+      "duration": 0.42,
+      "category": "release",
+      "loop": false,
+      "layers": [
+        {
+          "type": "original-screen-effect",
+          "source": "film-saints",
+          "start": 4834.83,
+          "end": 4835.26,
+          "pitchChanged": false,
+          "musicAndDialogueSuppressed": true,
+          "contactAligned": false,
+          "highpass": 85,
+          "lowpass": 10500,
+          "mixGain": 1,
+          "delay": 0
+        }
+      ],
+      "sha256": "8f1f2e10efe60b1033f2147b988e96dc79457cb136c6ca2e85b200909c127d1d",
+      "peak": 0.61685,
+      "rms": 0.13229,
+      "attackRms": 0.05968,
+      "onsetMs": 0.07,
+      "peakAtMs": 221.41,
+      "bodyBandRatio": 0.28065,
+      "harshBandRatio": 0.05764
+    },
+    {
+      "key": "EM_audio_phase_element_1",
+      "file": "audio-assets/emperor-v5/clips/EM_audio_phase_element_1.wav",
+      "duration": 0.42,
+      "category": "release",
+      "loop": false,
+      "layers": [
+        {
+          "type": "original-screen-effect",
+          "source": "film-saints",
+          "start": 4835.17,
+          "end": 4835.6,
+          "pitchChanged": false,
+          "musicAndDialogueSuppressed": true,
+          "contactAligned": false,
+          "highpass": 85,
+          "lowpass": 10500,
+          "mixGain": 1,
+          "delay": 0
+        }
+      ],
+      "sha256": "39a8ba7f3a50a01027299a3a6e0e0534587a25dfcde873185a75ccca798f3256",
+      "peak": 0.7,
+      "rms": 0.11379,
+      "attackRms": 0.1019,
+      "onsetMs": 0.05,
+      "peakAtMs": 102.09,
+      "bodyBandRatio": 0.25756,
+      "harshBandRatio": 0.17351
+    },
+    {
+      "key": "EM_audio_phase_element_2",
+      "file": "audio-assets/emperor-v5/clips/EM_audio_phase_element_2.wav",
+      "duration": 0.42,
+      "category": "release",
+      "loop": false,
+      "layers": [
+        {
+          "type": "original-screen-effect",
+          "source": "film-saints",
+          "start": 4835.69,
+          "end": 4836.12,
+          "pitchChanged": false,
+          "musicAndDialogueSuppressed": true,
+          "contactAligned": false,
+          "highpass": 85,
+          "lowpass": 10500,
+          "mixGain": 1,
+          "delay": 0
+        }
+      ],
+      "sha256": "9cd00d3101274d19a92a5ecd5b73a0469e51c6c34f67c598f13282605c7a89bc",
+      "peak": 0.7,
+      "rms": 0.11205,
+      "attackRms": 0.01068,
+      "onsetMs": 0.41,
+      "peakAtMs": 106.83,
+      "bodyBandRatio": 0.42788,
+      "harshBandRatio": 0.05916
+    },
+    {
+      "key": "EM_audio_phase_element_3",
+      "file": "audio-assets/emperor-v5/clips/EM_audio_phase_element_3.wav",
+      "duration": 0.42,
+      "category": "release",
+      "loop": false,
+      "layers": [
+        {
+          "type": "original-screen-effect",
+          "source": "film-saints",
+          "start": 4841.3,
+          "end": 4841.7300000000005,
+          "pitchChanged": false,
+          "musicAndDialogueSuppressed": true,
+          "contactAligned": false,
+          "highpass": 85,
+          "lowpass": 10500,
+          "mixGain": 1,
+          "delay": 0
+        }
+      ],
+      "sha256": "0872c6fe153039829aab43ff37efa953ff1a118ad442af1af4f4b45e05ef01aa",
+      "peak": 0.64056,
+      "rms": 0.13492,
+      "attackRms": 0.0841,
+      "onsetMs": 0.2,
+      "peakAtMs": 179.71,
+      "bodyBandRatio": 0.58281,
+      "harshBandRatio": 0.00018
+    },
+    {
+      "key": "EM_audio_phase_element_4",
+      "file": "audio-assets/emperor-v5/clips/EM_audio_phase_element_4.wav",
+      "duration": 0.42,
+      "category": "release",
+      "loop": false,
+      "layers": [
+        {
+          "type": "original-screen-effect",
+          "source": "film-saints",
+          "start": 4843.31,
+          "end": 4843.740000000001,
+          "pitchChanged": false,
+          "musicAndDialogueSuppressed": true,
+          "contactAligned": false,
+          "highpass": 85,
+          "lowpass": 10500,
+          "mixGain": 1,
+          "delay": 0
+        }
+      ],
+      "sha256": "c16fa7d0bbb4639146ef743986cea5800db9df468e6de8338468855960261503",
+      "peak": 0.36243,
+      "rms": 0.13457,
+      "attackRms": 0.10457,
+      "onsetMs": 0.2,
+      "peakAtMs": 161.2,
+      "bodyBandRatio": 0.01231,
+      "harshBandRatio": 6e-05
+    },
+    {
+      "key": "EM_audio_charge_loop",
+      "file": "audio-assets/emperor-v5/clips/EM_audio_charge_loop.wav",
+      "duration": 1.5550113378684807,
+      "category": "loop",
+      "loop": true,
+      "layers": [
+        {
+          "type": "original-screen-effect",
+          "source": "tv-electric",
+          "start": 630.45,
+          "end": 632.05,
+          "pitchChanged": false,
+          "musicAndDialogueSuppressed": true,
+          "contactAligned": false,
+          "highpass": 140,
+          "lowpass": 5500,
+          "mixGain": 1,
+          "delay": 0
+        }
+      ],
+      "sha256": "6be07bca0aeff80ae146d4ccb020e977dded584f5d1f1be3e399a687e5e03753",
+      "peak": 0.32,
+      "rms": 0.04214,
+      "attackRms": 0.01625,
+      "onsetMs": 0.02,
+      "peakAtMs": 659.05,
+      "bodyBandRatio": 0.9076,
+      "harshBandRatio": 0.08442
+    },
+    {
+      "key": "EM_audio_guard_hit",
+      "file": "audio-assets/emperor-v5/clips/EM_audio_guard_hit.wav",
+      "duration": 0.32,
+      "category": "contact",
+      "loop": false,
+      "layers": [
+        {
+          "type": "licensed-foley",
+          "source": "audio-assets/combat-v3/sources/shieldhit.wav",
+          "gain": 1,
+          "rate": 1,
+          "delay": 0,
+          "duration": 0.32,
+          "hp": 250,
+          "lp": 6500,
+          "attack": true,
+          "mixGain": 1
+        },
+        {
+          "type": "original-screen-effect",
+          "source": "tv-hits",
+          "start": 578.99,
+          "end": 579.55,
+          "pitchChanged": false,
+          "musicAndDialogueSuppressed": true,
+          "contactAligned": true,
+          "highpass": 85,
+          "lowpass": 10500,
+          "mixGain": 0.18,
+          "delay": 0
+        }
+      ],
+      "sha256": "ca943f5409c306371966f4c931525403dc8b2ae8ab70dd607385e6380f1ffb91",
+      "peak": 0.72,
+      "rms": 0.0908,
+      "attackRms": 0.17414,
+      "onsetMs": 0.2,
+      "peakAtMs": 4.01,
+      "bodyBandRatio": 0.83741,
+      "harshBandRatio": 0.0
+    },
+    {
+      "key": "EM_audio_dodge",
+      "file": "audio-assets/emperor-v5/clips/EM_audio_dodge.wav",
+      "duration": 0.18,
+      "category": "swing",
+      "loop": false,
+      "layers": [
+        {
+          "type": "licensed-foley",
+          "source": "audio-assets/combat-v3/sources/swishes/swishes/swish-7.wav",
+          "gain": 1,
+          "rate": 1,
+          "delay": 0,
+          "duration": 0.16,
+          "hp": 260,
+          "lp": 5000,
+          "attack": false,
+          "mixGain": 1
+        }
+      ],
+      "sha256": "8fba79482b0bf80df87bccea0d068f3c207204303e3cb2590ef00739417d4648",
+      "peak": 0.34808,
+      "rms": 0.07,
+      "attackRms": 0.11214,
+      "onsetMs": 1.02,
+      "peakAtMs": 24.65,
+      "bodyBandRatio": 0.8103,
+      "harshBandRatio": 1e-05
+    },
+    {
+      "key": "EM_audio_melee_0",
+      "file": "audio-assets/emperor-v5/clips/EM_audio_melee_0.wav",
+      "duration": 0.16,
+      "category": "swing",
+      "loop": false,
+      "layers": [
+        {
+          "type": "licensed-foley",
+          "source": "audio-assets/combat-v3/sources/swishes/swishes/swish-7.wav",
+          "gain": 1,
+          "rate": 1,
+          "delay": 0,
+          "duration": 0.15,
+          "hp": 220,
+          "lp": 5500,
+          "attack": false,
+          "mixGain": 1
+        }
+      ],
+      "sha256": "cc75ee3ae52c69c3159f3d3c4b0816d05cbfbb3e492ac1e8304fe80e8061e8ed",
+      "peak": 0.30155,
+      "rms": 0.07,
+      "attackRms": 0.10575,
+      "onsetMs": 1.36,
+      "peakAtMs": 19.46,
+      "bodyBandRatio": 0.73053,
+      "harshBandRatio": 2e-05
+    },
+    {
+      "key": "EM_audio_melee_1",
+      "file": "audio-assets/emperor-v5/clips/EM_audio_melee_1.wav",
+      "duration": 0.16,
+      "category": "swing",
+      "loop": false,
+      "layers": [
+        {
+          "type": "licensed-foley",
+          "source": "audio-assets/combat-v3/sources/swishes/swishes/swish-8.wav",
+          "gain": 1,
+          "rate": 1,
+          "delay": 0,
+          "duration": 0.15,
+          "hp": 220,
+          "lp": 5500,
+          "attack": false,
+          "mixGain": 1
+        }
+      ],
+      "sha256": "18746884a961dc01e027770e12edb5b1f79c0b000bbfd84205967c14676ad6e1",
+      "peak": 0.33382,
+      "rms": 0.07,
+      "attackRms": 0.10573,
+      "onsetMs": 1.93,
+      "peakAtMs": 26.53,
+      "bodyBandRatio": 0.847,
+      "harshBandRatio": 3e-05
+    },
+    {
+      "key": "EM_audio_voice_2",
+      "file": "audio-assets/emperor-v5/clips/EM_audio_voice_2.wav",
+      "duration": 1.78,
+      "category": "original-skill-callout",
+      "loop": false,
+      "layers": [
+        {
+          "type": "original-movie-skill-callout",
+          "source": "film-gates",
+          "start": 4998.74,
+          "end": 5000.52,
+          "pitchChanged": false,
+          "musicSuppressed": true,
+          "syntheticSpeech": false,
+          "mixGain": 1,
+          "delay": 0
+        }
+      ],
+      "sha256": "04f9a3144172e312c9e78d09f51735b6b3cbade1ec4b6277dbc223e0db735f8d",
+      "peak": 0.68,
+      "rms": 0.12796,
+      "attackRms": 0.19034,
+      "onsetMs": 0.11,
+      "peakAtMs": 76.03,
+      "bodyBandRatio": 0.6256,
+      "harshBandRatio": 0.03432
+    },
+    {
+      "key": "EM_audio_voice_5",
+      "file": "audio-assets/emperor-v5/clips/EM_audio_voice_5.wav",
+      "duration": 1.34,
+      "category": "original-skill-callout",
+      "loop": false,
+      "layers": [
+        {
+          "type": "original-movie-skill-callout",
+          "source": "film-saints",
+          "start": 4841.28,
+          "end": 4842.62,
+          "pitchChanged": false,
+          "musicSuppressed": true,
+          "syntheticSpeech": false,
+          "mixGain": 1,
+          "delay": 0
+        }
+      ],
+      "sha256": "d3209a75e4085401310ebfce0bfa649bb73c276558a6e1b488b326ee7e43feaa",
+      "peak": 0.68,
+      "rms": 0.09566,
+      "attackRms": 0.05132,
+      "onsetMs": 0.2,
+      "peakAtMs": 199.71,
+      "bodyBandRatio": 0.6544,
+      "harshBandRatio": 0.00052
+    }
+  ],
+  "replacedDialogue": [
+    "EM_audio_voice_2",
+    "EM_audio_voice_5"
+  ],
+  "removedLines": [
+    "无坚不能摧",
+    "只要团结一心"
+  ],
+  "originalSkillScenes": {
+    "五门必杀": [
+      4998.74,
+      5004.16
+    ],
+    "五圣必杀": [
+      4833.58,
+      4855.0
+    ]
+  },
+  "speechPolicy": "Intact original movie electronic skill cues; no synthetic speech or unrelated TV dialogue",
+  "source": "sources/provenance.json"
+}

@@ -1,0 +1,59 @@
+{
+  "downloaded": "2026-11-16",
+  "license": "CC0 1.0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "newDownloads": [
+    {
+      "author": "StarNinjas",
+      "page": "https://opengameart.org/content/20-sword-sound-effects-attacks-and-clashes",
+      "files": [
+        "https://opengameart.org/sites/default/files/sword_-_starninjas_1.zip",
+        "https://opengameart.org/sites/default/files/sword_clash_-_starninjas_0.zip"
+      ]
+    },
+    {
+      "author": "artisticdude",
+      "page": "https://opengameart.org/content/swishes-sound-pack",
+      "files": ["https://opengameart.org/sites/default/files/swishes.zip"]
+    },
+    {
+      "author": "faxcorp",
+      "page": "https://opengameart.org/content/electricity-game-sound-pack",
+      "files": [
+        "https://opengameart.org/sites/default/files/charge.wav",
+        "https://opengameart.org/sites/default/files/chargestart.wav",
+        "https://opengameart.org/sites/default/files/crackleelectricityloop.wav",
+        "https://opengameart.org/sites/default/files/deathboom.wav",
+        "https://opengameart.org/sites/default/files/groundhit.wav",
+        "https://opengameart.org/sites/default/files/hit.wav",
+        "https://opengameart.org/sites/default/files/shieldhit.wav",
+        "https://opengameart.org/sites/default/files/shieldloop.wav",
+        "https://opengameart.org/sites/default/files/teleport_1.wav",
+        "https://opengameart.org/sites/default/files/turbo.wav",
+        "https://opengameart.org/sites/default/files/powerdown.wav"
+      ]
+    },
+    {
+      "author": "Brian MacIntosh / BMacZero",
+      "page": "https://opengameart.org/content/electricity-sound-effects-0",
+      "files": [
+        "https://opengameart.org/sites/default/files/spark.wav",
+        "https://opengameart.org/sites/default/files/continuousspark.wav"
+      ]
+    }
+  ],
+  "reusedDownloads": [
+    {
+      "author": "Kenney",
+      "page": "https://kenney.nl/assets/impact-sounds",
+      "licenseFile": "audio-assets/v1/sources/impact/License.txt"
+    },
+    {
+      "author": "Kenney",
+      "page": "https://kenney.nl/assets/sci-fi-sounds",
+      "licenseFile": "audio-assets/v1/sources/scifi/License.txt"
+    }
+  ],
+  "mixRecipes": "manifest.json",
+  "sourceHashes": "../../build/combat-audio-qa/asset-checks.json"
+}

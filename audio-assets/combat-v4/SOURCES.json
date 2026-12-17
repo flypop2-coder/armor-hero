@@ -1,0 +1,51 @@
+{
+  "downloaded": "2026-11-16",
+  "newSources": [
+    {
+      "title": "37 hits/punches",
+      "author": "Independent.nu; submitted by qubodup",
+      "url": "https://opengameart.org/content/37-hitspunches",
+      "license": "CC0 1.0",
+      "localEvidence": "sources/punches.html"
+    },
+    {
+      "title": "Metal Impact Sounds",
+      "author": "Brian MacIntosh / BMacZero",
+      "url": "https://opengameart.org/content/metal-impact-sounds",
+      "license": "CC0 1.0",
+      "localEvidence": "sources/metal.html"
+    },
+    {
+      "title": "Earth Element Magic Spell",
+      "author": "qubodup",
+      "url": "https://opengameart.org/content/earth-element-magic-spell",
+      "license": "CC0 1.0",
+      "localEvidence": "sources/earth.html"
+    },
+    {
+      "title": "6 Short water splashes",
+      "author": "ezwa; edited and submitted by qubodup",
+      "url": "https://opengameart.org/content/6-short-water-splashes",
+      "license": "CC0 1.0",
+      "localEvidence": "sources/water.html",
+      "readme": "sources/water/ezwa-water_splash/info.txt"
+    }
+  ],
+  "downloadManifest": "sources/downloaded-files.json",
+  "previousSourceLicenses": "../combat-v3/SOURCES.json",
+  "reuse": [
+    "StarNinjas sword recordings",
+    "artisticdude swishes",
+    "faxcorp electricity",
+    "Brian MacIntosh electricity",
+    "Kenney Impact Sounds",
+    "Kenney Sci-Fi Sounds"
+  ],
+  "processing": [
+    "trim leading silence and align contact transients",
+    "per-armor layered Foley and pitch",
+    "controlled bandpass and transient decay",
+    "gain staging and short release tails"
+  ],
+  "mixRecipes": "manifest.json"
+}
