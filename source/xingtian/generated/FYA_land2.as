@@ -1,0 +1,1 @@
+package { public dynamic class FYA_land2 extends DT_land2 { public function FYA_land2(){super();} } }

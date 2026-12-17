@@ -1,0 +1,1 @@
+package { public dynamic class FYA_die extends DT_die { public function FYA_die(){super();} } }

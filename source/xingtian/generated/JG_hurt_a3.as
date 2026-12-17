@@ -1,0 +1,1 @@
+package { public dynamic class JG_hurt_a3 extends DT_hurt_a3 { public function JG_hurt_a3(){super();} } }

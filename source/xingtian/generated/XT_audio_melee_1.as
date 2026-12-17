@@ -1,0 +1,1 @@
+package { import flash.media.Sound; public class XT_audio_melee_1 extends Sound { public function XT_audio_melee_1(){super();} } }

@@ -1,0 +1,1 @@
+package { import flash.media.Sound; public class XL_audio_impact extends Sound { public function XL_audio_impact(){super();} } }

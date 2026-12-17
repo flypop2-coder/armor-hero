@@ -1,0 +1,1 @@
+package { public dynamic class JG_walk_b extends DT_walk_b { public function JG_walk_b(){super();} } }

@@ -1,0 +1,22 @@
+{
+  "XT-tv.jpg": {
+    "url": "https://pic.baike.soso.com/ugc/baikepic2/1284/20230324231135-2110461425_jpeg_1200_800_241970.jpg/1284",
+    "role": "刑天常态，头盔/装甲/火刑剑参考"
+  },
+  "FYA.jpg": {
+    "url": "https://www.newton.com.tw/wiki/飛影鎧甲",
+    "role": "飞影常态，头盔/装甲/疾影刀参考"
+  },
+  "JG-tv.jpg": {
+    "url": "https://www.bilibili.com/opus/886749440569769984",
+    "role": "金刚常态宣传图册，金黄胸甲/绿色面罩/爆雷钻参考"
+  },
+  "XL.jpg": {
+    "url": "https://zh.moegirl.org.cn/修罗铠甲",
+    "role": "修罗，头盔/紫披风/刀匕配合参考"
+  },
+  "game-style.png": {
+    "source": "原始0.124.9游戏本地运行截图",
+    "role": "仅用作像素画风和显示尺寸参考"
+  }
+}

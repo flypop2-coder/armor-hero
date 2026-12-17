@@ -1,0 +1,235 @@
+{
+  "name": "刑天踏步连拳",
+  "sourceVideo": "刑天踏步连拳-透明母片.mkv",
+  "spritesheet": "刑天踏步连拳-帧图.png",
+  "frameSize": [
+    192,
+    160
+  ],
+  "fps": 48,
+  "sourceFrameCount": 92,
+  "sourceFrameNumbering": "zero-based",
+  "facing": "right",
+  "pivot": [
+    90,
+    148
+  ],
+  "frames": [
+    {
+      "file": "XT-punch-00.png",
+      "sourceFrame": 0,
+      "startMs": 0,
+      "durationMs": 208,
+      "rect": [
+        0,
+        0,
+        192,
+        160
+      ]
+    },
+    {
+      "file": "XT-punch-01.png",
+      "sourceFrame": 10,
+      "startMs": 208,
+      "durationMs": 125,
+      "rect": [
+        192,
+        0,
+        192,
+        160
+      ]
+    },
+    {
+      "file": "XT-punch-02.png",
+      "sourceFrame": 16,
+      "startMs": 333,
+      "durationMs": 84,
+      "rect": [
+        384,
+        0,
+        192,
+        160
+      ]
+    },
+    {
+      "file": "XT-punch-03.png",
+      "sourceFrame": 20,
+      "startMs": 417,
+      "durationMs": 62,
+      "rect": [
+        576,
+        0,
+        192,
+        160
+      ]
+    },
+    {
+      "file": "XT-punch-04.png",
+      "sourceFrame": 23,
+      "startMs": 479,
+      "durationMs": 42,
+      "rect": [
+        768,
+        0,
+        192,
+        160
+      ]
+    },
+    {
+      "file": "XT-punch-05.png",
+      "sourceFrame": 25,
+      "startMs": 521,
+      "durationMs": 41,
+      "rect": [
+        960,
+        0,
+        192,
+        160
+      ]
+    },
+    {
+      "file": "XT-punch-06.png",
+      "sourceFrame": 27,
+      "startMs": 562,
+      "durationMs": 146,
+      "rect": [
+        0,
+        160,
+        192,
+        160
+      ]
+    },
+    {
+      "file": "XT-punch-07.png",
+      "sourceFrame": 34,
+      "startMs": 708,
+      "durationMs": 84,
+      "rect": [
+        192,
+        160,
+        192,
+        160
+      ]
+    },
+    {
+      "file": "XT-punch-08.png",
+      "sourceFrame": 38,
+      "startMs": 792,
+      "durationMs": 125,
+      "rect": [
+        384,
+        160,
+        192,
+        160
+      ]
+    },
+    {
+      "file": "XT-punch-09.png",
+      "sourceFrame": 44,
+      "startMs": 917,
+      "durationMs": 104,
+      "rect": [
+        576,
+        160,
+        192,
+        160
+      ]
+    },
+    {
+      "file": "XT-punch-10.png",
+      "sourceFrame": 49,
+      "startMs": 1021,
+      "durationMs": 62,
+      "rect": [
+        768,
+        160,
+        192,
+        160
+      ]
+    },
+    {
+      "file": "XT-punch-11.png",
+      "sourceFrame": 52,
+      "startMs": 1083,
+      "durationMs": 63,
+      "rect": [
+        960,
+        160,
+        192,
+        160
+      ]
+    },
+    {
+      "file": "XT-punch-12.png",
+      "sourceFrame": 55,
+      "startMs": 1146,
+      "durationMs": 166,
+      "rect": [
+        0,
+        320,
+        192,
+        160
+      ]
+    },
+    {
+      "file": "XT-punch-13.png",
+      "sourceFrame": 63,
+      "startMs": 1312,
+      "durationMs": 126,
+      "rect": [
+        192,
+        320,
+        192,
+        160
+      ]
+    },
+    {
+      "file": "XT-punch-14.png",
+      "sourceFrame": 69,
+      "startMs": 1438,
+      "durationMs": 104,
+      "rect": [
+        384,
+        320,
+        192,
+        160
+      ]
+    },
+    {
+      "file": "XT-punch-15.png",
+      "sourceFrame": 74,
+      "startMs": 1542,
+      "durationMs": 104,
+      "rect": [
+        576,
+        320,
+        192,
+        160
+      ]
+    },
+    {
+      "file": "XT-punch-16.png",
+      "sourceFrame": 79,
+      "startMs": 1646,
+      "durationMs": 125,
+      "rect": [
+        768,
+        320,
+        192,
+        160
+      ]
+    },
+    {
+      "file": "XT-punch-17.png",
+      "sourceFrame": 85,
+      "startMs": 1771,
+      "durationMs": 146,
+      "rect": [
+        960,
+        320,
+        192,
+        160
+      ]
+    }
+  ]
+}

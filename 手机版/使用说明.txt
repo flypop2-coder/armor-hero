@@ -1,0 +1,72 @@
+铠甲勇士 · 手机版 0.1.1
+
+本目录独立于电脑版。沿用 0.135.0 的角色、24 关、像素帧图和内嵌音效。
+
+手机操作
+左下：左右移动、跳跃、下蹲。
+右下：拳、腿/帝皇电球、闪避/帝皇盾，以及当前铠甲的技能按钮。
+支持多指同时按压；帝皇电球支持按住蓄力、松开发射。
+退出、暂停和测试按钮在右侧上方。退出在点击松手后返回主菜单，滑出或取消触摸不会退出。横屏下背景两侧延展，人物保持等比。
+目前触屏操作面板控制 1P，推荐手机单人模式；原游戏双人菜单仍在。
+
+一、在手机浏览器预览
+双击“启动手机预览.command”，电脑和手机连接同一 Wi-Fi。
+在手机浏览器输入终端显示的局域网地址，横屏游玩。
+本地入口先选择“我是手机玩家”或“我是电脑玩家”；两版均可通过“切换版本”返回。
+静态部署请从项目根目录运行 python3 tools/package_web.py，上传 build/web-publish，保留目录结构。
+浏览器网页与抖音小游戏是两个入口，网页部署不等于抖音发布。
+
+二、导入抖音小游戏工程
+1. douyin 是真正的小游戏入口，使用 game.js、tt 触摸/画布 API、TTWebAssembly。
+   不使用小程序 web-view，也不需要把整个 HTML 网页塞入小游戏。
+2. 将 web/assets/armor-mobile.swf 上传到你控制的 HTTPS 静态资源服务器。
+   游戏资源约 44MB，不放入小游戏代码包；压缩后的引擎已放在 douyin/engine 中。
+3. 运行：
+   python3 tools/configure.py --appid 你的tt开头AppID --swf-url https://你的资源域名/armor-mobile.swf
+4. 在抖音开放平台配置该资源地址对应的请求域名。
+5. 抖音开发者工具导入 douyin 文件夹，选择自己的小游戏 AppID，进行真机预览。
+   game.json 已设为 landscape 横屏。代码包约 4MB；无分包配置时低于 20MB 限制。
+6. Android 和 iPhone 均需分别检查画面、声音、触控、切后台恢复及内存占用，再提交平台审核。
+
+0.1.3：移除手机版首页的“闪翼”和“优游共赢”；游戏与引擎并行加载，浏览器引擎支持流式编译。
+网页清理 918 个无引用旧素材，音效使用 192/320 kbps 高码率 MP3 并校正起音延迟；现有帧图像素和动作字节不变。
+HTTP gzip 由浏览器解压；游戏与引擎在当前游戏目录范围内缓存，缓存不可用仍可在线加载。
+
+当前验证范围
+0.1.1 已在 25053RT47C 的系统浏览器实测：长按电球 2.4 秒正常蓄力发射，未出现广告屏蔽菜单；点击退出返回主菜单。
+网页触控层拦截长按菜单、选取、拖拽与原生触摸默认动作，保持多指和蓄力操作。
+已在 Chrome 中通过 tt 兼容测试环境运行相同小游戏模块和真实游戏内容。
+已验证菜单触摸、多指移动攻击、松手停止、取消触摸、五门必杀、电球蓄力发射、
+三种屏幕尺寸及长屏背景，报告见 qa/mobile-verification.json。
+尚未在抖音客户端或抖音开发者工具中完成真机验证；当前未配置 AppID 和线上资源域名，也未发布。
+运行核心需要 WebGL 2、WebAudio 和 TTWebAssembly；不具备这些能力的客户端会提示升级。
+手机系统可能挂起后台小游戏，不能保证系统后台仍持续执行或播放声音。
+内嵌原版配乐和打击音效沿用；电脑版的外置音乐库/导入音频面板尚未移植到抖音容器。
+
+开发与重建
+tools/build_mobile.py：从电脑版产物编译手机版 SWF；不修改电脑版文件。
+重建网页后，在项目根目录依次运行：
+  python3 tools/optimize_web_swf.py
+  python3 tools/package_web.py
+optimize_web_swf.py 调用 compact_web_game.py 生成独立的网页精简产物，保留原始母版；需项目 .venv 中的 NumPy/SciPy。
+package_web.py 同时生成静态 gzip；服务器需要开启 gzip_static。
+tools/build_engine.py：提取已随项目提供的 Ruffle MVP 核心并压缩，需 Node.js。
+tools/bundle_web.py：将同一套小游戏模块生成浏览器预览包。
+tests/mobile.cjs：实际游戏触控和布局验证，需项目现有 Playwright。
+
+官方技术依据
+运行环境/包体限制：https://developer.open-douyin.com/docs/resource/zh-CN/mini-game/develop/guide/dev-guide/bytedance-mini-game
+横屏配置：https://developer.open-douyin.com/docs/resource/zh-CN/mini-game/develop/framework/mini-game-configuration
+TTWebAssembly/压缩支持：https://developer.open-douyin.com/docs/resource/zh-CN/mini-game/guide/minigame/optimization
+
+运行核心来源
+Ruffle 0.6.0，沿用项目已有版本。引擎保留 MIT 与 Apache-2.0 许可文本。
+本目录新增小游戏适配层，Ruffle 上游未提供或认证本项目的抖音适配。
+
+
+抖音真机修复（2026-11-17，上传版本 0.1.27）
+已在 25053RT47C 的已绑定抖音分身验证：首页、选人、战斗、移动、五圣必杀、返回首页。当前仅为测试版本，未提交审核或发布。
+修复：原生 WebGL 画布不能可靠通过 drawImage 上屏，改为复用像素缓冲的 readPixels/putImageData；保存并重置 PACK_ROW_LENGTH 等读取参数，避免进入战斗后停留旧画面。
+原生渲染使用逻辑分辨率，控制读回成本。完整关卡、iOS 和长时间性能尚未验证。
+验证记录：qa/douyin-device-verification.json。
+上传前打包：先 npm install --prefix 手机版/tools，再在项目根目录运行 node 手机版/tools/stage_douyin.cjs build/douyin-upload-新版本号。输出目录必须尚不存在；该脚本转为平台支持的 ES2016 并检查语法。

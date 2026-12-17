@@ -1,0 +1,1 @@
+package { public dynamic class JG_canon_1 extends ArmorActionClip { public function JG_canon_1(){super();} } }

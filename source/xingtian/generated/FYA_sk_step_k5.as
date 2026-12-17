@@ -1,0 +1,1 @@
+package { public dynamic class FYA_sk_step_k5 extends ArmorMeleeClip { public function FYA_sk_step_k5(){super({"name": "飞影腿", "frames": 19, "hit": 5, "activeFrames": 4, "damage": 53, "reach": 138, "step": 4, "advanceStep": 27, "combo": 5, "heavy": true, "chain": 14, "recovery": 16, "hitStop": 2});} } }

@@ -1,0 +1,11 @@
+铠甲勇士激斗传 · Armor Hero
+Copyright 2026 flypop2-coder and contributors
+
+本项目原创部分按 Apache License 2.0 发布。第三方程序、原游戏内容、角色形象、
+商标、影视片段、音乐及其他外部素材保留各自的权利与许可。本仓库的 Apache
+许可不涵盖这些第三方权利。使用或再分发相关内容前，请自行核实授权范围。
+
+Ruffle 0.6.0 (Ruffle contributors) — MIT OR Apache-2.0
+参见 runtime/ruffle/LICENSE_MIT、runtime/ruffle/LICENSE_APACHE 和手机版引擎目录。
+音效来源和许可记录见 audio-assets/combat-v3/SOURCES.json、
+audio-assets/combat-v4/SOURCES.json 和 audio-assets/emperor-v5/README.md。

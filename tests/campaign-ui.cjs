@@ -1,0 +1,51 @@
+const fs=require('node:fs'),path=require('node:path');
+const {chromium}=require(process.env.PLAYWRIGHT_MODULE||'playwright');
+const out=process.env.CAMPAIGN_REPORT_DIR?path.resolve(process.env.CAMPAIGN_REPORT_DIR):path.resolve(__dirname,'../build/campaign-qa');fs.mkdirSync(out,{recursive:true});
+const report={checks:[],errors:[]};let browser,page;
+function check(name,ok,detail){report.checks.push({name,passed:!!ok,detail});if(!ok)throw new Error(name+': '+JSON.stringify(detail));}
+(async()=>{
+ browser=await chromium.launch({headless:true,channel:'chrome',args:['--autoplay-policy=no-user-gesture-required']});
+ page=await browser.newPage({viewport:{width:960,height:720}});
+ page.on('pageerror',e=>report.errors.push(String(e)));
+ const audioRequests=[];page.on('request',r=>{if(r.url().includes('/music/bundled/')&&r.url().endsWith('.m4a'))audioRequests.push(r.url());});
+ const call=(name,...args)=>page.evaluate(([name,args])=>player.ruffle().callExternalInterface(name,...args),[name,args]);
+ await page.goto(process.env.GAME_URL||'http://127.0.0.1:61144/desktop.html?test');
+ await page.waitForFunction(()=>window.player?.armorCampaignState,null,{timeout:60000});
+ check('game starts directly at the main menu',(await call('armorState')).page==='[object MainMenuPage]');
+ check('first load has no campaign introduction',await page.locator('#campaign-intro').count()===0);
+ check('production SWF reports the package version',(await call('armorState')).version===JSON.parse(fs.readFileSync(path.resolve('版本信息.json'),'utf8')).version);
+ check('startup does not fetch bundled songs',audioRequests.length===0,audioRequests.slice());
+ await page.setViewportSize({width:390,height:650});
+ await page.reload();
+ await page.waitForFunction(()=>window.player?.armorCampaignState,null,{timeout:60000});
+ check('reload starts without a blocking introduction',(await call('armorState')).page==='[object MainMenuPage]'&&await page.locator('#campaign-intro').count()===0);
+ await page.setViewportSize({width:960,height:720});
+ await call('armorSelect',5,'story');
+ await page.waitForFunction(()=>player.ruffle().callExternalInterface('armorCampaignState').elitesAdded>=2);
+ await page.locator('#fullscreen-button').click();
+ await page.waitForFunction(()=>document.fullscreenElement?.id==='game-shell');
+ check('fullscreen keeps the same running campaign',(await call('armorCampaignState')).phase==='normal');
+ await page.keyboard.press('Escape');await page.waitForFunction(()=>!document.fullscreenElement);
+ // Let Ruffle apply the canvas resize before using SWF pointer coordinates.
+ await page.waitForTimeout(500);
+ await page.mouse.click(880,37);
+ await page.waitForFunction(()=>player.ruffle().callExternalInterface('armorState').testPanel.open);
+ await page.mouse.click(682,184);
+ await page.locator('#music-library').waitFor({state:'visible'});
+ await page.getByRole('tab',{name:'刑天曲目'}).click();
+ check('all 26 bundled Xingtian tracks remain available',await page.locator('[data-track] .music-play').count()===26);
+ await page.locator('[data-track="xt-opening"] .music-play').click();
+ await page.waitForFunction(()=>{const s=armorMusic.snapshot();return s.activeId==='xt-opening'&&s.playing&&s.position>.1});
+ check('Xingtian soundtrack still plays in game',true);
+ await page.getByRole('tab',{name:'帝皇专属'}).click();
+ await page.locator('[data-track="em-victory"] .music-play').click();
+ await page.waitForFunction(()=>{const s=armorMusic.snapshot();return s.activeId==='em-victory'&&s.playing&&s.position>.1});
+ check('Emperor soundtrack still plays in game',true);
+ await page.locator('#music-resume').click();
+ await page.waitForFunction(()=>!player.ruffle().callExternalInterface('armorState').paused);
+ check('closing the music panel resumes the campaign',(await call('armorCampaignState')).phase==='normal');
+ check('no JavaScript runtime exceptions',report.errors.length===0,report.errors);
+ report.passed=true;
+})().catch(async e=>{report.passed=false;report.failure=String(e);console.error(e);if(page)await page.screenshot({path:path.join(out,'ui-failure.png')});process.exitCode=1;}).finally(async()=>{
+ fs.writeFileSync(path.join(out,'ui-tests.json'),JSON.stringify(report,null,2)+'\n');console.log(JSON.stringify(report));if(browser)await browser.close();
+});

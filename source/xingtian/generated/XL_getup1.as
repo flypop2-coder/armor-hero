@@ -1,0 +1,1 @@
+package { public dynamic class XL_getup1 extends DT_getup1 { public function XL_getup1(){super();} } }

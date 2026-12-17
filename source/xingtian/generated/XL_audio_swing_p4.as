@@ -1,0 +1,1 @@
+package { import flash.media.Sound; public class XL_audio_swing_p4 extends Sound { public function XL_audio_swing_p4(){super();} } }

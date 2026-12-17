@@ -1,0 +1,1 @@
+package { public dynamic class XL_sk_p3 extends ArmorMeleeClip { public function XL_sk_p3(){super({"name": "修罗拳", "frames": 21, "hit": 7, "activeFrames": 4, "damage": 51, "reach": 112, "step": 4, "advanceStep": 18, "combo": 3, "heavy": false, "chain": 16, "recovery": 18, "hitStop": 3});} } }

@@ -1,0 +1,1 @@
+package { public dynamic class FYA_canon_4 extends ArmorActionClip { public function FYA_canon_4(){super();} } }

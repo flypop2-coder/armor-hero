@@ -1,0 +1,21 @@
+{
+  "version": "0.130.2",
+  "sourceSymbol": "DT_canon_2",
+  "sourceFrames": 72,
+  "targetFrames": 40,
+  "contactFrame": 18,
+  "phases": [
+    {"name": "ready", "sourceFrame": 1, "ticks": 2, "scale": 1, "pivot": [0, 0]},
+    {"name": "gather", "sourceFrame": 5, "ticks": 2, "scale": 1, "pivot": [0, 0]},
+    {"name": "crouch", "sourceFrame": 9, "ticks": 2, "scale": 1, "pivot": [0, 0]},
+    {"name": "takeoff", "sourceFrame": 13, "ticks": 3, "scale": 1.1, "pivot": [0, 0]},
+    {"name": "rise", "sourceFrame": 19, "ticks": 3, "scale": 1.1, "pivot": [0, 0]},
+    {"name": "apex", "sourceFrame": 27, "ticks": 2, "scale": 1.1, "pivot": [0, -75]},
+    {"name": "chamber", "sourceFrame": 39, "ticks": 3, "scale": 1.2, "pivot": [0, -75]},
+    {"name": "palm", "sourceFrame": 44, "ticks": 4, "scale": 1.2, "pivot": [0, -75]},
+    {"name": "followThrough", "sourceFrame": 50, "ticks": 4, "scale": 1.2, "pivot": [0, -75]},
+    {"name": "land", "sourceFrame": 56, "ticks": 5, "scale": 1.08, "pivot": [0, 0]},
+    {"name": "recover", "sourceFrame": 64, "ticks": 5, "scale": 1.1, "pivot": [0, 0]},
+    {"name": "idle", "sourceFrame": 69, "ticks": 5, "scale": 1, "pivot": [0, 0]}
+  ]
+}

@@ -1,0 +1,1 @@
+package { import flash.display.MovieClip; public class FYAHead extends MovieClip { public function FYAHead(){super();} } }

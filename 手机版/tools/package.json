@@ -1,0 +1,8 @@
+{
+  "private": true,
+  "description": "Douyin upload staging tools",
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "babylon": "6.18.0"
+  }
+}

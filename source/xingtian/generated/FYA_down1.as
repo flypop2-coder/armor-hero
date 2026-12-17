@@ -1,0 +1,1 @@
+package { public dynamic class FYA_down1 extends DT_down1 { public function FYA_down1(){super();} } }

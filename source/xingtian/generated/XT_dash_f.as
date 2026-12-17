@@ -1,0 +1,1 @@
+package { public dynamic class XT_dash_f extends DT_dash_f { public function XT_dash_f(){super();} } }

@@ -1,0 +1,458 @@
+铠甲勇士激斗传 0.134.2 · 五圣必杀技能栏
+
+帝皇技能栏从5格扩展为6格，五圣必杀常驻显示名称、按键、消耗、伤害和冷却。
+1P 为 H，2P 为 0，可直接点击释放；双人排列保持六格完整可见，能量标记不越界。
+保留原有900能量、3500基础伤害及1440技能帧冷却，技能动作、原声、后台播放与自动通关不变。
+以下为历史版本记录。
+
+铠甲勇士激斗传 0.134.1 · 后台声音继续播放
+
+取消页面失焦、标签页隐藏和其它游戏标签页占用音频时的静音。原配乐、音乐库选曲与战斗声音均可在后台继续。
+音频管理仅在离开页面时停播，恢复页面时恢复可播放状态；不修改播放器音量，不取消手动静音或手动暂停。
+SWF 继续使用 0.134.0，帝皇原声、自动通关和后台执行模式保持有效。
+以下为历史版本记录。
+
+铠甲勇士激斗传 0.134.0 · 帝皇原声与打击音效
+
+帝皇独立替换 49 段声音，五门、五圣使用电影对应动作位置的原声，去除两句无关的 TV 台词。
+拳脚、剑刃、能量、重击重新处理；五圣命中随五行、巨剑、光龙阶段切换音色，穿门声音避免快速叠加。
+原片音轨分离后抑制配乐及对白残留，不合成演员声音；详细时间码与来源见 audio-assets/emperor-v5/。
+人物帧图、伤害、技能时钟、自动通关和24关配置保持不变；后台运行与手动暂停逻辑继续有效。
+
+铠甲勇士激斗传 0.133.1 · 后台继续运行
+
+取消页面失焦与切换标签页时的自动暂停，启用现有 Ruffle 的 mainThread 后台执行模式。
+自动战斗、技能、关卡推进在后台继续，背景音频仍按原策略静音。
+手动暂停、测试面板暂停继续有效，重新获得焦点不会取消玩家主动暂停。
+游戏 SWF 继续使用 0.133.0，人物、音效、战斗和关卡逻辑不变。
+
+铠甲勇士激斗传 0.133.0 · 自动通关模式
+
+测试面板的“自动战斗”中增加“自动通关 · 持续进攻”。主、副玩家可分别选择普通自动战斗或自动通关。
+自动通关主动追击敌人，以连续拳脚和可用攻击技能交替进攻，不执行避险、闪避、跳躲、瞬移或绕路拾取。
+原生能量、冷却、受击恢复和技能动作继续生效；自动模式使用正常键盘控制路径，不直接扣敌人生命或瞬移到出口。
+所有增援和关末守卫清理完成后，角色走到出口附近，才进入下一关；模式在换关后继续。
+第 5、10、15、20 关在胜利后添加原生出口，放在当前战场右侧；第 24 关清除全部 9 只黑魔兽后进入通关画面并停止。
+双人全程自动需要双方开启；只开启一位时，另一位需配合同屏移动。手动按键可临时接管，面板或暂停会释放自动按键。
+原普通自动战斗保留避险和拾取；单人未出场的 2P 与对战模式不可开启自动通关。
+实现源码：source/auto-campaign/；构建脚本：tools/build_auto_campaign.py；检查记录：build/auto-campaign-qa/。
+
+以下为历史版本记录。
+
+铠甲勇士激斗传 0.132.0 · 八套铠甲打击音效强化
+
+针对打击缺少力量感，替换原 272 段音效并增加 86 段独立命中变化，共 358 段。
+炎龙、风鹰原声音保留，其余八套按各自拳脚、武器和技能分别处理。
+地虎：土石重击、裂地刀、碎石尾音；黑犀：硬甲拳击、枪锋穿刺、水压爆发。
+雪獒：重斧金属闷击与短促震雷；帝皇：厚重拳击、明亮剑锋与宽厚能量冲击。
+刑天：利落拳掌、火刑剑切击与快枪爆破；飞影：短促连踢、轻刀快斩与疾影箭。
+金刚：机械重拳、钻头咬合与重炮冲击；修罗：低沉刀锋、魔匕突刺与电弧劈斩。
+普通拳、腿、重拳和重踢采用不同录音；技能命中按武器类型选择，必杀术的三个阶段分别匹配。
+命中音单独分配音量，在技能配音期间保留打击力度；破风、蓄势和较长尾音适当收短、减轻。
+炎龙风鹰原声音、其他原有人声、背景音乐、人物帧图、伤害、动作和关卡配置保留；修罗神魔灭绝劈仍在第 69 帧同步。
+声音与完整配方：audio-assets/combat-v4/；源码：source/combat-audio-v4/；实机检查：build/combat-v4-qa/。
+
+以下为历史版本记录。
+
+铠甲勇士激斗传 0.131.2 · 修罗头部与神魔灭绝劈优化
+
+参考项目内修罗原剧造型图，以内置 image_gen 重新制作头部像素素材。
+统一银色尖顶、金色 V 形额饰、白银色额盘及红色中心、红色目镜和深色面罩，接入 58 套动作、头像与选人图。
+神魔灭绝劈增加 16 个完整姿势，包含刀匕合戟、低位持戟、举戟聚能、重心前移、落劈与收势。
+技能特效增加刃端聚能、双端电弧、紫白分层斩光、地面震荡、裂纹亮线和碎屑，继续采用像素显示。
+人物动作由技能时钟驱动，修复动画先于判定推进的问题；落劈与伤害、专用音效在第 69 技能帧同步。
+保留修罗放大 12% 的显示尺寸、110 帧必杀、1050 伤害、350 范围、750 消耗、560 冷却配置。
+黑暗对决仍无黑魔兽，第 24 关仍为 9 只黑魔兽。
+图集、完整提示词、导入清单：assets/shura-refinement/；实机检查：build/shura-refinement-qa/。
+
+以下为历史版本记录。
+
+铠甲勇士激斗传 0.131.1 · 纯黑暗铠甲对决
+
+第 5、10、15、20 关移除黑魔兽，敌人全部为黑暗炎龙与黑暗风鹰。
+这些关卡从场景构造、普通刷怪入口和测试面板都禁止加入黑魔兽与普通怪兽。
+单人黑暗铠甲总数保留 4、5、6、7 名，双人保留 6、7、8、9 名，全部增援击败后正常过关。
+第 6—9 关仍各有 1 只黑魔兽，第 11—23 关中的普通关各有 2 只；第 24 关仍为 9 只。
+保留 0.131.0 的八套铠甲音效、此前动作优化、黑白技能及移动修复。
+
+以下为历史版本记录；黑暗对决规则以 0.131.1 上述内容为准。
+
+铠甲勇士激斗传 0.131.0 · 八套铠甲打斗音效
+
+炎龙、风鹰原配音保留，其余八套铠甲接入 272 段刀锋、挥击、撞击、爆炸、电流等混音。
+挥击与命中分别触发，技能音效按蓄力、施放和命中分层；帝皇 K 电流循环在松键后淡出。
+刑天、飞影、金刚必杀各阶段使用独立武器声音，修罗必杀不再借用普通瞬移技能声音。
+已验证 38 个技能、24 组拳脚、挥空与命中区别、双人混音、暂停恢复和退出清理。
+炎龙、风鹰原声音，人声、背景音乐和所有人物动作、伤害、关卡逻辑均保留。
+原始来源、混音配方和试听：audio-assets/combat-v3/README.md。
+
+铠甲勇士激斗传 0.130.8 · 刑天四铠动作与技能优化
+
+修罗 58 条人物动作统一放大 12%，以脚底为基准，不改变碰撞和技能判定。
+刑天、飞影、金刚各新增 24 个完整像素姿势，共 72 张；接入每套 28 条攻击动作。
+拳脚动作补足蓄势、伸展、命中、回收；武器连招补足挥击、转向和收势。
+四套铠甲的 20 个技能加入分层像素剑气、炮弹、掌印、地面震荡、命中火花与消散。
+原出招帧数、命中帧、伤害、消耗、冷却及原六套铠甲资源保持不变。
+第 24 关按最新要求改为 9 只黑魔兽，分 2、2、2、2、1 只登场，全部击败后通关。
+动作图集、生成提示词和导入记录：assets/xingtian-motion-v2/。
+
+以下为历史版本记录（历史关卡数量以 0.130.8 上述规则为准）：
+
+铠甲勇士激斗传 0.130.7 · 黑魔兽后期关卡
+
+0.130.7 更新
+第 6—10 关每关 1 只黑魔兽，第 11—23 关每关 2 只；包含第 10、15、20 关黑暗对决。
+黑魔兽独立于普通精英与黑暗铠甲增援计数，不挤占黑暗铠甲名额，过关须击败全部敌人。
+第 24 关改为纯黑魔兽终关，沿用竞技场地图，6 只分 3 批，每批 2 只；前一批死亡动画结束后再出下一批。
+在原生敌人构造入口拦截终关中的普通怪兽和黑暗铠甲；未部署的黑魔兽也计入过关条件。
+两只黑魔兽使用 420 / 640 的接敌距离以错开站位，独立 Boss 挑战保留原来的 475。
+增加双 Boss 总生命条与各自的出招提示；选关面板、开场介绍展示新增配置。
+所有位图、形状、声音和动画时间轴保持逐字节一致，原生战斗钩子与帝皇移动修复、黑暗技能末帧修复保留。
+
+重建：.venv/bin/python tools/build_shadow_campaign.py --ffdec /完整路径/ffdec
+检查：PLAYWRIGHT_MODULE=/完整路径/playwright node tests/shadow-campaign.cjs
+157 项检查通过：24 关数量、多人计数、Boss 阻止提前过关、终关纯 Boss 和单／双人实际通关。
+记录与截图：build/shadow-campaign-qa/。
+
+以下为此前版本记录。
+
+铠甲勇士激斗传 0.130.6 · 帝皇过关移动修复
+
+0.130.6 更新
+原生 KeyMC 的持续按键监听使用 willTrigger 判断，可能把父级 ENTER_FRAME 当作自身已有监听。
+改为 hasEventListener，只检查输入控制器本身；重新绑定时不再漏装持续移动监听。
+KeyMC.init 完成后才标记输入就绪，避免提前补发方向键又被 30 毫秒延迟初始化清空。
+关卡显示期间核对当前输入控制器的移动监听，以及人类/自动输入的方向键按下和松开状态。
+仅同步 A、D、S 和副玩家方向键，不重播 J、K 或跳跃；暂停仍释放按键。
+动画、像素帧、声音、攻击逻辑和关卡规则不变，保留 0.130.5 黑暗技能末帧修复。
+
+重建：.venv/bin/python tools/build_emperor_stage_input.py --ffdec /完整路径/ffdec
+准备检查：.venv/bin/python tools/prepare_stage_input_tests.py --ffdec /完整路径/ffdec
+检查：PLAYWRIGHT_MODULE=/完整路径/playwright node tests/emperor-stage-input.cjs
+49 项检查通过，包含 24 关 A/D 移动、5 次持续按 D 过关、双人帝皇、暂停恢复、J/K 与技能后的移动。
+记录：build/emperor-stage-input-qa/。
+
+以下为此前版本记录。
+
+铠甲勇士激斗传 0.130.5 · 黑暗铠甲收招黑白修复
+
+0.130.5 更新
+原生 ColorChanger 在闪光结束时清空 filters；原生 ActionControl 切换动画后，原逻辑要等角色更新才补黑白。
+在原生滤镜赋值处保留黑暗来源的末级灰度矩阵，并在动作切换完成时立即标记新动画。
+飞行道具与独立特效的末帧推进保留施放者来源，后续生成的特效继续为黑白；绘制前再检查一次。
+普通玩家不进入黑暗着色路径，保持原来的闪光与恢复颜色。
+全部位图、形状、声音和动画时间轴保持逐字节一致，帝皇及地虎近期调整保留。
+
+重建：.venv/bin/python tools/build_dark_final_frame.py --ffdec /完整路径/ffdec
+准备对照检查：.venv/bin/python tools/prepare_dark_final_frame_tests.py --ffdec /完整路径/ffdec
+检查：PLAYWRIGHT_MODULE=/完整路径/playwright node tests/dark-final-frame.cjs
+记录与末帧截图：build/dark-final-frame-qa/。
+
+以下为此前版本记录。
+
+铠甲勇士激斗传 0.130.4 · 帝皇原生动作统一
+
+0.130.4 更新
+J 普通及前进五连拳使用当前游戏已有的帝皇完整姿态，重排蓄势、出拳、收拳、复位。
+五段对应原帝皇五组不同的肩腰及站姿，共 20 个姿态和原待机图，出拳仍在第 4 帧、收拳在第 6 帧。
+原有位图、形状、像素采样和每个姿态的显示矩阵保持，头盔、胸甲、背鳍与其他原动作使用同源素材。
+J/K 角色绘图应用饱和度 0.8、亮度系数 1.04 的温和颜色矩阵，减轻黄调；待机复位图保持原色。
+普通 J 5 条、前进 J 5 条、普通 K 5 条、前进 K 5 条，以及空中 K、空中 J、下蹲 J，共 23 条。
+K 原有动作、手部注册点、蓄力光球和发射特效不变。暂停原本就取消蓄力，恢复后再次按 K 正常释放。
+只调整角色绘图时间轴；全部战斗字节码仅替换版本字符串，地虎近期修改和所有关卡均保留。
+
+重建：.venv/bin/python tools/build_emperor_native_actions.py
+配置和来源：assets/emperor-native-actions/motion.json、manifest.json。
+J 检查：GAME_VERSION=0.130.4 COMBO_REPORT_DIR=build/emperor-unified-qa/j-tests GAME_URL='http://127.0.0.1:61144/?test' PLAYWRIGHT_MODULE=/完整路径/playwright node tests/emperor-combo.cjs
+K 检查：PLAYWRIGHT_MODULE=/完整路径/playwright node tests/emperor-native-k.cjs
+合计 66 项运行检查；结果与实际画面：build/emperor-unified-qa/。
+
+以下为此前版本记录。
+
+铠甲勇士激斗传 0.130.3 · 帝皇拳招色彩比例统一
+
+0.130.3 更新
+以当前帝皇待机、行走帧为颜色及体型参考，修订 J 键五连拳的 25 张全身姿态。
+修正偏棕的金色，提高原有浅金与银色的比例，黑色内衬保持中性色；收窄身形并缩小头盔。
+普通、前进共 10 条拳招同步替换。动作顺序、总帧数、命中、连招窗口、伤害与声音保持。
+图集保持原坐标系，导入沿用 0.130.0 的固定缩放，禁止按缩头后的包围盒重新放大人物。
+原待机与行走资源保持原始字节；地虎远程帧、40 帧裂地掌及全部关卡资源完整保留。
+
+重建：.venv/bin/python tools/build_emperor_consistency.py
+修订图集、参考帧、提示词与逐帧来源：assets/emperor-punch-v3/。
+测试：GAME_VERSION=0.130.3 COMBO_REPORT_DIR=build/emperor-consistency-qa GAME_URL='http://127.0.0.1:61144/?test' PLAYWRIGHT_MODULE=/完整路径/playwright node tests/emperor-combo.cjs
+检查记录与原帧对照：build/emperor-consistency-qa/。
+
+以下为此前版本记录。
+
+铠甲勇士激斗传 0.130.2 · 裂地掌动作优化
+
+0.130.2 更新
+地虎 DT_canon_2 裂地掌重排为 40 帧，原为 72 帧。保持原有 12 个关键姿态与原始像素图。
+起跳、上升、腾空绘图统一放大 10%，空中蓄掌、飞扑出掌和跟进绘图放大 20%。
+落地与收势分别校准 8%、10%；有脚接地的姿态以脚底缩放，双脚腾空的姿态以腰部缩放。
+腾空保持由原 12 帧减为 2 帧，出掌由原第 44 帧移至第 18 帧，对准原技能命中时点。
+伤害 240、消耗 300 能量、冷却、效果轨道和所有战斗字节码保留。动作落地后及时恢复操作。
+仅修改 DT_canon_2 的绘图时间轴与版本字符串；地虎远程发射帧、帝皇连拳和关卡资源均保留。
+
+重建：.venv/bin/python tools/build_tiger_palm.py
+时间轴与缩放配置：assets/tiger-palm/motion.json；逐阶段校验：assets/tiger-palm/manifest.json。
+测试：PLAYWRIGHT_MODULE=/完整路径/playwright node tests/tiger-palm.cjs
+检查记录及实际画面：build/tiger-palm-qa/。
+
+以下为此前版本记录。
+
+铠甲勇士激斗传 0.130.1 · 地虎发射比例优化
+
+0.130.1 更新
+地虎 DT_canon_3 的 6 张发射姿态以原待机图为头身比例参考重绘。
+统一头盔、肩胸、腿长及粗细；每张全身图只按同一比例最近邻缩放，人物高度均为原生 130 像素。
+脚底使用固定注册点，六张图的底线完全一致，前脚中心误差不超过 0.5 像素。
+保持 18 帧动作、第 7 帧发射、24 点伤害及原有耗能、冷却、弹道和特效。
+当前版本实测地虎 Q 是远程气刃，K 是腿技。本次针对远程发射画面，不更改按键绑定。
+基于 0.130.0，只替换 DT_canon_3 绘图轨道和版本字符串，其他资源与战斗字节码保持。
+
+重建：.venv/bin/python tools/build_tiger_projectile.py
+原始透明图集、比例参考、生成提示词和游戏帧：assets/tiger-projectile/。
+测试：PLAYWRIGHT_MODULE=/完整路径/playwright node tests/tiger-projectile.cjs
+检查记录与实际画面：build/tiger-pulse-qa/。
+
+以下为此前版本记录。
+
+铠甲勇士激斗传 0.130.0 · 帝皇拳招重绘
+
+0.130.0 更新
+帝皇 J 键五连拳不再重复同一套伸臂动作。25 张 ImageGen 全身像素姿态覆盖五组起手、发力、接触、收拳与架势。
+五段分别采用直拳、后手重拳、上勾拳、摆拳与收尾重拳，带动肩膀、腰胯与膝盖；前进五连拳共用对应招式。
+导入时只裁切整格、统一最近邻缩放与前脚底对齐，不拆分肢体、不插帧、不拉伸蹲低姿态。
+第 4、5 帧保持接触，第 6 帧开始收拳，第 10 帧回到原待机图；原动作总帧数和连招窗口保持。
+以 0.129.2 为基础，仅替换帝皇十条拳招的绘图轨道和版本字符串。所有战斗参数与关卡字节码保持不变。
+
+重建：.venv/bin/python tools/build_emperor_punch_v2.py
+原始图集、生成提示词与 25 张游戏帧：assets/emperor-punch-v2/。
+测试：PLAYWRIGHT_MODULE=/完整路径/playwright node tests/emperor-combo.cjs
+检查记录与实际游戏截图：build/emperor-combo-qa/。
+
+以下为此前版本记录。
+
+铠甲勇士激斗传 0.129.2 · 黑暗铠甲增援
+
+0.129.2 更新
+第 5、10、15、20 关的黑暗铠甲总数提高为单人 4 / 5 / 6 / 7 名，双人 6 / 7 / 8 / 9 名。
+初始阵容为单人 4 名、双人 5 名，后备铠甲在出现空位后从玩家右侧进入，增援间隔至少 32 个游戏更新帧。
+剩余计数包含在场和待登场敌人；全部登场并击败后才能过关。
+暂停时停止补充，重开或选关时清除旧关卡的后备阵容。
+保留 24 关编号、四个独立黑暗关、纯铠甲敌人、黑白技能、普通关增援和出口守卫。
+
+重建（以 0.129.1 为基础）：
+.venv/bin/python tools/build_arena_reinforcements.py --ffdec /完整路径/ffdec
+源码：source/arena-reinforcements/。检查记录：build/arena-reinforcements-qa/。
+单双人数量与增援检查：PLAYWRIGHT_MODULE=/完整路径/playwright node tests/arena-reinforcements.cjs
+完整路线：CAMPAIGN_ARENA_REINFORCEMENTS=1 CAMPAIGN_NUMBERED_ARENAS=1 CAMPAIGN_LEVELS=24 CAMPAIGN_RIGHT_SPAWN=1 GAME_URL='http://127.0.0.1:61144/?test' CAMPAIGN_REPORT_DIR=build/arena-reinforcements-qa/full-route PLAYWRIGHT_MODULE=/完整路径/playwright node tests/campaign.cjs
+
+以下为此前版本记录。
+
+铠甲勇士激斗传 0.129.1 · 独立黑暗关卡
+
+0.129.1 更新
+第 5、10、15、20 关是独立的纯黑暗铠甲关卡，胜利后分别进入第 6、11、16、21 关。
+完整路线为 24 个有编号的关卡：20 个普通关、4 个黑暗关。
+四个黑暗关使用原生紧凑竞技场，开局生成单人 2 名、双人 3 名黑暗炎龙与风鹰。
+场景初始化时就屏蔽普通怪兽，延迟刷怪和测试面板也无法混入怪兽。
+选关面板标明四个黑暗关，详情展示黑暗铠甲数量与“无怪兽”。
+普通关继续保留右侧怪兽、递增精英增援和开局待命守卫；全部黑暗技能仍为黑白。
+
+重建（以 0.129.0 为基础）：
+.venv/bin/python tools/build_numbered_arena.py --ffdec /完整路径/ffdec
+源码：source/numbered-arena/。检查记录：build/numbered-arena-qa/。
+直接选关与单双人检查：PLAYWRIGHT_MODULE=/完整路径/playwright node tests/numbered-arena.cjs
+完整路线：CAMPAIGN_NUMBERED_ARENAS=1 CAMPAIGN_LEVELS=24 CAMPAIGN_RIGHT_SPAWN=1 GAME_URL='http://127.0.0.1:61144/?test' CAMPAIGN_REPORT_DIR=build/numbered-arena-qa/full-route PLAYWRIGHT_MODULE=/完整路径/playwright node tests/campaign.cjs
+
+以下为此前版本记录。
+
+铠甲勇士激斗传 0.129.0 · 24 关选关版
+
+0.129.0 更新
+测试面板增加“选择关卡”页，提供第 1—24 关按钮及“进入所选关卡”操作。
+保持当前铠甲与单人／双人合作模式，重新加载所选关卡；PK 中不开放闯关选关。
+前 18 关保留原地图路线，追加 6 个强化关卡，复用 forest10、forest12、forest13、
+biantai_forestCatBoss、biantai_forestBullBoss、forest16 场景；第 24 关之后进入通关画面。
+单人每波精英增援为 2 + floor((关卡编号 - 1) / 3)，双人再加 1；从 2/3 名升至 9/10 名。
+后期提高 bull3 等高级怪兽的比例，按批次进入战场；守卫会等已排定的增援全部被击败后开战。
+第 5、10、15、20 关后仍为纯黑暗铠甲专场，单人 2 名、双人 3 名。
+原有右侧刷怪、开局待命守卫、黑白技能、帝皇出拳与步态、角色及配乐全部保留。
+
+重建（以 0.128.3 为基础）：
+.venv/bin/python tools/build_stage_select.py --ffdec /完整路径/ffdec
+源码：source/stage-select/。检查记录：build/stage-select-qa/。
+选关检查：PLAYWRIGHT_MODULE=/完整路径/playwright node tests/stage-select.cjs
+排队增援检查：PLAYWRIGHT_MODULE=/完整路径/playwright node tests/stage-select-queue.cjs
+完整路线：CAMPAIGN_LEVELS=24 CAMPAIGN_RIGHT_SPAWN=1 GAME_URL='http://127.0.0.1:61144/?test' CAMPAIGN_REPORT_DIR=build/stage-select-qa/full-route PLAYWRIGHT_MODULE=/完整路径/playwright node tests/campaign.cjs
+
+以下为此前版本记录。
+
+铠甲勇士激斗传 0.128.3 · 右侧刷怪与出口守卫
+
+0.128.3 更新
+原生关卡怪兽、后续波次和精英增援统一在所有存活玩家的右侧出生，面向左侧进场。
+出生时处理位置，战斗期间不强行挪动已生成的怪兽。
+黑暗守卫从开局就在最终出口附近待命；普通清怪后激活同一名守卫。
+待命守卫不占用原生怪兽波次计数，普通战斗、开门和关卡推进继续使用原有流程。
+对黑暗角色的动作、飞行道具、命中特效、残影、技能背景和大头像分别应用黑白显示。
+正常玩家角色保留彩色；帝皇出拳像素帧、逐帧步态和此前音乐资源完整保留。
+
+重建（以 0.128.2 黑暗对决版本为基础）：
+.venv/bin/python tools/build_right_spawn.py --ffdec /完整路径/ffdec
+源码：source/right-spawn/。原生入口补丁：tools/PatchDeployment.java。
+检查：PLAYWRIGHT_MODULE=/完整路径/playwright node tests/right-spawn.cjs
+原生清怪推进检查：PLAYWRIGHT_MODULE=/完整路径/playwright node tests/right-spawn-flow.cjs
+完整路线：CAMPAIGN_RIGHT_SPAWN=1 GAME_URL='http://127.0.0.1:61144/?test' CAMPAIGN_REPORT_DIR=build/right-spawn-qa/full-route PLAYWRIGHT_MODULE=/完整路径/playwright node tests/campaign.cjs
+检查记录：build/right-spawn-qa/。
+
+以下为此前版本记录。
+
+铠甲勇士激斗传 0.128.2 · 黑暗对决优化
+
+0.128.2 更新
+黑暗对决专场仅生成黑暗炎龙和黑暗风鹰；守关、专场准备、战斗和结算期间阻止普通怪兽进入。
+每个专场改为单人 2 名、双人合作 3 名敌人。
+黑暗铠甲在出口前方分开登场；开战时为玩家留出接近距离。
+测试面板在黑暗铠甲对局中也不能添加普通怪兽，结束后恢复普通关卡的刷怪规则。
+已保留帝皇出拳像素帧修复、逐帧步态、全部角色、音乐与原关卡路线。
+
+重建（在 0.128.1 帝皇拳招优化版本之后运行）：
+.venv/bin/python tools/build_dark_arena.py --ffdec /完整路径/ffdec
+源码：source/dark-arena/。原生刷怪入口补丁：tools/PatchDarkArena.java。
+针对性检查：PLAYWRIGHT_MODULE=/完整路径/playwright node tests/dark-arena.cjs
+检查记录：build/dark-arena-qa/。
+
+以下为此前版本记录。
+
+铠甲勇士激斗传 0.128.1 · 帝皇拳招优化
+
+0.128.1 更新
+修复帝皇有出拳伤害、人物画面却停在架拳姿势的问题。
+五段普通拳和五段前进拳现在使用完整像素帧，并显式替换旧画面。
+起手、伸拳和收拳清晰可见；伸拳姿态覆盖原有命中时段。
+保留各拳招的伤害、攻击范围、命中时点、连招窗口和前进距离。
+
+重建（在 0.128.0 黑暗对立面版本之后运行）：
+.venv/bin/python tools/build_emperor_punch.py --ffdec /完整路径/ffdec
+帧图与来源：assets/emperor-punch/。检查记录：build/emperor-punch-qa/。
+检查：GAME_URL='http://127.0.0.1:61144/?test' PLAYWRIGHT_MODULE=/完整路径/playwright node tests/emperor-punch.cjs
+
+以下为此前版本记录。
+
+铠甲勇士激斗传 0.128.0 · 黑暗对立面
+
+0.128.0 更新
+单人闯关、双人合作中，原有怪兽生命和攻击增强，并随怪群加入高级怪兽。
+每关末尾增加一名黑白炎龙或风鹰守关者；击败后才放行原过关流程。
+通过第 5、10、15 关后，追加全员黑暗铠甲的人机专场；不替换原有关卡。
+单人专场为 4 / 5 / 6 名敌人，双人各增加 2 名。进入专场时恢复存活玩家部分生命和能量。
+黑暗铠甲直接复用原游戏炎龙 / 风鹰的动作、招式、攻击判定，加黑白滤镜和独立敌方 AI。
+启动时显示轻量玩法介绍，点击卡片外空白处、开始按钮或 Esc 关闭。
+原 18 关路线、双人 PK、独立 Boss 挑战、十铠选人、音乐功能与帝皇逐帧步态继续保留。
+
+黑暗对立面重建（在 0.127.0 SWF 基础上应用）
+.venv/bin/python tools/build_campaign.py --ffdec /完整路径/ffdec
+新增源码：source/campaign/。关卡出口补丁：tools/PatchCampaign.java。
+入口介绍：runtime/campaign-intro.js 和 runtime/campaign-intro.css。
+检查：GAME_URL='http://127.0.0.1:61144/?test' PLAYWRIGHT_MODULE=/完整路径/playwright node tests/campaign.cjs
+检查记录：build/campaign-qa/。流程测试用测试接口结束普通怪物阶段，并验证原生过关入口、
+黑暗角色伤害与死亡清理、18 关守关战、每五关专场和原有模式边界。
+
+以下为此前版本记录。
+
+0.127.1 配乐更新
+已内置刑天合集 26 段音轨和帝皇《战斗—通往胜利》1 首，测试面板→背景音乐可直接播放。
+音频在确认已获授权后从公开来源视频提取；含片段与重制版本，并非官方无损全集。
+来源与校验：audio-assets/music/bundled/sources.json。启动时不预加载整套音乐。
+以下为此前版本记录；其中“未内置/待导入”描述已由本次内置曲库更新替代。
+
+铠甲勇士激斗传 0.127.0 · 刑天四铠像素版
+
+0.127.0 更新
+测试面板新增“背景音乐”，可切换原配乐与导入的本地音乐，设置音量和单曲循环。
+选择音乐时游戏暂停，音乐可播放；离开音乐页后的游戏暂停、后台和多窗口切换会同步暂停音乐。
+原配乐和导入音乐不会同时播放，战斗音效保持独立。
+帝皇专属曲目位为陈致逸《战斗—通往胜利》，来源包含 YouTube 官方艺人频道。
+刑天页整理 23 项曲目线索，包括 4 项已核验原版发行信息的曲库音乐。
+其余线索来自社区视频，可能含剧中截取、重制和暂用曲名，不宣称为官方完整 OST。
+本版没有下载或打包上述商业配乐；条目显示“待导入”时不能直接播放，需要本地音频文件。
+原曲出处与核验状态：audio-assets/music/catalog.json。
+
+0.126.1 更新
+加载后直接进入主菜单；选择游戏模式后立即显示十铠选人界面，跳过旧 ERP 作战室。
+帝皇前进、后退步行均使用 8 张关键姿态，每张保持 3 帧，约每秒换图 10.7 次。
+步行周期仍为 24 帧，移动速度、碰撞及攻击时序保持原设定。
+
+启动方式
+双击同目录的“启动游戏.command”，在选人界面选择刑天、飞影、金刚或修罗。
+支持原有关卡、双人合作和对战模式。原六铠继续可选。
+
+操作
+1P：A/D 移动，W 跳跃，S 下蹲，J 拳/掌，K 腿，L 闪避。
+技能：U / I / O / Q / R。最后一项 R 为封印必杀或神魔灭绝劈。
+2P：方向键移动/跳蹲，数字 1/2/3 为拳、腿、闪避；4/5/6/7/8 为五个技能。
+数字键支持主键盘与小键盘。ESC 暂停；全屏下 ESC 先退出全屏。
+
+四套铠甲与原剧招式
+刑天：火刑剑、火刑快枪、乾坤收魔掌、移形换影。
+天地无极之刑天必杀术：乾坤收魔掌 → 火光剑法 → 刑天光爆弹。
+
+飞影：疾影刀、疾影枪、电光切风腿、疾如风快速闪避。
+风林火山之飞影必杀术：旋风伏魔腿 → 幻影刀法 → 飞影疾影箭。
+
+金刚：爆雷钻、爆雷炮、金刚山海拳、金刚防御。
+山海巨力之金刚必杀术：罗汉碎魔拳 → 混元钻法 → 金刚混沌波。
+
+修罗：修罗炼狱刀、修罗魔匕、修罗百破击、移形换景。
+必杀：先展示炼狱刀和魔匕，再组合修罗炼狱戟，释放神魔灭绝劈。
+
+还原范围与游戏适配
+本版是四套原剧常态铠甲。战神刑天、疾电飞影、爆裂金刚不是本版形态；
+未将升级武器直接放到常态铠甲中。
+刑天以掌法及剑枪配合、飞影以速度和腿法、金刚以力量与防守为特色；
+修罗可组合刀匕，移形换景同时移动自己和附近一名敌人，落点受当前关卡边界限制。
+技能伤害、意能消耗、冷却、无敌帧和防御倍率是本游戏适配数值，不是电视剧中的官方数值。
+“疾如风快速闪避”和“金刚防御”为对应剧中战斗特点的操作说明，不冒充剧中喊出的新绝招。
+三人封印必杀采用原剧三段顺序，在原游戏怪物上进行伤害结算；没有新增幽冥魔剧情关卡。
+
+美术
+根据原剧皮套照片重新生成四套像素动作图，使用现有地虎/帝皇游戏截图作画风参考。
+每套 24 张关键姿态，接入合计 232 条原生动作时间轴，覆盖移动、拳脚五连段、跳跃、
+持械、受击、起身、倒地和技能。图集裁切后在 144×144 像素画布中播放，禁用位图平滑。
+素材为参考原剧制作的游戏重绘，不是原剧逐帧截取，也不是官方模型直接渲染。
+此前的平滑卡通图集不被游戏构建使用。
+
+参考核对
+奥迪双钻铠甲勇士官方卡片站（招式名称交叉核对）：https://k.auldey.com/card.html
+刑天铠甲：https://bkso.baidu.com/item/刑天铠甲/5288570
+飞影铠甲：https://www.newton.com.tw/wiki/飛影鎧甲
+金刚铠甲：https://bkso.baidu.com/item/金刚铠甲/8819015
+修罗铠甲：https://bkso.baidu.com/item/修罗铠甲/5749604
+角色照片及来源清单：assets/xingtian/references/
+最终像素图集：assets/xingtian/pixel-sheets/
+图像生成方式：内置 image_gen；最终提示词：assets/xingtian/pixel-prompts.json。
+
+源码与重建
+源码：source/xingtian/。角色技能和时序定义：tools/build_xingtian.py。
+需要 Python 3、Pillow、NumPy、Java JDK 和 FFDec（含 flashlib/playerglobal32_0.swc）。
+重建：.venv/bin/python tools/build_xingtian.py --ffdec /完整路径/ffdec
+美术或主入口源码调整可加 --reuse-classes；新角色源码变化时会自动重新编译。
+运行测试：PLAYWRIGHT_MODULE=/完整路径/playwright node tests/xingtian.cjs
+本地测试服务应在 127.0.0.1:8873；可用 GAME_URL 指定地址（加 ?test）。
+构建完整性与运行检查：build/xingtian-qa/。
+以上命令生成 0.126.0 四铠基础版本；随后应用本次启动与帝皇步态更新：
+.venv/bin/python tools/build_startup_walk.py --ffdec /完整路径/ffdec
+本次入口源码：source/startup-walk/；页面跳转补丁：tools/PatchStartup.java。
+针对性检查：GAME_URL='http://127.0.0.1:端口/?test' PLAYWRIGHT_MODULE=/完整路径/playwright node tests/startup-walk.cjs
+检查记录与逐帧渲染：build/startup-walk-qa/。
+0.124.9 原始游戏和 0.126.0 四铠基础 SWF 保留在 build/，用于重建和对照。
+
+0.127.0 音乐功能重建（先生成上述 0.126.1）：
+.venv/bin/python tools/build_music.py --ffdec /完整路径/ffdec
+源码：source/music/；浏览器本地曲库：runtime/music-library.js 和 runtime/music-library.css。
+针对性检查：PLAYWRIGHT_MODULE=/完整路径/playwright node tests/music.cjs
+检查记录：build/music-qa/。测试只使用临时合成提示音，不将其作为原剧配乐。

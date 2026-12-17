@@ -1,0 +1,32 @@
+.DS_Store
+._*
+.venv/
+node_modules/
+__pycache__/
+*.py[cod]
+*.class
+*.log
+*.sqlite*
+*.db
+.env
+.env.*
+*.env
+*.key
+*.pem
+*.p12
+*.pfx
+/tools/ffdec/
+# Private files and generated output
+/server/
+/stats/
+*.service
+*.conf
+/部署说明.txt
+/手机版/qa/
+/build/*
+!/build/*.swf
+!/build/archive/
+!/build/taptap-store-*/
+# The two full-length video names refer to identical bytes, stored in parts.
+/推广视频素材剪辑/铠甲勇士激斗传-完整解说版.mp4
+/推广视频素材剪辑/铠甲勇士激斗传-男声解说版.mp4

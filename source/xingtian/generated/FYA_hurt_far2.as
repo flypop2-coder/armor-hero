@@ -1,0 +1,1 @@
+package { public dynamic class FYA_hurt_far2 extends DT_hurt_far2 { public function FYA_hurt_far2(){super();} } }

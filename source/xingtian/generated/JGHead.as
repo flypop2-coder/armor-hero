@@ -1,0 +1,1 @@
+package { import flash.display.MovieClip; public class JGHead extends MovieClip { public function JGHead(){super();} } }

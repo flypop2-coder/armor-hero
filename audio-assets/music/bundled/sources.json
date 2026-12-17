@@ -1,0 +1,303 @@
+{
+  "authorization": "User confirmed authorization in this conversation on 2026-11-15.",
+  "scope": "26 videos from a community XT collection, plus Emperor battle theme. Includes excerpts and remastered variants; not verified official complete OST.",
+  "tracks": [
+    {
+      "id": "xt-video-01",
+      "title": "刑天OSTOP  重置 无任何杂音",
+      "source": "https://www.bilibili.com/video/BV1QK4y1Y7am/?p=1",
+      "cid": 232440305,
+      "duration": 113.856167,
+      "bytes": 4539970,
+      "sha256": "1c65544ed945a7978ff125d53f4a6751962728f6d0f63a1b752c6a3a3ac16e3c",
+      "file": "audio-assets/music/bundled/xt-video-01.m4a",
+      "format": "AAC audio, copied from video without re-encoding"
+    },
+    {
+      "id": "xt-video-02",
+      "title": "刑天OSTED",
+      "source": "https://www.bilibili.com/video/BV1QK4y1Y7am/?p=2",
+      "cid": 227054279,
+      "duration": 106.3255,
+      "bytes": 4239799,
+      "sha256": "a1200c2aa4d2af6321b206ca2caa188afae8a2d40cc91cab3c03290ab572f6be",
+      "file": "audio-assets/music/bundled/xt-video-02.m4a",
+      "format": "AAC audio, copied from video without re-encoding"
+    },
+    {
+      "id": "xt-video-03",
+      "title": "刑天OST战斗-VIEAR SAL",
+      "source": "https://www.bilibili.com/video/BV1QK4y1Y7am/?p=3",
+      "cid": 227054633,
+      "duration": 115.328167,
+      "bytes": 4598640,
+      "sha256": "cbcbd65295c3ee5ca684781a1cdf1c82258254b1629550f5c047cdc0c0947992",
+      "file": "audio-assets/music/bundled/xt-video-03.m4a",
+      "format": "AAC audio, copied from video without re-encoding"
+    },
+    {
+      "id": "xt-video-04",
+      "title": "刑天OST战斗-THE RAMPAGE",
+      "source": "https://www.bilibili.com/video/BV1QK4y1Y7am/?p=4",
+      "cid": 227054957,
+      "duration": 105.216167,
+      "bytes": 4195569,
+      "sha256": "5418194b3c00bde2f1030d075542f17d961260b40fa58a5c91c16ab083b6c1b1",
+      "file": "audio-assets/music/bundled/xt-video-04.m4a",
+      "format": "AAC audio, copied from video without re-encoding"
+    },
+    {
+      "id": "xt-video-05",
+      "title": "刑天OST战斗-PREDAROR",
+      "source": "https://www.bilibili.com/video/BV1QK4y1Y7am/?p=5",
+      "cid": 227055239,
+      "duration": 170.1975,
+      "bytes": 6785706,
+      "sha256": "720d54bc9a1626b4bddd61fdcd76da6fb90e9b044f2fcbd4ebf60da826f04c34",
+      "file": "audio-assets/music/bundled/xt-video-05.m4a",
+      "format": "AAC audio, copied from video without re-encoding"
+    },
+    {
+      "id": "xt-video-06",
+      "title": "刑天OST战斗-TIME BOME",
+      "source": "https://www.bilibili.com/video/BV1QK4y1Y7am/?p=6",
+      "cid": 227055724,
+      "duration": 137.088167,
+      "bytes": 5465973,
+      "sha256": "37ae4e2f762da7a9360d30698b0ea9e1296bbbf0fc5d097ec5d9d7c0c6725d7f",
+      "file": "audio-assets/music/bundled/xt-video-06.m4a",
+      "format": "AAC audio, copied from video without re-encoding"
+    },
+    {
+      "id": "xt-video-07",
+      "title": "刑天OST战斗-穿越曙光重置",
+      "source": "https://www.bilibili.com/video/BV1QK4y1Y7am/?p=7",
+      "cid": 232439936,
+      "duration": 141.482833,
+      "bytes": 5641151,
+      "sha256": "22558be6579a59ffb747c0aa4fce6fa037f3eca1276dd4778c267142f95c5c8c",
+      "file": "audio-assets/music/bundled/xt-video-07.m4a",
+      "format": "AAC audio, copied from video without re-encoding"
+    },
+    {
+      "id": "xt-video-08",
+      "title": "刑天OST战斗-穿越曙光V2",
+      "source": "https://www.bilibili.com/video/BV1QK4y1Y7am/?p=8",
+      "cid": 234950197,
+      "duration": 150.9335,
+      "bytes": 6017849,
+      "sha256": "db7115cbeb9f0b315a635f892a29a490fc3c8473b6b8575b9154b12e8c5e6a52",
+      "file": "audio-assets/music/bundled/xt-video-08.m4a",
+      "format": "AAC audio, copied from video without re-encoding"
+    },
+    {
+      "id": "xt-video-09",
+      "title": "刑天OST战斗-通向胜利",
+      "source": "https://www.bilibili.com/video/BV1QK4y1Y7am/?p=9",
+      "cid": 227056526,
+      "duration": 58.410833,
+      "bytes": 2329939,
+      "sha256": "e3382b72b0e80539fe24d0fb0dc79508dc1bd186f354ed266b3f06fb2d5c9fa8",
+      "file": "audio-assets/music/bundled/xt-video-09.m4a",
+      "format": "AAC audio, copied from video without re-encoding"
+    },
+    {
+      "id": "xt-video-10",
+      "title": "刑天OST战斗-胜利",
+      "source": "https://www.bilibili.com/video/BV1QK4y1Y7am/?p=10",
+      "cid": 227056651,
+      "duration": 57.2375,
+      "bytes": 2283174,
+      "sha256": "4c4d6e59eab60e282c0e98f730b225a62612d76518aa4cb780f6a35085d49d3a",
+      "file": "audio-assets/music/bundled/xt-video-10.m4a",
+      "format": "AAC audio, copied from video without re-encoding"
+    },
+    {
+      "id": "xt-video-11",
+      "title": "刑天OST战斗-激战",
+      "source": "https://www.bilibili.com/video/BV1QK4y1Y7am/?p=11",
+      "cid": 227056813,
+      "duration": 57.728167,
+      "bytes": 2302733,
+      "sha256": "73cce3063b772802d2974c4a746e94d8b7b7fcd94225413837bdcd62c6f0baec",
+      "file": "audio-assets/music/bundled/xt-video-11.m4a",
+      "format": "AAC audio, copied from video without re-encoding"
+    },
+    {
+      "id": "xt-video-12",
+      "title": "刑天OST抒情-穿越曙光",
+      "source": "https://www.bilibili.com/video/BV1QK4y1Y7am/?p=12",
+      "cid": 227056984,
+      "duration": 118.250833,
+      "bytes": 4715128,
+      "sha256": "fced5c068d036ab543e2ccda612c833022086058a6bc720a921b10e1e491693e",
+      "file": "audio-assets/music/bundled/xt-video-12.m4a",
+      "format": "AAC audio, copied from video without re-encoding"
+    },
+    {
+      "id": "xt-video-13",
+      "title": "刑天OST抒情-爱意",
+      "source": "https://www.bilibili.com/video/BV1QK4y1Y7am/?p=13",
+      "cid": 227057260,
+      "duration": 56.9175,
+      "bytes": 2270414,
+      "sha256": "a0c846f620ea47b51f4b4a42f0aad6d82d122f0dda43860ed234485a27ba2668",
+      "file": "audio-assets/music/bundled/xt-video-13.m4a",
+      "format": "AAC audio, copied from video without re-encoding"
+    },
+    {
+      "id": "xt-video-14",
+      "title": "刑天OST抒情-不败的英雄",
+      "source": "https://www.bilibili.com/video/BV1QK4y1Y7am/?p=14",
+      "cid": 227057417,
+      "duration": 138.730833,
+      "bytes": 5531458,
+      "sha256": "46c40ee949243d32693d574f93a568343412d46ad0b1af803f0d5f139ee08116",
+      "file": "audio-assets/music/bundled/xt-video-14.m4a",
+      "format": "AAC audio, copied from video without re-encoding"
+    },
+    {
+      "id": "xt-video-15",
+      "title": "刑天OST危机-吃瘪",
+      "source": "https://www.bilibili.com/video/BV1QK4y1Y7am/?p=15",
+      "cid": 227872264,
+      "duration": 27.6055,
+      "bytes": 1102055,
+      "sha256": "16de3ea6f3a649688cabb397f2c9db76908af7b146f8d00cf4b1e5e269021939",
+      "file": "audio-assets/music/bundled/xt-video-15.m4a",
+      "format": "AAC audio, copied from video without re-encoding"
+    },
+    {
+      "id": "xt-video-16",
+      "title": "刑天OST相由心生",
+      "source": "https://www.bilibili.com/video/BV1QK4y1Y7am/?p=16",
+      "cid": 227872365,
+      "duration": 29.376167,
+      "bytes": 1172633,
+      "sha256": "3cd05a00c42bcf74ddf63b052bc8df0f568924e1f10849fa202ee22e4e1087de",
+      "file": "audio-assets/music/bundled/xt-video-16.m4a",
+      "format": "AAC audio, copied from video without re-encoding"
+    },
+    {
+      "id": "xt-video-17",
+      "title": "刑天OST战斗-THE CLIMAX",
+      "source": "https://www.bilibili.com/video/BV1QK4y1Y7am/?p=17",
+      "cid": 227872477,
+      "duration": 87.360167,
+      "bytes": 3483849,
+      "sha256": "2f01f6a8fed5d556b3315362b83f6f2a991cb98f45c71a81dca99951ab87fc55",
+      "file": "audio-assets/music/bundled/xt-video-17.m4a",
+      "format": "AAC audio, copied from video without re-encoding"
+    },
+    {
+      "id": "xt-video-18",
+      "title": "刑天OST铠甲合体",
+      "source": "https://www.bilibili.com/video/BV1QK4y1Y7am/?p=18",
+      "cid": 227872730,
+      "duration": 30.400167,
+      "bytes": 1213448,
+      "sha256": "566cb7c018882a5097e49be955ac36fe2373879466620db426258a1534eda4d6",
+      "file": "audio-assets/music/bundled/xt-video-18.m4a",
+      "format": "AAC audio, copied from video without re-encoding"
+    },
+    {
+      "id": "xt-video-19",
+      "title": "刑天OST镇魔塔",
+      "source": "https://www.bilibili.com/video/BV1QK4y1Y7am/?p=19",
+      "cid": 227872822,
+      "duration": 137.2375,
+      "bytes": 5471926,
+      "sha256": "3838b9739a561dcd6cf5e3e8eb946add2013cbcfc139d54c49a9b3b4f573f6c0",
+      "file": "audio-assets/music/bundled/xt-video-19.m4a",
+      "format": "AAC audio, copied from video without re-encoding"
+    },
+    {
+      "id": "xt-video-20",
+      "title": "刑天OST战斗-必杀",
+      "source": "https://www.bilibili.com/video/BV1QK4y1Y7am/?p=20",
+      "cid": 227873220,
+      "duration": 60.416167,
+      "bytes": 2409869,
+      "sha256": "ac5df961c9b4e9b3c9acaffc25ecbaf47f62c456f4aee0444657f2418a78483d",
+      "file": "audio-assets/music/bundled/xt-video-20.m4a",
+      "format": "AAC audio, copied from video without re-encoding"
+    },
+    {
+      "id": "xt-video-21",
+      "title": "刑天OST战斗-通往胜利V2",
+      "source": "https://www.bilibili.com/video/BV1QK4y1Y7am/?p=21",
+      "cid": 227873356,
+      "duration": 91.200167,
+      "bytes": 3636902,
+      "sha256": "12ce5476ad34d54ef096585b0d94cd46c33f4bf654091cf94e04d052c963807d",
+      "file": "audio-assets/music/bundled/xt-video-21.m4a",
+      "format": "AAC audio, copied from video without re-encoding"
+    },
+    {
+      "id": "xt-video-22",
+      "title": "刑天OST四面楚歌",
+      "source": "https://www.bilibili.com/video/BV1QK4y1Y7am/?p=22",
+      "cid": 234345469,
+      "duration": 49.5575,
+      "bytes": 1977049,
+      "sha256": "9aec67fb5fcce781832f99ac0c81125449ed741f039c4c27b05a7a7374b41cc6",
+      "file": "audio-assets/music/bundled/xt-video-22.m4a",
+      "format": "AAC audio, copied from video without re-encoding"
+    },
+    {
+      "id": "xt-video-23",
+      "title": "刑天OST迫在眉睫",
+      "source": "https://www.bilibili.com/video/BV1QK4y1Y7am/?p=23",
+      "cid": 234345665,
+      "duration": 31.488167,
+      "bytes": 1256817,
+      "sha256": "7c45983da67eb173c0c6617eb12943c14bd1c8f4b255d9ebd7e9e784598a888c",
+      "file": "audio-assets/music/bundled/xt-video-23.m4a",
+      "format": "AAC audio, copied from video without re-encoding"
+    },
+    {
+      "id": "xt-video-24",
+      "title": "刑天OST毛骨悚然",
+      "source": "https://www.bilibili.com/video/BV1QK4y1Y7am/?p=24",
+      "cid": 251178427,
+      "duration": 127.040167,
+      "bytes": 5065464,
+      "sha256": "d03e99a96d6f0aa6e6ea690bd0cefd2a1c2785562755fb2f12318871366a6b97",
+      "file": "audio-assets/music/bundled/xt-video-24.m4a",
+      "format": "AAC audio, copied from video without re-encoding"
+    },
+    {
+      "id": "xt-video-25",
+      "title": "刑天OST诙谐",
+      "source": "https://www.bilibili.com/video/BV1QK4y1Y7am/?p=25",
+      "cid": 251178691,
+      "duration": 42.1975,
+      "bytes": 1683684,
+      "sha256": "b8609407451fee82cdf38c829ab520ee4c17c4a74c1a7a74c72ba309324aa29e",
+      "file": "audio-assets/music/bundled/xt-video-25.m4a",
+      "format": "AAC audio, copied from video without re-encoding"
+    },
+    {
+      "id": "xt-video-26",
+      "title": "刑天OST抒情-穿越曙光 重置",
+      "source": "https://www.bilibili.com/video/BV1QK4y1Y7am/?p=26",
+      "cid": 251178795,
+      "duration": 168.2135,
+      "bytes": 6706615,
+      "sha256": "54fc86824d3bf5d7341da1b551478016b742f3092c5cb23a2c1ac7ab721c389d",
+      "file": "audio-assets/music/bundled/xt-video-26.m4a",
+      "format": "AAC audio, copied from video without re-encoding"
+    },
+    {
+      "id": "em-victory",
+      "title": "铠甲勇士最燃神曲——战争-通往胜利",
+      "source": "https://www.bilibili.com/video/BV14J411e7es/?p=1",
+      "cid": 138613663,
+      "duration": 191.053424,
+      "bytes": 3075398,
+      "sha256": "edfc9dfde4c1a44f5e0c397f642b7f4f23ffe4a8962944c9d201c51836defb2d",
+      "file": "audio-assets/music/bundled/em-victory.m4a",
+      "format": "AAC audio, copied from video without re-encoding"
+    }
+  ]
+}

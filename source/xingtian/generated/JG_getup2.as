@@ -1,0 +1,1 @@
+package { public dynamic class JG_getup2 extends DT_getup2 { public function JG_getup2(){super();} } }

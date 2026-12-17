@@ -1,0 +1,1 @@
+package { public dynamic class XL_sk_step_k4 extends ArmorMeleeClip { public function XL_sk_step_k4(){super({"name": "踢击", "frames": 22, "hit": 7, "activeFrames": 4, "damage": 56, "reach": 138, "step": 4, "advanceStep": 18, "combo": 4, "heavy": false, "chain": 17, "recovery": 19, "hitStop": 3});} } }

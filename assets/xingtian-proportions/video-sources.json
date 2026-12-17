@@ -1,0 +1,878 @@
+{
+  "source": "https://www.bilibili.com/video/BV1mq4y1b7yi/",
+  "frameNumbering": "zero-based, 30 fps",
+  "cell": [
+    192,
+    160
+  ],
+  "pivot": [
+    88,
+    147
+  ],
+  "columns": 8,
+  "poseCount": 28,
+  "frames": [
+    {
+      "id": "step-00",
+      "clip": "p5",
+      "sourceFrame": 2820,
+      "fps": 30,
+      "crop": [
+        0,
+        0,
+        310,
+        455
+      ],
+      "flip": false,
+      "roll": -8,
+      "maskInstance": 1,
+      "sourceBounds": [
+        32,
+        4,
+        208,
+        409
+      ],
+      "leveledBounds": [
+        43,
+        22,
+        246,
+        421
+      ],
+      "sampledHeightPx": 130,
+      "uniformScale": 0.3258145363408521,
+      "sourceCropRgbSha256": "871a9860dc10b7effdd69d7d56d6773eaedbe78d3485d1c0702623dd393b04a7"
+    },
+    {
+      "id": "step-01",
+      "clip": "p5",
+      "sourceFrame": 2823,
+      "fps": 30,
+      "crop": [
+        0,
+        0,
+        310,
+        455
+      ],
+      "flip": false,
+      "roll": -8,
+      "maskInstance": 1,
+      "sourceBounds": [
+        46,
+        9,
+        201,
+        415
+      ],
+      "leveledBounds": [
+        83,
+        26,
+        237,
+        424
+      ],
+      "sampledHeightPx": 131,
+      "uniformScale": 0.32914572864321606,
+      "sourceCropRgbSha256": "4ce3fecf20028a71893681cbc9d2770abe7ad59ba24656a3c5540da162681349"
+    },
+    {
+      "id": "step-02",
+      "clip": "p5",
+      "sourceFrame": 2827,
+      "fps": 30,
+      "crop": [
+        0,
+        0,
+        310,
+        455
+      ],
+      "flip": false,
+      "roll": -8,
+      "maskInstance": 1,
+      "sourceBounds": [
+        42,
+        18,
+        192,
+        423
+      ],
+      "leveledBounds": [
+        71,
+        34,
+        222,
+        429
+      ],
+      "sampledHeightPx": 132,
+      "uniformScale": 0.3341772151898734,
+      "sourceCropRgbSha256": "ccf54af85635721d7974765d617b196571e7e5d1b90d0b239eb87e437f4ebdbb"
+    },
+    {
+      "id": "step-03",
+      "clip": "p5",
+      "sourceFrame": 2831,
+      "fps": 30,
+      "crop": [
+        0,
+        0,
+        310,
+        455
+      ],
+      "flip": false,
+      "roll": -8,
+      "maskInstance": 1,
+      "sourceBounds": [
+        42,
+        24,
+        229,
+        421
+      ],
+      "leveledBounds": [
+        62,
+        40,
+        241,
+        427
+      ],
+      "sampledHeightPx": 132,
+      "uniformScale": 0.34108527131782945,
+      "sourceCropRgbSha256": "d8a67908e8ca99225c04a1eff5a3edaac8c35bee6b279719524d543df4f1e10c"
+    },
+    {
+      "id": "step-04",
+      "clip": "p5",
+      "sourceFrame": 2835,
+      "fps": 30,
+      "crop": [
+        0,
+        0,
+        310,
+        455
+      ],
+      "flip": false,
+      "roll": -8,
+      "maskInstance": 1,
+      "sourceBounds": [
+        51,
+        31,
+        249,
+        419
+      ],
+      "leveledBounds": [
+        57,
+        48,
+        262,
+        424
+      ],
+      "sampledHeightPx": 131,
+      "uniformScale": 0.3484042553191489,
+      "sourceCropRgbSha256": "3ea7c5eb348dd4f67ecbfa0740c09d87c9e518bce3d39fdc727a4e9f4aadbc6d"
+    },
+    {
+      "id": "step-05",
+      "clip": "p5",
+      "sourceFrame": 2839,
+      "fps": 30,
+      "crop": [
+        0,
+        0,
+        310,
+        455
+      ],
+      "flip": false,
+      "roll": -8,
+      "maskInstance": 1,
+      "sourceBounds": [
+        44,
+        39,
+        256,
+        417
+      ],
+      "leveledBounds": [
+        50,
+        57,
+        269,
+        421
+      ],
+      "sampledHeightPx": 130,
+      "uniformScale": 0.35714285714285715,
+      "sourceCropRgbSha256": "22216be4dbff564cd9ee47745f45b403befbf396c9987c9b2a6a813417106982"
+    },
+    {
+      "id": "step-06",
+      "clip": "p5",
+      "sourceFrame": 2843,
+      "fps": 30,
+      "crop": [
+        0,
+        0,
+        310,
+        455
+      ],
+      "flip": false,
+      "roll": -8,
+      "maskInstance": 1,
+      "sourceBounds": [
+        35,
+        49,
+        251,
+        409
+      ],
+      "leveledBounds": [
+        43,
+        69,
+        262,
+        416
+      ],
+      "sampledHeightPx": 129,
+      "uniformScale": 0.37175792507204614,
+      "sourceCropRgbSha256": "aea0ed72fa33635bc6b8058e6295ab8842a888c960eba631d1fef92232a6f157"
+    },
+    {
+      "id": "step-07",
+      "clip": "p5",
+      "sourceFrame": 2847,
+      "fps": 30,
+      "crop": [
+        0,
+        0,
+        310,
+        455
+      ],
+      "flip": false,
+      "roll": -8,
+      "maskInstance": 1,
+      "sourceBounds": [
+        57,
+        56,
+        245,
+        403
+      ],
+      "leveledBounds": [
+        69,
+        79,
+        256,
+        414
+      ],
+      "sampledHeightPx": 130,
+      "uniformScale": 0.3880597014925373,
+      "sourceCropRgbSha256": "3d068d774b3010f9201b3a247a74d0a620e5e668474d3aa8f932b79517cabd87"
+    },
+    {
+      "id": "ready-01",
+      "clip": "p13",
+      "sourceFrame": 4,
+      "fps": 30,
+      "crop": [
+        18,
+        37,
+        324,
+        459
+      ],
+      "flip": false,
+      "roll": 0,
+      "maskInstance": 1,
+      "sourceBounds": [
+        49,
+        87,
+        214,
+        406
+      ],
+      "leveledBounds": [
+        49,
+        87,
+        214,
+        406
+      ],
+      "sampledHeightPx": 131,
+      "uniformScale": 0.4106583072100313,
+      "sourceCropRgbSha256": "3c3977320539b5abab0bae1d3be7e7a80115f2c859d8ff58bd1238d25ba721b4"
+    },
+    {
+      "id": "guard-02",
+      "clip": "p6",
+      "sourceFrame": 1834,
+      "fps": 30,
+      "crop": [
+        0,
+        0,
+        490,
+        480
+      ],
+      "flip": false,
+      "roll": 0,
+      "maskInstance": 1,
+      "sourceBounds": [
+        53,
+        83,
+        367,
+        468
+      ],
+      "leveledBounds": [
+        53,
+        83,
+        367,
+        468
+      ],
+      "sampledHeightPx": 124,
+      "uniformScale": 0.3220779220779221,
+      "sourceCropRgbSha256": "89ad3cb97df8cb76a24336dc0d67904283f46c5a286803af0ae8af01eab845d1"
+    },
+    {
+      "id": "height-04",
+      "clip": "p13",
+      "sourceFrame": 4803,
+      "fps": 30,
+      "crop": [
+        280,
+        40,
+        555,
+        466
+      ],
+      "flip": false,
+      "roll": 0,
+      "maskInstance": 1,
+      "sourceBounds": [
+        75,
+        42,
+        272,
+        411
+      ],
+      "leveledBounds": [
+        75,
+        42,
+        272,
+        411
+      ],
+      "sampledHeightPx": 132,
+      "uniformScale": 0.35772357723577236,
+      "sourceCropRgbSha256": "6f1e536130caaa587e7f74b38993b096bce5642882a41c78ecff84a45898a891"
+    },
+    {
+      "id": "crouch-01",
+      "clip": "p12",
+      "sourceFrame": 2404,
+      "fps": 30,
+      "crop": [
+        198,
+        155,
+        440,
+        392
+      ],
+      "flip": false,
+      "roll": 0,
+      "maskInstance": 1,
+      "sourceBounds": [
+        21,
+        24,
+        225,
+        234
+      ],
+      "leveledBounds": [
+        21,
+        24,
+        225,
+        234
+      ],
+      "sampledHeightPx": 77,
+      "uniformScale": 0.36666666666666664,
+      "sourceCropRgbSha256": "6d0ae30b1499355fc8937c8a9055b28a18460b7e138aff02be9301452bf09e54"
+    },
+    {
+      "id": "crouch-02",
+      "clip": "p12",
+      "sourceFrame": 2414,
+      "fps": 30,
+      "crop": [
+        198,
+        155,
+        440,
+        392
+      ],
+      "flip": false,
+      "roll": 0,
+      "maskInstance": 1,
+      "sourceBounds": [
+        18,
+        25,
+        222,
+        234
+      ],
+      "leveledBounds": [
+        18,
+        25,
+        222,
+        234
+      ],
+      "sampledHeightPx": 79,
+      "uniformScale": 0.37799043062200954,
+      "sourceCropRgbSha256": "ee8b00eca068bb83e5de100e318460cf62cd6af2fcb71ac0c82c5d8040856826"
+    },
+    {
+      "id": "straight-00",
+      "clip": "p5",
+      "sourceFrame": 2922,
+      "fps": 30,
+      "crop": [
+        323,
+        86,
+        565,
+        376
+      ],
+      "flip": false,
+      "roll": -7,
+      "maskInstance": 1,
+      "sourceBounds": [
+        41,
+        37,
+        140,
+        260
+      ],
+      "leveledBounds": [
+        59,
+        47,
+        149,
+        270
+      ],
+      "sampledHeightPx": 121,
+      "uniformScale": 0.5426008968609866,
+      "sourceCropRgbSha256": "f8fba721098f1da4aceeb81a9b9f570f7c290795e9e6dc450f5fa726e6dd12c7"
+    },
+    {
+      "id": "straight-01",
+      "clip": "p5",
+      "sourceFrame": 2925,
+      "fps": 30,
+      "crop": [
+        323,
+        86,
+        565,
+        376
+      ],
+      "flip": false,
+      "roll": -7,
+      "maskInstance": 1,
+      "sourceBounds": [
+        48,
+        40,
+        141,
+        258
+      ],
+      "leveledBounds": [
+        67,
+        50,
+        164,
+        271
+      ],
+      "sampledHeightPx": 118,
+      "uniformScale": 0.5339366515837104,
+      "sourceCropRgbSha256": "3494f953227569c03cf59e1ed8afb90936751108a1c996ede1eaf5ae0c68ba6f"
+    },
+    {
+      "id": "straight-02",
+      "clip": "p5",
+      "sourceFrame": 2928,
+      "fps": 30,
+      "crop": [
+        323,
+        86,
+        565,
+        376
+      ],
+      "flip": false,
+      "roll": -7,
+      "maskInstance": 2,
+      "sourceBounds": [
+        43,
+        48,
+        149,
+        270
+      ],
+      "leveledBounds": [
+        49,
+        59,
+        172,
+        277
+      ],
+      "sampledHeightPx": 122,
+      "uniformScale": 0.5596330275229358,
+      "sourceCropRgbSha256": "1af26e83f866a07e327875ac56fd3a76d05aec659933d5aa50980e2ed268ab6e"
+    },
+    {
+      "id": "straight-03",
+      "clip": "p5",
+      "sourceFrame": 2932,
+      "fps": 30,
+      "crop": [
+        323,
+        86,
+        565,
+        376
+      ],
+      "flip": false,
+      "roll": -7,
+      "maskInstance": 1,
+      "sourceBounds": [
+        40,
+        49,
+        212,
+        272
+      ],
+      "leveledBounds": [
+        44,
+        61,
+        234,
+        280
+      ],
+      "sampledHeightPx": 124,
+      "uniformScale": 0.5662100456621004,
+      "sourceCropRgbSha256": "7327fb1de20af43156b5fd3f21fc2cfc99537c92dc8dd28b9932bdf178dd4afa"
+    },
+    {
+      "id": "straight-04",
+      "clip": "p5",
+      "sourceFrame": 2935,
+      "fps": 30,
+      "crop": [
+        323,
+        86,
+        565,
+        376
+      ],
+      "flip": false,
+      "roll": -7,
+      "maskInstance": 1,
+      "sourceBounds": [
+        53,
+        49,
+        192,
+        274
+      ],
+      "leveledBounds": [
+        55,
+        62,
+        212,
+        282
+      ],
+      "sampledHeightPx": 122,
+      "uniformScale": 0.5545454545454546,
+      "sourceCropRgbSha256": "d45d89a43030669ed683ac549455943650ffdabea525b3363f2a4a8425845b27"
+    },
+    {
+      "id": "bodyhit-03",
+      "clip": "p5",
+      "sourceFrame": 1697,
+      "fps": 30,
+      "crop": [
+        268,
+        159,
+        465,
+        365
+      ],
+      "flip": false,
+      "roll": 0,
+      "maskInstance": 1,
+      "sourceBounds": [
+        36,
+        40,
+        134,
+        200
+      ],
+      "leveledBounds": [
+        36,
+        40,
+        134,
+        200
+      ],
+      "sampledHeightPx": 118,
+      "uniformScale": 0.7375,
+      "sourceCropRgbSha256": "cec9db045dc7729380c03e88d919cba9d0d2a44704a3a5a469449276a489e8d7"
+    },
+    {
+      "id": "bodyhit-04",
+      "clip": "p5",
+      "sourceFrame": 1700,
+      "fps": 30,
+      "crop": [
+        268,
+        159,
+        465,
+        365
+      ],
+      "flip": false,
+      "roll": 0,
+      "maskInstance": 1,
+      "sourceBounds": [
+        3,
+        44,
+        147,
+        200
+      ],
+      "leveledBounds": [
+        3,
+        44,
+        147,
+        200
+      ],
+      "sampledHeightPx": 118,
+      "uniformScale": 0.7564102564102564,
+      "sourceCropRgbSha256": "5a114f0d145ee72c3e178556477de06740ad5ba9a517834465b3f6ad59aa521d"
+    },
+    {
+      "id": "cover-03",
+      "clip": "p6",
+      "sourceFrame": 1864,
+      "fps": 30,
+      "crop": [
+        97,
+        38,
+        441,
+        478
+      ],
+      "flip": false,
+      "roll": 0,
+      "maskInstance": 1,
+      "sourceBounds": [
+        67,
+        17,
+        301,
+        425
+      ],
+      "leveledBounds": [
+        67,
+        17,
+        301,
+        425
+      ],
+      "sampledHeightPx": 128,
+      "uniformScale": 0.3137254901960784,
+      "sourceCropRgbSha256": "2a226544aad6c7bbdd03387ade1091d6728ad02772712fc3e12b98a838fdacc0"
+    },
+    {
+      "id": "cover-04",
+      "clip": "p6",
+      "sourceFrame": 1868,
+      "fps": 30,
+      "crop": [
+        97,
+        38,
+        441,
+        478
+      ],
+      "flip": false,
+      "roll": 0,
+      "maskInstance": 1,
+      "sourceBounds": [
+        114,
+        10,
+        278,
+        422
+      ],
+      "leveledBounds": [
+        114,
+        10,
+        278,
+        422
+      ],
+      "sampledHeightPx": 126,
+      "uniformScale": 0.3058252427184466,
+      "sourceCropRgbSha256": "62e7a06f47a56dd8774ba439471969dae353bbe6a56b31b62e0e1dbfe155c28f"
+    },
+    {
+      "id": "cover-02",
+      "clip": "p6",
+      "sourceFrame": 1860,
+      "fps": 30,
+      "crop": [
+        97,
+        38,
+        441,
+        478
+      ],
+      "flip": false,
+      "roll": 0,
+      "maskInstance": 1,
+      "sourceBounds": [
+        41,
+        34,
+        295,
+        433
+      ],
+      "leveledBounds": [
+        41,
+        34,
+        295,
+        433
+      ],
+      "sampledHeightPx": 128,
+      "uniformScale": 0.3208020050125313,
+      "sourceCropRgbSha256": "d993e52cfde0de144c507247c954d74295d6ec4314edb595c822913d627afee6"
+    },
+    {
+      "id": "lift-02",
+      "clip": "p11",
+      "sourceFrame": 3225,
+      "fps": 30,
+      "crop": [
+        268,
+        46,
+        515,
+        477
+      ],
+      "flip": true,
+      "roll": 0,
+      "maskInstance": 1,
+      "sourceBounds": [
+        49,
+        37,
+        212,
+        413
+      ],
+      "leveledBounds": [
+        35,
+        37,
+        198,
+        413
+      ],
+      "sampledHeightPx": 145,
+      "uniformScale": 0.38563829787234044,
+      "sourceCropRgbSha256": "fa1fa33deddc30b9a368b3a1322795577c771ceb82f9cdbd64083a0746a44342"
+    },
+    {
+      "id": "lift-03",
+      "clip": "p11",
+      "sourceFrame": 3228,
+      "fps": 30,
+      "crop": [
+        268,
+        46,
+        515,
+        477
+      ],
+      "flip": true,
+      "roll": 0,
+      "maskInstance": 1,
+      "sourceBounds": [
+        46,
+        41,
+        227,
+        411
+      ],
+      "leveledBounds": [
+        20,
+        41,
+        201,
+        411
+      ],
+      "sampledHeightPx": 145,
+      "uniformScale": 0.3918918918918919,
+      "sourceCropRgbSha256": "091886664c3db9ee7b64659993c3063dd7a4c5117f763d728ef9e6558c9cd01d"
+    },
+    {
+      "id": "guard-01",
+      "clip": "p6",
+      "sourceFrame": 1831,
+      "fps": 30,
+      "crop": [
+        0,
+        0,
+        490,
+        480
+      ],
+      "flip": false,
+      "roll": 0,
+      "maskInstance": 1,
+      "sourceBounds": [
+        41,
+        79,
+        348,
+        461
+      ],
+      "leveledBounds": [
+        41,
+        79,
+        348,
+        461
+      ],
+      "sampledHeightPx": 126,
+      "uniformScale": 0.3298429319371728,
+      "sourceCropRgbSha256": "05c827d9414c158bc45653776b0dcb9971376256fd74ee48f697e64892bc973b"
+    },
+    {
+      "id": "guard-03",
+      "clip": "p6",
+      "sourceFrame": 1837,
+      "fps": 30,
+      "crop": [
+        0,
+        0,
+        490,
+        480
+      ],
+      "flip": false,
+      "roll": 0,
+      "maskInstance": 1,
+      "sourceBounds": [
+        80,
+        91,
+        401,
+        480
+      ],
+      "leveledBounds": [
+        80,
+        91,
+        401,
+        480
+      ],
+      "sampledHeightPx": 124,
+      "uniformScale": 0.31876606683804626,
+      "sourceCropRgbSha256": "776ff85d9b9d2f1260cc20e89a711d7df5ce356376752b817e4c98ba2a6aa31f"
+    },
+    {
+      "id": "guard-06",
+      "clip": "p6",
+      "sourceFrame": 1849,
+      "fps": 30,
+      "crop": [
+        0,
+        0,
+        490,
+        480
+      ],
+      "flip": false,
+      "roll": 0,
+      "maskInstance": 1,
+      "sourceBounds": [
+        192,
+        93,
+        466,
+        480
+      ],
+      "leveledBounds": [
+        192,
+        93,
+        466,
+        480
+      ],
+      "sampledHeightPx": 128,
+      "uniformScale": 0.330749354005168,
+      "sourceCropRgbSha256": "6b7fa50bd7c20c5808a0fba498daa42f337ec50e78753495b80e11aa93bd2666"
+    }
+  ],
+  "clips": {
+    "p11": {
+      "url": "https://www.bilibili.com/video/BV1mq4y1b7yi/?p=11",
+      "sha256": "269dc8cfa6de60be9e90b215cf1572e484160d36b05b158d804fa6800c2ad516"
+    },
+    "p12": {
+      "url": "https://www.bilibili.com/video/BV1mq4y1b7yi/?p=12",
+      "sha256": "06d25966902201c9ce2b16bfac449f518b3432cdfff8d29a4ca14e3bcb2de9ab"
+    },
+    "p13": {
+      "url": "https://www.bilibili.com/video/BV1mq4y1b7yi/?p=13",
+      "sha256": "9fc40b3a1e2015cd7a1678317c9d6ee6e41ff950dffd726501bf4a32576236dc"
+    },
+    "p5": {
+      "url": "https://www.bilibili.com/video/BV1mq4y1b7yi/?p=5",
+      "sha256": "53ff37960ece43299d77118a814a0b1b26b6b545bfc9f0bb927e20dc5b018ca2"
+    },
+    "p6": {
+      "url": "https://www.bilibili.com/video/BV1mq4y1b7yi/?p=6",
+      "sha256": "a7c66d19cb6d7d93db34282fff0c4edb79c53e6db8dd950c6ff08e333cb8f8d5"
+    }
+  }
+}

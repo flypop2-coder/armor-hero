@@ -1,0 +1,1 @@
+package { import flash.media.Sound; public class JG_audio_swing_p5 extends Sound { public function JG_audio_swing_p5(){super();} } }

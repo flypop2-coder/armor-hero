@@ -1,0 +1,1 @@
+package { import flash.display.MovieClip; public class XLLobbyPortrait extends MovieClip { public function XLLobbyPortrait(){super();} } }

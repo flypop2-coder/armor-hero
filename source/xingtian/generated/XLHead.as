@@ -1,0 +1,1 @@
+package { import flash.display.MovieClip; public class XLHead extends MovieClip { public function XLHead(){super();} } }

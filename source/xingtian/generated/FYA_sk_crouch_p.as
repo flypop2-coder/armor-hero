@@ -1,0 +1,1 @@
+package { public dynamic class FYA_sk_crouch_p extends ArmorMeleeClip { public function FYA_sk_crouch_p(){super({"name": "sk_crouch_p", "frames": 17, "hit": 5, "activeFrames": 4, "damage": 42, "reach": 130, "step": 0, "advanceStep": 0, "combo": 1, "heavy": false, "chain": 17, "recovery": 17, "hitStop": 2});} } }

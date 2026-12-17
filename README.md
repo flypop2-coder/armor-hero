@@ -1,0 +1,51 @@
+# 铠甲勇士激斗传 · Armor Hero
+
+用浏览器玩横版动作游戏。电脑版支持键盘双人对战和合作闯关，手机版提供横屏触控。24 关战役中，每五关进入一次黑暗对决，最后一关迎战九只黑魔兽。
+
+![帝皇对战黑魔兽](build/taptap-store-0.135.7/游戏截图/03-帝皇对战黑魔兽.jpg)
+
+## 本地运行
+
+已含电脑版 **0.135.10**、手机网页版 **0.1.11** 的 SWF、音乐和 Ruffle 0.6.0 引擎。准备 Python 3.9 或更高版本，无需 Flash 插件或重新编译。
+
+```sh
+git clone https://github.com/flypop2-coder/armor-hero.git
+cd armor-hero
+python3 tools/serve.py
+```
+
+浏览器会打开 [版本选择页](http://127.0.0.1:61144/)。macOS 也可以双击 `启动游戏.command`。Windows 可将命令里的 `python3` 换成 `py -3`。停止服务时在终端按 Ctrl+C。
+
+- **电脑**　A / D 移动，J / K 攻击。详情见[使用说明](使用说明.txt)和[刑天四铠说明](刑天四铠说明.txt)。
+- **手机**　在可信的同一 Wi-Fi 下运行 `python3 手机版/tools/serve_mobile.py`，用手机打开终端显示的局域网地址。预览服务器会共享项目目录，使用后请关闭。详见[触屏说明](手机版/使用说明.txt)。
+
+## 开发与打包
+
+| 路径 | 内容 |
+| --- | --- |
+| `source/`、`手机版/source/` | 不同开发阶段的 ActionScript、战役逻辑、角色技能和触控适配 |
+| `runtime/`、`手机版/web/` | 网页播放器、音频、缓存、触屏和 Ruffle 引擎 |
+| `手机版/douyin/` | 抖音小游戏适配。发布自己的版本前请用 `手机版/tools/configure.py` 配置自己的 AppID 与 HTTPS 资源地址 |
+| `assets/`、`audio-assets/` | 角色图集、动作视频、音乐、分轨、音效和来源清单 |
+| `build/`、`手机版/web/assets/` | SWF 游戏包。当前版本路径见两个 HTML 入口 |
+| `tools/`、`tests/` | SWF 处理工具、素材处理脚本和回归测试 |
+
+在项目根目录运行 `python3 tools/package_web.py` 可将当前游戏打包到 `build/web-publish/`。该命令会重建输出目录，生成静态文件、gzip 副本和 SHA-256 清单。部署静态站点时只需使用这个目录。
+
+战斗脚本按版本在已有 SWF 上增量修改。各工具的输入、输出版本见脚本开头，历史脚本可能覆盖同版本文件。修改前建议另存副本。部分工具需要 JDK、JPEXS FFDec、Pillow、NumPy 或 SciPy。使用 FFDec 时按脚本参数传入 `--ffdec`，或为读取环境变量的脚本设置 `FFDEC_JAR`。
+
+使用 Node.js 在本地运行触控与画面测试。
+
+```sh
+node 手机版/tests/adapter-events.cjs
+node 手机版/tests/native-present.cjs
+```
+
+如需接入 TapTap 广告，请在加载 `runtime/taptap-ads.js` 前设置自己的 `window.armorAdUnitId`。
+
+## 许可与素材来源
+
+本项目原创部分使用 [Apache-2.0](LICENSE)。第三方内容沿用各自的许可和署名，详见 [NOTICE](NOTICE)。仓库包含原游戏、角色、影视原声和音乐等素材，未单独核实各项素材的再授权范围。
+
+- [Ruffle MIT](runtime/ruffle/LICENSE_MIT) · [Ruffle Apache-2.0](runtime/ruffle/LICENSE_APACHE)
+- [战斗音效来源](audio-assets/combat-v3/SOURCES.json) · [打击音效来源](audio-assets/combat-v4/SOURCES.json) · [帝皇原声说明](audio-assets/emperor-v5/README.md)

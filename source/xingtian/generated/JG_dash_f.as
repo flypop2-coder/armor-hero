@@ -1,0 +1,1 @@
+package { public dynamic class JG_dash_f extends DT_dash_f { public function JG_dash_f(){super();} } }

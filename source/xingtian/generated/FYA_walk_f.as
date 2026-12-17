@@ -1,0 +1,1 @@
+package { public dynamic class FYA_walk_f extends DT_walk_f { public function FYA_walk_f(){super();} } }

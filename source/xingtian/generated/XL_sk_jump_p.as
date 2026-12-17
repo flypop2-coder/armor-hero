@@ -1,0 +1,1 @@
+package { public dynamic class XL_sk_jump_p extends ArmorMeleeClip { public function XL_sk_jump_p(){super({"name": "sk_jump_p", "frames": 14, "hit": 5, "activeFrames": 4, "damage": 40, "reach": 130, "step": 0, "advanceStep": 0, "combo": 1, "heavy": false, "chain": 14, "recovery": 14, "hitStop": 2});} } }

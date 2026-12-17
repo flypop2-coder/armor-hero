@@ -1,0 +1,1221 @@
+{
+  "version": "0.130.3",
+  "sourceSwf": "build/armor-hero-tiger-palm-0.130.2.swf",
+  "sourceSha256": "fbf9782790e3bb8c6ad77548d6228d4ff17014baad11cf1ae810430d07f95d3a",
+  "generatedWith": "built-in image_gen",
+  "sourceAtlas": "assets/emperor-punch-v3/punch-atlas-original.png",
+  "sourceAtlasSha256": "fdc1df92cbc84221eb74516359bef2ff1dc3dce04314dc21bc9259ac3c1ff5ce",
+  "prompt": "assets/emperor-punch-v3/prompt.txt",
+  "referenceFiles": [
+    "assets/emperor-punch-v3/idle-reference.png",
+    "assets/emperor-punch-v3/walk-reference.png"
+  ],
+  "sampling": "original fixed scale; whole-figure nearest-neighbor; front sole registration; no bounding-height normalization",
+  "axis": [
+    80,
+    140
+  ],
+  "frontSole": [
+    114,
+    138
+  ],
+  "frames": [
+    {
+      "combo": 1,
+      "pose": 1,
+      "file": "assets/emperor-punch-v3/frames/p1-1.png",
+      "sha256": "39d2a8ae0deb1b225d2e1d52fb699d63ec218feb1ee9841bd3f945c30a45e9cd",
+      "size": [
+        180,
+        144
+      ],
+      "sourceCell": [
+        0,
+        0,
+        249,
+        252
+      ],
+      "crop": [
+        45,
+        14,
+        197,
+        234
+      ],
+      "sourceFrontSole": [
+        170.0,
+        231
+      ],
+      "wholeFigureScale": 0.5813953488372093,
+      "offset": [
+        41,
+        12
+      ]
+    },
+    {
+      "combo": 1,
+      "pose": 2,
+      "file": "assets/emperor-punch-v3/frames/p1-2.png",
+      "sha256": "c0f1e8a26cbc2f1ac70d6ed8862a551b714d6a387cef4077378531e17a0aac8f",
+      "size": [
+        180,
+        144
+      ],
+      "sourceCell": [
+        249,
+        0,
+        499,
+        252
+      ],
+      "crop": [
+        39,
+        16,
+        193,
+        234
+      ],
+      "sourceFrontSole": [
+        166.5,
+        231
+      ],
+      "wholeFigureScale": 0.5813953488372093,
+      "offset": [
+        40,
+        13
+      ]
+    },
+    {
+      "combo": 1,
+      "pose": 3,
+      "file": "assets/emperor-punch-v3/frames/p1-3.png",
+      "sha256": "cadaea81709cf520c17d97d230ae9ca6eab4e4d068efa0de1779082000ab315d",
+      "size": [
+        180,
+        144
+      ],
+      "sourceCell": [
+        499,
+        0,
+        748,
+        252
+      ],
+      "crop": [
+        31,
+        18,
+        212,
+        234
+      ],
+      "sourceFrontSole": [
+        160.0,
+        231
+      ],
+      "wholeFigureScale": 0.5813953488372093,
+      "offset": [
+        39,
+        14
+      ]
+    },
+    {
+      "combo": 1,
+      "pose": 4,
+      "file": "assets/emperor-punch-v3/frames/p1-4.png",
+      "sha256": "ec5cde41b70de7cb7e2d7e01dc19ac51579444965e0bef51a682d5418506e5e6",
+      "size": [
+        180,
+        144
+      ],
+      "sourceCell": [
+        748,
+        0,
+        998,
+        252
+      ],
+      "crop": [
+        30,
+        19,
+        191,
+        234
+      ],
+      "sourceFrontSole": [
+        163.5,
+        231
+      ],
+      "wholeFigureScale": 0.5813953488372093,
+      "offset": [
+        36,
+        15
+      ]
+    },
+    {
+      "combo": 1,
+      "pose": 5,
+      "file": "assets/emperor-punch-v3/frames/p1-5.png",
+      "sha256": "cf0c83b3f24fa30a07a325df575eb90fb15eb508b1a94c85d2105ebb245f8f45",
+      "size": [
+        180,
+        144
+      ],
+      "sourceCell": [
+        998,
+        0,
+        1247,
+        252
+      ],
+      "crop": [
+        42,
+        18,
+        191,
+        234
+      ],
+      "sourceFrontSole": [
+        165.0,
+        231
+      ],
+      "wholeFigureScale": 0.5813953488372093,
+      "offset": [
+        42,
+        14
+      ]
+    },
+    {
+      "combo": 2,
+      "pose": 1,
+      "file": "assets/emperor-punch-v3/frames/p2-1.png",
+      "sha256": "03b8777a709a0fffc0e209a84cec9d3710a6e33ef9cc2d8bea68d535cec45af9",
+      "size": [
+        180,
+        144
+      ],
+      "sourceCell": [
+        0,
+        252,
+        249,
+        504
+      ],
+      "crop": [
+        40,
+        22,
+        203,
+        238
+      ],
+      "sourceFrontSole": [
+        176.0,
+        235
+      ],
+      "wholeFigureScale": 0.5813953488372093,
+      "offset": [
+        35,
+        14
+      ]
+    },
+    {
+      "combo": 2,
+      "pose": 2,
+      "file": "assets/emperor-punch-v3/frames/p2-2.png",
+      "sha256": "302f18d180e1a7c1a86c8b1fade5467c743b93d22d08987a1fc0a96a92b33794",
+      "size": [
+        180,
+        144
+      ],
+      "sourceCell": [
+        249,
+        252,
+        499,
+        504
+      ],
+      "crop": [
+        37,
+        22,
+        200,
+        238
+      ],
+      "sourceFrontSole": [
+        173.0,
+        235
+      ],
+      "wholeFigureScale": 0.5813953488372093,
+      "offset": [
+        35,
+        14
+      ]
+    },
+    {
+      "combo": 2,
+      "pose": 3,
+      "file": "assets/emperor-punch-v3/frames/p2-3.png",
+      "sha256": "f0ff95d82f3be9fb1f659ee331a4503f15728ea7705f13dea591d42219200e0c",
+      "size": [
+        180,
+        144
+      ],
+      "sourceCell": [
+        499,
+        252,
+        748,
+        504
+      ],
+      "crop": [
+        28,
+        22,
+        216,
+        238
+      ],
+      "sourceFrontSole": [
+        168.0,
+        235
+      ],
+      "wholeFigureScale": 0.5813953488372093,
+      "offset": [
+        33,
+        14
+      ]
+    },
+    {
+      "combo": 2,
+      "pose": 4,
+      "file": "assets/emperor-punch-v3/frames/p2-4.png",
+      "sha256": "e535881386981c1cfd0c3cfbc1dcb1440e8dfea62309633731670c219f79e290",
+      "size": [
+        180,
+        144
+      ],
+      "sourceCell": [
+        748,
+        252,
+        998,
+        504
+      ],
+      "crop": [
+        30,
+        23,
+        192,
+        238
+      ],
+      "sourceFrontSole": [
+        164.5,
+        235
+      ],
+      "wholeFigureScale": 0.5813953488372093,
+      "offset": [
+        36,
+        15
+      ]
+    },
+    {
+      "combo": 2,
+      "pose": 5,
+      "file": "assets/emperor-punch-v3/frames/p2-5.png",
+      "sha256": "5bd17fe2241339041637686d2171732e0ca606e03839971629cdb2941e624df4",
+      "size": [
+        180,
+        144
+      ],
+      "sourceCell": [
+        998,
+        252,
+        1247,
+        504
+      ],
+      "crop": [
+        40,
+        23,
+        196,
+        238
+      ],
+      "sourceFrontSole": [
+        168.0,
+        235
+      ],
+      "wholeFigureScale": 0.5813953488372093,
+      "offset": [
+        40,
+        15
+      ]
+    },
+    {
+      "combo": 3,
+      "pose": 1,
+      "file": "assets/emperor-punch-v3/frames/p3-1.png",
+      "sha256": "0ae1176d264ae07a5a2df4a91fa91fcc3aabd23dff3b4b7a834f5f942cb02fc5",
+      "size": [
+        180,
+        144
+      ],
+      "sourceCell": [
+        0,
+        504,
+        249,
+        757
+      ],
+      "crop": [
+        40,
+        41,
+        202,
+        234
+      ],
+      "sourceFrontSole": [
+        174.5,
+        231
+      ],
+      "wholeFigureScale": 0.5813953488372093,
+      "offset": [
+        36,
+        28
+      ]
+    },
+    {
+      "combo": 3,
+      "pose": 2,
+      "file": "assets/emperor-punch-v3/frames/p3-2.png",
+      "sha256": "cec298efb277bf0991de285c1dc08bc551e3dc00f68947cb9a7f4baa2d78e250",
+      "size": [
+        180,
+        144
+      ],
+      "sourceCell": [
+        249,
+        504,
+        499,
+        757
+      ],
+      "crop": [
+        46,
+        26,
+        193,
+        234
+      ],
+      "sourceFrontSole": [
+        166.0,
+        231
+      ],
+      "wholeFigureScale": 0.5813953488372093,
+      "offset": [
+        44,
+        19
+      ]
+    },
+    {
+      "combo": 3,
+      "pose": 3,
+      "file": "assets/emperor-punch-v3/frames/p3-3.png",
+      "sha256": "d70bdcff92fb2f3526ab14e32e5eff2b5490e7caf74b3ce78863f39e73ab08ef",
+      "size": [
+        180,
+        144
+      ],
+      "sourceCell": [
+        499,
+        504,
+        748,
+        757
+      ],
+      "crop": [
+        36,
+        18,
+        183,
+        234
+      ],
+      "sourceFrontSole": [
+        156.0,
+        231
+      ],
+      "wholeFigureScale": 0.5813953488372093,
+      "offset": [
+        44,
+        14
+      ]
+    },
+    {
+      "combo": 3,
+      "pose": 4,
+      "file": "assets/emperor-punch-v3/frames/p3-4.png",
+      "sha256": "c1acfe5032251f7584519a55d2e437632c8a21562afdb5dbac14fca2557d7ed2",
+      "size": [
+        180,
+        144
+      ],
+      "sourceCell": [
+        748,
+        504,
+        998,
+        757
+      ],
+      "crop": [
+        35,
+        21,
+        190,
+        234
+      ],
+      "sourceFrontSole": [
+        162.5,
+        231
+      ],
+      "wholeFigureScale": 0.5813953488372093,
+      "offset": [
+        40,
+        16
+      ]
+    },
+    {
+      "combo": 3,
+      "pose": 5,
+      "file": "assets/emperor-punch-v3/frames/p3-5.png",
+      "sha256": "c6ccf06c6a74236ff934b96134be9f5c8a4253d8e83b92a4e5551b6b92e3c68a",
+      "size": [
+        180,
+        144
+      ],
+      "sourceCell": [
+        998,
+        504,
+        1247,
+        757
+      ],
+      "crop": [
+        41,
+        29,
+        190,
+        234
+      ],
+      "sourceFrontSole": [
+        163.0,
+        231
+      ],
+      "wholeFigureScale": 0.5813953488372093,
+      "offset": [
+        43,
+        21
+      ]
+    },
+    {
+      "combo": 4,
+      "pose": 1,
+      "file": "assets/emperor-punch-v3/frames/p4-1.png",
+      "sha256": "b2b7072026653494a51f5d6883104222870493f2c0b46820092233183d54d4f3",
+      "size": [
+        180,
+        144
+      ],
+      "sourceCell": [
+        0,
+        757,
+        249,
+        1009
+      ],
+      "crop": [
+        39,
+        25,
+        203,
+        226
+      ],
+      "sourceFrontSole": [
+        175.5,
+        223
+      ],
+      "wholeFigureScale": 0.5813953488372093,
+      "offset": [
+        35,
+        23
+      ]
+    },
+    {
+      "combo": 4,
+      "pose": 2,
+      "file": "assets/emperor-punch-v3/frames/p4-2.png",
+      "sha256": "b2ef29cfbb247f00e30c828df5b8c7b4e9304334371dccf4c56dc8ab4a7b0f19",
+      "size": [
+        180,
+        144
+      ],
+      "sourceCell": [
+        249,
+        757,
+        499,
+        1009
+      ],
+      "crop": [
+        41,
+        17,
+        200,
+        226
+      ],
+      "sourceFrontSole": [
+        173.0,
+        223
+      ],
+      "wholeFigureScale": 0.5813953488372093,
+      "offset": [
+        37,
+        18
+      ]
+    },
+    {
+      "combo": 4,
+      "pose": 3,
+      "file": "assets/emperor-punch-v3/frames/p4-3.png",
+      "sha256": "508935f69ede0d89310bf7d4d67c25e070db1d9ab2160248eaa14e39d2435043",
+      "size": [
+        180,
+        144
+      ],
+      "sourceCell": [
+        499,
+        757,
+        748,
+        1009
+      ],
+      "crop": [
+        29,
+        15,
+        188,
+        226
+      ],
+      "sourceFrontSole": [
+        160.5,
+        223
+      ],
+      "wholeFigureScale": 0.5813953488372093,
+      "offset": [
+        38,
+        17
+      ]
+    },
+    {
+      "combo": 4,
+      "pose": 4,
+      "file": "assets/emperor-punch-v3/frames/p4-4.png",
+      "sha256": "93383ee8313a612939a4e0f19d14c0c95b6f09f68df65d1b4a9cc7fa41aa1928",
+      "size": [
+        180,
+        144
+      ],
+      "sourceCell": [
+        748,
+        757,
+        998,
+        1009
+      ],
+      "crop": [
+        30,
+        16,
+        193,
+        226
+      ],
+      "sourceFrontSole": [
+        165.5,
+        223
+      ],
+      "wholeFigureScale": 0.5813953488372093,
+      "offset": [
+        35,
+        18
+      ]
+    },
+    {
+      "combo": 4,
+      "pose": 5,
+      "file": "assets/emperor-punch-v3/frames/p4-5.png",
+      "sha256": "e86e399bdb86ccc4f1ef990e35ff65513185001361ed57b402c1d82b8893b0cb",
+      "size": [
+        180,
+        144
+      ],
+      "sourceCell": [
+        998,
+        757,
+        1247,
+        1009
+      ],
+      "crop": [
+        40,
+        17,
+        196,
+        226
+      ],
+      "sourceFrontSole": [
+        168.0,
+        223
+      ],
+      "wholeFigureScale": 0.5813953488372093,
+      "offset": [
+        40,
+        18
+      ]
+    },
+    {
+      "combo": 5,
+      "pose": 1,
+      "file": "assets/emperor-punch-v3/frames/p5-1.png",
+      "sha256": "72bedc30f7e0d5cee706f06d1a291ebeffc2452d25b41d4bb002b70f354e0584",
+      "size": [
+        180,
+        144
+      ],
+      "sourceCell": [
+        0,
+        1009,
+        249,
+        1261
+      ],
+      "crop": [
+        28,
+        35,
+        209,
+        231
+      ],
+      "sourceFrontSole": [
+        181.5,
+        228
+      ],
+      "wholeFigureScale": 0.5813953488372093,
+      "offset": [
+        25,
+        26
+      ]
+    },
+    {
+      "combo": 5,
+      "pose": 2,
+      "file": "assets/emperor-punch-v3/frames/p5-2.png",
+      "sha256": "6e1a1d01976e70bc2a46372883adae7790bc61b3a45fc7ca391890c75ace0045",
+      "size": [
+        180,
+        144
+      ],
+      "sourceCell": [
+        249,
+        1009,
+        499,
+        1261
+      ],
+      "crop": [
+        16,
+        29,
+        208,
+        231
+      ],
+      "sourceFrontSole": [
+        179.0,
+        228
+      ],
+      "wholeFigureScale": 0.5813953488372093,
+      "offset": [
+        19,
+        22
+      ]
+    },
+    {
+      "combo": 5,
+      "pose": 3,
+      "file": "assets/emperor-punch-v3/frames/p5-3.png",
+      "sha256": "5d50074da0e0d03b9321a960f09e125faba1973c6896ebfb98abd3f8d5880de0",
+      "size": [
+        180,
+        144
+      ],
+      "sourceCell": [
+        499,
+        1009,
+        748,
+        1261
+      ],
+      "crop": [
+        3,
+        31,
+        216,
+        231
+      ],
+      "sourceFrontSole": [
+        177.5,
+        228
+      ],
+      "wholeFigureScale": 0.5813953488372093,
+      "offset": [
+        13,
+        23
+      ]
+    },
+    {
+      "combo": 5,
+      "pose": 4,
+      "file": "assets/emperor-punch-v3/frames/p5-4.png",
+      "sha256": "cc6c58eb0f3d3f548e2b2d68ac5722080d681b3b2ac727f98eded1e9037edd83",
+      "size": [
+        180,
+        144
+      ],
+      "sourceCell": [
+        748,
+        1009,
+        998,
+        1261
+      ],
+      "crop": [
+        15,
+        29,
+        202,
+        231
+      ],
+      "sourceFrontSole": [
+        173.5,
+        228
+      ],
+      "wholeFigureScale": 0.5813953488372093,
+      "offset": [
+        22,
+        22
+      ]
+    },
+    {
+      "combo": 5,
+      "pose": 5,
+      "file": "assets/emperor-punch-v3/frames/p5-5.png",
+      "sha256": "09dd11e9e234e049a529b33f5327992335788a16ba21e0fab72336f939fe557f",
+      "size": [
+        180,
+        144
+      ],
+      "sourceCell": [
+        998,
+        1009,
+        1247,
+        1261
+      ],
+      "crop": [
+        29,
+        28,
+        200,
+        231
+      ],
+      "sourceFrontSole": [
+        171.5,
+        228
+      ],
+      "wholeFigureScale": 0.5813953488372093,
+      "offset": [
+        31,
+        22
+      ]
+    }
+  ],
+  "actions": [
+    {
+      "name": "EM_sk_p1",
+      "frames": 11,
+      "combo": 1,
+      "advancing": false,
+      "timeline": [
+        {
+          "frame": 1,
+          "pose": 1,
+          "shape": 7939
+        },
+        {
+          "frame": 3,
+          "pose": 2,
+          "shape": 7941
+        },
+        {
+          "frame": 4,
+          "pose": 3,
+          "shape": 7943
+        },
+        {
+          "frame": 6,
+          "pose": 4,
+          "shape": 7945
+        },
+        {
+          "frame": 7,
+          "pose": 5,
+          "shape": 7947
+        },
+        {
+          "frame": 10,
+          "pose": "original idle",
+          "shape": 5897
+        }
+      ]
+    },
+    {
+      "name": "EM_sk_p2",
+      "frames": 11,
+      "combo": 2,
+      "advancing": false,
+      "timeline": [
+        {
+          "frame": 1,
+          "pose": 1,
+          "shape": 7949
+        },
+        {
+          "frame": 3,
+          "pose": 2,
+          "shape": 7951
+        },
+        {
+          "frame": 4,
+          "pose": 3,
+          "shape": 7953
+        },
+        {
+          "frame": 6,
+          "pose": 4,
+          "shape": 7955
+        },
+        {
+          "frame": 7,
+          "pose": 5,
+          "shape": 7957
+        },
+        {
+          "frame": 10,
+          "pose": "original idle",
+          "shape": 5897
+        }
+      ]
+    },
+    {
+      "name": "EM_sk_p3",
+      "frames": 12,
+      "combo": 3,
+      "advancing": false,
+      "timeline": [
+        {
+          "frame": 1,
+          "pose": 1,
+          "shape": 7959
+        },
+        {
+          "frame": 3,
+          "pose": 2,
+          "shape": 7961
+        },
+        {
+          "frame": 4,
+          "pose": 3,
+          "shape": 7963
+        },
+        {
+          "frame": 6,
+          "pose": 4,
+          "shape": 7965
+        },
+        {
+          "frame": 7,
+          "pose": 5,
+          "shape": 7967
+        },
+        {
+          "frame": 10,
+          "pose": "original idle",
+          "shape": 5897
+        }
+      ]
+    },
+    {
+      "name": "EM_sk_p4",
+      "frames": 12,
+      "combo": 4,
+      "advancing": false,
+      "timeline": [
+        {
+          "frame": 1,
+          "pose": 1,
+          "shape": 7969
+        },
+        {
+          "frame": 3,
+          "pose": 2,
+          "shape": 7971
+        },
+        {
+          "frame": 4,
+          "pose": 3,
+          "shape": 7973
+        },
+        {
+          "frame": 6,
+          "pose": 4,
+          "shape": 7975
+        },
+        {
+          "frame": 7,
+          "pose": 5,
+          "shape": 7977
+        },
+        {
+          "frame": 10,
+          "pose": "original idle",
+          "shape": 5897
+        }
+      ]
+    },
+    {
+      "name": "EM_sk_p5",
+      "frames": 13,
+      "combo": 5,
+      "advancing": false,
+      "timeline": [
+        {
+          "frame": 1,
+          "pose": 1,
+          "shape": 7979
+        },
+        {
+          "frame": 3,
+          "pose": 2,
+          "shape": 7981
+        },
+        {
+          "frame": 4,
+          "pose": 3,
+          "shape": 7983
+        },
+        {
+          "frame": 6,
+          "pose": 4,
+          "shape": 7985
+        },
+        {
+          "frame": 7,
+          "pose": 5,
+          "shape": 7987
+        },
+        {
+          "frame": 10,
+          "pose": "original idle",
+          "shape": 5897
+        }
+      ]
+    },
+    {
+      "name": "EM_sk_step_p",
+      "frames": 10,
+      "combo": 1,
+      "advancing": true,
+      "timeline": [
+        {
+          "frame": 1,
+          "pose": 1,
+          "shape": 7939
+        },
+        {
+          "frame": 3,
+          "pose": 2,
+          "shape": 7941
+        },
+        {
+          "frame": 4,
+          "pose": 3,
+          "shape": 7943
+        },
+        {
+          "frame": 6,
+          "pose": 4,
+          "shape": 7945
+        },
+        {
+          "frame": 7,
+          "pose": 5,
+          "shape": 7947
+        },
+        {
+          "frame": 10,
+          "pose": "original idle",
+          "shape": 5897
+        }
+      ]
+    },
+    {
+      "name": "EM_sk_step_p2",
+      "frames": 10,
+      "combo": 2,
+      "advancing": true,
+      "timeline": [
+        {
+          "frame": 1,
+          "pose": 1,
+          "shape": 7949
+        },
+        {
+          "frame": 3,
+          "pose": 2,
+          "shape": 7951
+        },
+        {
+          "frame": 4,
+          "pose": 3,
+          "shape": 7953
+        },
+        {
+          "frame": 6,
+          "pose": 4,
+          "shape": 7955
+        },
+        {
+          "frame": 7,
+          "pose": 5,
+          "shape": 7957
+        },
+        {
+          "frame": 10,
+          "pose": "original idle",
+          "shape": 5897
+        }
+      ]
+    },
+    {
+      "name": "EM_sk_step_p3",
+      "frames": 10,
+      "combo": 3,
+      "advancing": true,
+      "timeline": [
+        {
+          "frame": 1,
+          "pose": 1,
+          "shape": 7959
+        },
+        {
+          "frame": 3,
+          "pose": 2,
+          "shape": 7961
+        },
+        {
+          "frame": 4,
+          "pose": 3,
+          "shape": 7963
+        },
+        {
+          "frame": 6,
+          "pose": 4,
+          "shape": 7965
+        },
+        {
+          "frame": 7,
+          "pose": 5,
+          "shape": 7967
+        },
+        {
+          "frame": 10,
+          "pose": "original idle",
+          "shape": 5897
+        }
+      ]
+    },
+    {
+      "name": "EM_sk_step_p4",
+      "frames": 10,
+      "combo": 4,
+      "advancing": true,
+      "timeline": [
+        {
+          "frame": 1,
+          "pose": 1,
+          "shape": 7969
+        },
+        {
+          "frame": 3,
+          "pose": 2,
+          "shape": 7971
+        },
+        {
+          "frame": 4,
+          "pose": 3,
+          "shape": 7973
+        },
+        {
+          "frame": 6,
+          "pose": 4,
+          "shape": 7975
+        },
+        {
+          "frame": 7,
+          "pose": 5,
+          "shape": 7977
+        },
+        {
+          "frame": 10,
+          "pose": "original idle",
+          "shape": 5897
+        }
+      ]
+    },
+    {
+      "name": "EM_sk_step_p5",
+      "frames": 10,
+      "combo": 5,
+      "advancing": true,
+      "timeline": [
+        {
+          "frame": 1,
+          "pose": 1,
+          "shape": 7979
+        },
+        {
+          "frame": 3,
+          "pose": 2,
+          "shape": 7981
+        },
+        {
+          "frame": 4,
+          "pose": 3,
+          "shape": 7983
+        },
+        {
+          "frame": 6,
+          "pose": 4,
+          "shape": 7985
+        },
+        {
+          "frame": 7,
+          "pose": 5,
+          "shape": 7987
+        },
+        {
+          "frame": 10,
+          "pose": "original idle",
+          "shape": 5897
+        }
+      ]
+    }
+  ],
+  "colorAudit": {
+    "previous": {
+      "goldMedian": [
+        166.0,
+        131.0,
+        69.0
+      ],
+      "brightNeutralFraction": 0.05077835849352863,
+      "opaquePixels": 356648,
+      "goldDistanceToReferences": 35.563323804166565
+    },
+    "updated": {
+      "goldMedian": [
+        172.0,
+        141.0,
+        99.0
+      ],
+      "brightNeutralFraction": 0.1721454963670387,
+      "opaquePixels": 314757,
+      "goldDistanceToReferences": 12.599603168354152
+    },
+    "idle": {
+      "goldMedian": [
+        181.0,
+        152.0,
+        97.0
+      ],
+      "brightNeutralFraction": 0.16955307262569833,
+      "opaquePixels": 3580
+    },
+    "walk": {
+      "goldMedian": [
+        178.0,
+        149.0,
+        94.0
+      ],
+      "brightNeutralFraction": 0.15254237288135594,
+      "opaquePixels": 4130
+    }
+  }
+}

@@ -1,0 +1,1 @@
+package roleExt.FYA { import roleData.Data_FYA; import roleExt.DT.ActionFunc; public class Role_FYA extends XingtianRole { public function Role_FYA(){super();isHero=true;scale=1.2;preName="FYA";class_RoleData=Data_FYA;class_ActionFunc=ActionFunc;damageRate=1;vRate_x=1.62;vRate_y=1.3;} } }

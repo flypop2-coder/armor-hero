@@ -1,0 +1,264 @@
+{
+  "version": "mobile-0.1.4",
+  "baseVersion": "0.135.3",
+  "target": "douyin-mini-game",
+  "browserCompatibilityTestsPassed": true,
+  "douyinDeviceVerified": true,
+  "published": false,
+  "configurationRequired": [],
+  "codePackageBytes": 4161726,
+  "files": [
+    {
+      "file": "douyin/adapter.js",
+      "bytes": 15027,
+      "sha256": "931de04a3ace037f31c751a7b1327d175481abb6178d8c588384f4bd62e71855"
+    },
+    {
+      "file": "douyin/game.js",
+      "bytes": 7083,
+      "sha256": "5e9ab3b5a1f32bec4152b1a5eea28511361b225037e69d1fa8126bd58e6427a0"
+    },
+    {
+      "file": "douyin/game.json",
+      "bytes": 160,
+      "sha256": "3014a2a25825fc1eea7c040ca7ff0ee557bcae8873f824c0bb4b7609c1cb67b1"
+    },
+    {
+      "file": "douyin/project.config.json",
+      "bytes": 216,
+      "sha256": "072901e0adad058d6ecb65280b0ae77877c15d811cb5ed0bb9d111d10c437acb"
+    },
+    {
+      "file": "douyin/config.js",
+      "bytes": 127,
+      "sha256": "1d7ad0547523794b5706555cdceaabe95c0550125f4df7a7eff6e616b97bf2b8"
+    },
+    {
+      "file": "douyin/touch.js",
+      "bytes": 1972,
+      "sha256": "6bb96f479b780247c5379778b63216d836bfd57e6711b6aa0f8a071c42329bdb"
+    },
+    {
+      "file": "douyin/engine/core.js",
+      "bytes": 241622,
+      "sha256": "41d242817dc8373f52bf27c41787deb85e561535f936d2cf2fd20c10b19c1073"
+    },
+    {
+      "file": "douyin/engine/ruffle.wasm.br",
+      "bytes": 3882126,
+      "sha256": "c5f69cdf65b455cbc13386cd689160883aabd030fa553d2929d7d620be94e092"
+    },
+    {
+      "file": "douyin/engine/LICENSE_APACHE",
+      "bytes": 9723,
+      "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+    },
+    {
+      "file": "douyin/engine/LICENSE_MIT",
+      "bytes": 1097,
+      "sha256": "4de9338a7879c68e911742a7d691f0797ff1ef8d8a6fb978b0c711e258fe959c"
+    },
+    {
+      "file": "web/browser-host.js",
+      "bytes": 4915,
+      "sha256": "cbe4de2ff3a57282e31af490144d4572c17d756040c97a09eddcdfd77276b223"
+    },
+    {
+      "file": "web/index.html",
+      "bytes": 3199,
+      "sha256": "202c24b8cda300fbda5eff6ffefa69b49db18fbd342f63f8d26a3c2b8a1ac1ba"
+    },
+    {
+      "file": "web/mobile.bundle.js",
+      "bytes": 269193,
+      "sha256": "2dfa24f214a41be652c13e4a712d9d90a1d8af46e91f7c5957a16b130f46284f"
+    },
+    {
+      "file": "web/assets/armor-mobile.swf",
+      "bytes": 46037489,
+      "sha256": "ab5d853aba7990e40679f28238984b462c8754d51b64f09292d115711b251af4"
+    },
+    {
+      "file": "web/engine/ruffle.wasm",
+      "bytes": 14310623,
+      "sha256": "adabc1696a2f1f95715ede6be0ac00a73364895c8e599039e60fef3b2f52efa4"
+    },
+    {
+      "file": "web/engine/LICENSE_APACHE",
+      "bytes": 9723,
+      "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+    },
+    {
+      "file": "web/engine/LICENSE_MIT",
+      "bytes": 1097,
+      "sha256": "4de9338a7879c68e911742a7d691f0797ff1ef8d8a6fb978b0c711e258fe959c"
+    },
+    {
+      "file": "source/core-prefix.js.inc",
+      "bytes": 1025,
+      "sha256": "d37b51118da660c32f06da24e6acbe738e1e1411645d22a0e67404c44e737782"
+    },
+    {
+      "file": "source/DarkCampaign.as",
+      "bytes": 29553,
+      "sha256": "0e5d6049ba2bb9c64d47c3f3d654b549d1bcb6b754896f4cdd130279c3ad1dd3"
+    },
+    {
+      "file": "source/ArmorRoot.as",
+      "bytes": 113459,
+      "sha256": "e93fb82bd42f534fb2b5658ee8422afa2be161f381a71199d51b557e2ecc51e5"
+    },
+    {
+      "file": "source/ArmorBackdrop.as",
+      "bytes": 5374,
+      "sha256": "60f14546427a09f15e99491f3c5c93d5562e44d10f1e9a6a312181e256599578"
+    },
+    {
+      "file": "source/mobile-controls.as.inc",
+      "bytes": 6472,
+      "sha256": "d83204ee444003211195791b50c93a38d788c612ca262c78d9930696b17c94e7"
+    },
+    {
+      "file": "source/ArmorArena.as",
+      "bytes": 3131,
+      "sha256": "4576fa5fd100545d02c97f6a9d745b23643fdfe34a48866cf5e3e947566236f9"
+    },
+    {
+      "file": "source/_core/_func/CheckEdge.as",
+      "bytes": 1083,
+      "sha256": "766a9a3af2bdb694572777d83119bd1bdbfcda51c6cba5a983515e7d7e5096b8"
+    },
+    {
+      "file": "tools/serve_mobile.py",
+      "bytes": 981,
+      "sha256": "4379b2508e55825c31131387d4b039f2c8e0cbbcdaaf04816aa5473b5cd532f9"
+    },
+    {
+      "file": "tools/build_engine.py",
+      "bytes": 1849,
+      "sha256": "6b541435389ba20ec50fc20e10be0ed39cc8408e6297192142274f123cad6f56"
+    },
+    {
+      "file": "tools/configure.py",
+      "bytes": 1024,
+      "sha256": "08e1bc5b0ac8bfca9222805bb86a3c611b92593fba988d05521963d3da0e265d"
+    },
+    {
+      "file": "tools/bundle_web.py",
+      "bytes": 985,
+      "sha256": "0cdf5030251f19cd925e91fae75393129b2629e2e67744c2e4f2d7aaeaa4caa8"
+    },
+    {
+      "file": "tools/build_mobile.py",
+      "bytes": 2637,
+      "sha256": "97f535480eb89bd6cf11c3bfbee57a1f3986bf9d10189c0e5eda1cb0173df0ac"
+    },
+    {
+      "file": "tests/mobile.cjs",
+      "bytes": 4633,
+      "sha256": "9657c3c8404bf89331b0afded5382a6136831272d7f65b7bd874865e295c2791"
+    },
+    {
+      "file": "tests/boot.cjs",
+      "bytes": 2143,
+      "sha256": "22c98275e371f25e0d5fa5499f411ef7d6a303e17ddf3c8e0900305f594b09f9"
+    },
+    {
+      "file": "使用说明.txt",
+      "bytes": 5678,
+      "sha256": "cfe21da94e728f51cf87a4c6225f06fefa0c615f87090c8fb6b697db18d64f77"
+    },
+    {
+      "file": "web/assets/armor-mobile-web-0.1.3-r2.swf",
+      "bytes": 34015552,
+      "sha256": "108d70c2dd4ea8f858ec4fd8737197646f6659410a78968304a21cd3555a1a38"
+    },
+    {
+      "file": "douyin/native-present.js",
+      "bytes": 2574,
+      "sha256": "bf2dca47778727a3e6f42bfa945084cf6c2634dbd2bef985f57aa41c136e8360"
+    },
+    {
+      "file": "tests/native-present.cjs",
+      "bytes": 2068,
+      "sha256": "6aee168cf93ae6068a6b8c55b42a2d0ca1bd2fcdf03df46c5a9f566420df62f4"
+    },
+    {
+      "file": "tests/adapter-events.cjs",
+      "bytes": 979,
+      "sha256": "198e927ea39ee1f0c5c6e368d73ce909f0b27b0026d40534e3eab297f97746c7"
+    },
+    {
+      "file": "tools/stage_douyin.cjs",
+      "bytes": 777,
+      "sha256": "bd5e660239ca5322a53e5658e28e782455ce4484b098e26893008a64f95c59e4"
+    },
+    {
+      "file": "tools/package.json",
+      "bytes": 147,
+      "sha256": "2fa435d2387f81b48c2989b3b71452af840b5e8c94b670618f18444b11eccb7e"
+    },
+    {
+      "file": "web/assets/armor-mobile-web-0.1.4.swf",
+      "bytes": 34016508,
+      "sha256": "2f0ae26e845e21a0f1083887053c9806d03cadaec48b3b404b3ddf3c83b956f6"
+    },
+    {
+      "file": "web/assets/armor-mobile-web-0.1.4-r2.swf",
+      "bytes": 34017763,
+      "sha256": "b0620e2393a27fd38bd762174d27190f7b75fa53fce2549046fa3000d18dd371"
+    },
+    {
+      "file": "web/assets/armor-mobile-web-0.1.7.swf",
+      "bytes": 34023616,
+      "sha256": "238196908f4432d0cbc6399a46b06acd656d65bc1ed0a52333054186c59aac3a"
+    },
+    {
+      "file": "web/assets/armor-mobile-web-0.1.8.swf",
+      "bytes": 34023858,
+      "sha256": "a10b3e899cd15383e5004f1da0f8d0be30df844aeb1e433f4f7805b65abefca0"
+    },
+    {
+      "file": "web/assets/armor-mobile-web-0.1.9.swf",
+      "bytes": 34904276,
+      "sha256": "f36c287883a2ba986462f4ee0cdaf7dad1849344173a0b0b03778f86525ee9a6"
+    },
+    {
+      "file": "web/assets/armor-mobile-web-0.1.10.swf",
+      "bytes": 34736838,
+      "sha256": "30f0670238e3d53a0ddc2f07e4cf874a4ecdd1552530d452ff79c5e1b9cb52c5"
+    },
+    {
+      "file": "web/assets/armor-mobile-web-0.1.11.swf",
+      "bytes": 35745153,
+      "sha256": "28d435eaaa68ee20da50f05c32e1f538cfb35a548613f39ee9db2eb41171781f"
+    }
+  ],
+  "deviceBrowserTest": {
+    "model": "25053RT47C",
+    "report": "qa/device-exit-longpress.json"
+  },
+  "douyinAdapterVersion": "0.1.27",
+  "douyinDeviceTest": {
+    "model": "25053RT47C",
+    "version": "0.1.27",
+    "report": "qa/douyin-device-verification.json",
+    "scope": "首页、选人、战斗、移动、技能、返回首页"
+  },
+  "performance": {
+    "sharedBackdropTexture": true,
+    "browserPixelRatioMax": 1.25,
+    "landscapeDirectionInsetCssPx": [
+      28,
+      44
+    ],
+    "safeAreaRespected": true,
+    "report": "../build/performance-qa/",
+    "verification": "../build/performance-qa/verification.json",
+    "orphanAnimationQueueCleanup": true
+  },
+  "localWebBuild": {
+    "version": "mobile-0.1.11",
+    "asset": "web/assets/armor-mobile-web-0.1.11.swf"
+  }
+}

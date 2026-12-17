@@ -1,0 +1,12 @@
+const assert=require('node:assert/strict');
+const {install}=require('../douyin/adapter');
+const tt={getSystemInfoSync:()=>({windowWidth:900,windowHeight:420,pixelRatio:3}),createCanvas:()=>({width:0,height:0,getContext(){return null;}})};
+const env=install(tt,{setTimeout,clearTimeout,setInterval,clearInterval,requestAnimationFrame:()=>1,cancelAnimationFrame(){}});
+const c=env.document.createElement('canvas');env.root.appendChild(c);
+const events=[];
+for(const type of ['pointerenter','pointermove','pointerdown','pointerup'])c.addEventListener(type,e=>events.push([type,e.offsetX,e.offsetY,e.button]));
+env.pointer('pointerdown',{identifier:0,clientX:125,clientY:350});
+env.pointer('pointerup',{identifier:0,clientX:125,clientY:350});
+assert.deepEqual(events.map(e=>e[0]),['pointerenter','pointermove','pointerdown','pointerup']);
+assert.ok(events.every(e=>e[1]===125&&e[2]===350&&e[3]===0));
+console.log('adapter-events: canvas entry and press/release coordinates passed');

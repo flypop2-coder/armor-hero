@@ -1,0 +1,1 @@
+package { import flash.media.Sound; public class JG_audio_swing_k4 extends Sound { public function JG_audio_swing_k4(){super();} } }

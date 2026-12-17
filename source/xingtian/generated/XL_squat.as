@@ -1,0 +1,1 @@
+package { public dynamic class XL_squat extends DT_squat { public function XL_squat(){super();} } }

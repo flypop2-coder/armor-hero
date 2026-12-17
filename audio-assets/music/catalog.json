@@ -1,0 +1,62 @@
+{
+  "version": "0.136.0",
+  "researched": "2026-11-15",
+  "scope": "仅保留刑天主题曲《不败的英雄》与帝皇专属《战斗—通往胜利》；原版游戏配乐由游戏内置。",
+  "audioBundled": true,
+  "tracks": [
+    {
+      "id": "xt-opening",
+      "title": "不败的英雄 · 主题曲",
+      "group": "xingtian",
+      "artist": "唐俊迪 / 张志林；作曲：安栋",
+      "status": "reference",
+      "note": "视频音轨提取版；刑天OSTOP  重置 无任何杂音。并非官方无损母带。",
+      "sources": [
+        {
+          "label": "本地音频实际来源视频",
+          "url": "https://www.bilibili.com/video/BV1QK4y1Y7am/?p=1"
+        },
+        {
+          "label": "主题曲发行入口 · 汽水音乐",
+          "url": "https://music.douyin.com/qishui/share/track?auto_play_bgm=1&track_id=7298922845929048066&zlink_id=Jhu7d"
+        },
+        {
+          "label": "曲目线索视频（社区整理，含截取及重制）",
+          "url": "https://www.bilibili.com/video/BV1QK4y1Y7am/?p=1"
+        }
+      ],
+      "file": "audio-assets/music/bundled/xt-video-01.m4a",
+      "duration": 113.856167,
+      "recording": "video-extract"
+    },
+    {
+      "id": "em-victory",
+      "title": "战斗—通往胜利",
+      "group": "emperor",
+      "artist": "陈致逸 · 电视剧《铠甲勇士》原声带（2009）",
+      "status": "original-release",
+      "note": "视频音轨提取版；铠甲勇士最燃神曲——战争-通往胜利。并非官方无损母带。",
+      "sources": [
+        {
+          "label": "本地音频实际来源视频",
+          "url": "https://www.bilibili.com/video/BV14J411e7es/?p=1"
+        },
+        {
+          "label": "YouTube · Yu-peng Music 官方艺人频道",
+          "url": "https://www.youtube.com/watch?v=6j12Y9uuAcw"
+        },
+        {
+          "label": "原版专辑发行页 · Qobuz",
+          "url": "https://www.qobuz.com/br-pt/album/-/ftf4vkchqfzxa"
+        },
+        {
+          "label": "原版专辑 · Apple Music",
+          "url": "https://music.apple.com/us/album/1695213253"
+        }
+      ],
+      "file": "audio-assets/music/bundled/em-victory.m4a",
+      "duration": 191.053424,
+      "recording": "video-extract"
+    }
+  ]
+}

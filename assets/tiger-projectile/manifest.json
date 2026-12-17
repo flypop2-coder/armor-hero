@@ -1,0 +1,234 @@
+{
+  "version": "0.130.1",
+  "sourceSwf": "build/armor-hero-emperor-combo-0.130.0.swf",
+  "sourceSha256": "c9084b260685cae412e5e4421a0aeb15df4fcae98d8f09c25b7fb2b6e69b18f3",
+  "sourceSymbol": "DT_canon_3",
+  "generatedWith": "built-in image_gen",
+  "sourceAtlas": "assets/tiger-projectile/projectile-atlas-original.png",
+  "sourceAtlasSha256": "73072f35ceaf268c97fc72eb5a95d04e377bed835c5942d69ba5afcec0999e25",
+  "standingReference": "assets/tiger-projectile/standing-reference.png",
+  "prompt": "assets/tiger-projectile/prompt.txt",
+  "sampling": "whole-frame nearest-neighbor; same 130-pixel native standing height; fixed front sole; no tween",
+  "axis": [
+    60,
+    140
+  ],
+  "frontSole": [
+    90,
+    140
+  ],
+  "frames": [
+    {
+      "pose": 1,
+      "timelineFrame": 1,
+      "file": "assets/tiger-projectile/frames/01.png",
+      "sha256": "1d78795364c6a0d20c2231925db6b8e24fe892a5dc2b8ec216f40cde757c5cea",
+      "sourceCell": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "crop": [
+        159,
+        54,
+        380,
+        441
+      ],
+      "sourceSole": [
+        336.0,
+        438
+      ],
+      "wholeFigureScale": 0.34120734908136485,
+      "offset": [
+        30,
+        9
+      ],
+      "size": [
+        144,
+        144
+      ]
+    },
+    {
+      "pose": 2,
+      "timelineFrame": 3,
+      "file": "assets/tiger-projectile/frames/02.png",
+      "sha256": "1902ee361f27bd08c12c48d4a140af5a42190fd1c0775eaa9c508e4fa68714d6",
+      "sourceCell": [
+        512,
+        0,
+        1024,
+        512
+      ],
+      "crop": [
+        144,
+        54,
+        368,
+        441
+      ],
+      "sourceSole": [
+        322.0,
+        438
+      ],
+      "wholeFigureScale": 0.34120734908136485,
+      "offset": [
+        29,
+        9
+      ],
+      "size": [
+        144,
+        144
+      ]
+    },
+    {
+      "pose": 3,
+      "timelineFrame": 5,
+      "file": "assets/tiger-projectile/frames/03.png",
+      "sha256": "b00c3b112586112a688bef854584f8972968783b6bb9eb76038c7db77dd02f00",
+      "sourceCell": [
+        1024,
+        0,
+        1536,
+        512
+      ],
+      "crop": [
+        134,
+        54,
+        368,
+        441
+      ],
+      "sourceSole": [
+        312.0,
+        438
+      ],
+      "wholeFigureScale": 0.34120734908136485,
+      "offset": [
+        29,
+        9
+      ],
+      "size": [
+        144,
+        144
+      ]
+    },
+    {
+      "pose": 4,
+      "timelineFrame": 7,
+      "file": "assets/tiger-projectile/frames/04.png",
+      "sha256": "9c52f533d7d38a26f547b63544beb8a0f05045a89a4c94124895ba5147f4de2f",
+      "sourceCell": [
+        0,
+        512,
+        512,
+        1024
+      ],
+      "crop": [
+        158,
+        54,
+        403,
+        441
+      ],
+      "sourceSole": [
+        337.0,
+        438
+      ],
+      "wholeFigureScale": 0.34120734908136485,
+      "offset": [
+        29,
+        9
+      ],
+      "size": [
+        144,
+        144
+      ]
+    },
+    {
+      "pose": 5,
+      "timelineFrame": 11,
+      "file": "assets/tiger-projectile/frames/05.png",
+      "sha256": "d094185912400118cbf65468abd4474543c028f6082bf70d224edbc90580c911",
+      "sourceCell": [
+        512,
+        512,
+        1024,
+        1024
+      ],
+      "crop": [
+        144,
+        54,
+        368,
+        441
+      ],
+      "sourceSole": [
+        322.0,
+        438
+      ],
+      "wholeFigureScale": 0.34120734908136485,
+      "offset": [
+        29,
+        9
+      ],
+      "size": [
+        144,
+        144
+      ]
+    },
+    {
+      "pose": 6,
+      "timelineFrame": 15,
+      "file": "assets/tiger-projectile/frames/06.png",
+      "sha256": "3507c19291fff822f810e4d16a4714aca22a5d81c0b37c928b2d9d5751bf2038",
+      "sourceCell": [
+        1024,
+        512,
+        1536,
+        1024
+      ],
+      "crop": [
+        138,
+        54,
+        356,
+        441
+      ],
+      "sourceSole": [
+        312.0,
+        438
+      ],
+      "wholeFigureScale": 0.34120734908136485,
+      "offset": [
+        31,
+        9
+      ],
+      "size": [
+        144,
+        144
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "frame": 1,
+      "shape": 7927
+    },
+    {
+      "frame": 3,
+      "shape": 7929
+    },
+    {
+      "frame": 5,
+      "shape": 7931
+    },
+    {
+      "frame": 7,
+      "shape": 7933
+    },
+    {
+      "frame": 11,
+      "shape": 7935
+    },
+    {
+      "frame": 15,
+      "shape": 7937
+    }
+  ]
+}

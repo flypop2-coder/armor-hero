@@ -1,0 +1,1 @@
+package { import flash.display.MovieClip; public class XTHead extends MovieClip { public function XTHead(){super();} } }

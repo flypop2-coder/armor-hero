@@ -1,0 +1,18 @@
+{
+  "version": "0.130.4",
+  "palette": {"saturation": 0.8, "gain": 1.04, "luma": [0.2126, 0.7152, 0.0722]},
+  "punchSources": [
+    {"combo": 1, "action": "EM_sk_k1", "windup": 2, "contact": 3, "recoil": 5, "recover": 6},
+    {"combo": 2, "action": "EM_sk_k2", "windup": 2, "contact": 3, "recoil": 5, "recover": 6},
+    {"combo": 3, "action": "EM_sk_k3", "windup": 2, "contact": 3, "recoil": 5, "recover": 6},
+    {"combo": 4, "action": "EM_sk_k4", "windup": 2, "contact": 4, "recoil": 6, "recover": 7},
+    {"combo": 5, "action": "EM_sk_k5", "windup": 2, "contact": 5, "recoil": 7, "recover": 8}
+  ],
+  "punchTimeline": [
+    {"frame": 1, "pose": "windup"},
+    {"frame": 4, "pose": "contact"},
+    {"frame": 6, "pose": "recoil"},
+    {"frame": 7, "pose": "recover"},
+    {"frame": 10, "pose": "idle"}
+  ]
+}

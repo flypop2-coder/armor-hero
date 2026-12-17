@@ -1,0 +1,13 @@
+*.swf binary
+*.wasm binary
+*.mp4 binary
+*.m4a binary
+*.mkv binary
+*.wav binary
+*.ogg binary
+*.flac binary
+*.br binary
+*.part* binary
+runtime/ruffle/** linguist-vendored
+手机版/douyin/engine/** linguist-vendored
+手机版/web/mobile.bundle.js linguist-generated

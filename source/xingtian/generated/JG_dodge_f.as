@@ -1,0 +1,1 @@
+package { public dynamic class JG_dodge_f extends DT_dodge_f { public function JG_dodge_f(){super();} } }

@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>铠甲勇士激斗传 · 0.135.10</title>
+<script src="runtime/asset-cache.js?v=3"></script>
+<script>
+const expandedGameUrl=window.armorAssetUrl('build/armor-hero-web-0.135.10.swf');
+// The preload and Ruffle share one request, once the binary cache is ready.
+window.armorAssetCacheReady.then(()=>{const preload=document.createElement('link');preload.rel='preload';preload.as='fetch';preload.crossOrigin='anonymous';preload.href=expandedGameUrl;document.head.appendChild(preload);});
+</script>
+<link rel="stylesheet" href="runtime/music-library.css?v=0.127.1">
+<link rel="stylesheet" href="runtime/taptap-ads.css?v=3">
+<style>
+html,body{width:100%;height:100%;margin:0;overflow:hidden;background:#000}
+*{box-sizing:border-box}
+#game-shell{width:100%;height:100vh;height:100dvh;display:grid;grid-template-rows:minmax(0,1fr) auto;background:#000}
+#game{position:relative;min-height:0;min-width:0;background:#000}
+ruffle-player{display:block;width:100%;height:100%}
+#game-toolbar{display:flex;align-items:center;justify-content:flex-end;gap:12px;min-height:48px;padding:7px max(14px,env(safe-area-inset-right)) 7px max(14px,env(safe-area-inset-left));border-top:1px solid #243c4e;background:#0d1923;color:#e4eef5;font:13px/1.4 system-ui,-apple-system,"PingFang SC",sans-serif}
+#game-toolbar[hidden]{display:none}
+#game-shell.is-fullscreen{grid-template-rows:minmax(0,1fr)}
+#fullscreen-button{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-width:108px;min-height:32px;padding:5px 13px;border:1px solid #54768e;border-radius:5px;background:#203b4f;color:#f2f7fc;font:inherit;cursor:pointer}
+#fullscreen-button:hover{background:#2d5069}
+#fullscreen-button:focus-visible{outline:2px solid #ffe0a0;outline-offset:2px}
+#fullscreen-button:disabled{opacity:.6;cursor:wait}
+#fullscreen-button svg{width:17px;height:17px;flex:none}
+#fullscreen-status{margin-right:auto;font-size:12px;color:#ffd69c}
+#game-shell:fullscreen,#game-shell:-webkit-full-screen{width:100vw;height:100vh;height:100dvh}
+@media(max-height:360px){#game-toolbar{min-height:38px;padding-top:4px;padding-bottom:4px}#fullscreen-button{min-height:28px}}
+.failed{position:absolute;inset:0;display:grid;place-items:center;padding:24px;color:#e3edf4;font:16px/1.6 system-ui,-apple-system,"PingFang SC",sans-serif;text-align:center}
+</style>
+<div id="game-shell">
+ <div id="game" aria-label="铠甲勇士激斗传游戏画面"></div>
+ <div id="game-toolbar" role="toolbar" aria-label="游戏窗口控制">
+  <a href="./" style="color:#f6d18f;text-decoration:none;white-space:nowrap">切换版本</a>
+  <span id="fullscreen-status" role="status" aria-live="polite"></span>
+  <button id="fullscreen-button" type="button" aria-controls="game-shell" aria-pressed="false" title="进入全屏">
+   <svg viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M7 2H2v5M13 2h5v5M2 13v5h5M18 13v5h-5"/></svg>
+   <span id="fullscreen-label">全屏</span>
+  </button>
+ </div>
+</div>
+<script src="runtime/game-shell.js?v=0.99.0-final"></script>
+<script src="runtime/audio-mixer.js?v=0.18.0"></script>
+<script src="runtime/music-library.js?v=0.136.0"></script>
+<script src="runtime/audio-session.js?v=0.134.1"></script>
+<script src="runtime/taptap-ads.js?v=3"></script>
+<script>
+window.RufflePlayer=window.RufflePlayer||{};
+window.RufflePlayer.config={publicPath:window.armorAssetUrl('runtime/ruffle/'),autoplay:'on',unmuteOverlay:'hidden',allowScriptAccess:true,deviceFontRenderer:'canvas',logLevel:'error',quality:'medium',showSwfDownload:false,backgroundExecutionMode:'mainThread'};
+const params=new URLSearchParams(location.search);
+window.addEventListener('DOMContentLoaded',async()=>{
+  const game=document.getElementById('game');
+  try{
+    await window.armorAssetCacheReady;
+    const p=RufflePlayer.newest().createPlayer();
+    window.player=p;
+    game.replaceChildren(p);
+    await p.ruffle().load({url:expandedGameUrl,parameters:{armorTest:params.has('test')?'1':'0'}});
+    window.armorMusic.attach(p);
+    window.armorAudioSession.attach(p);
+    window.armorTapTapAds.mount({
+      container: game,
+      call: (name, ...args) => p.ruffle().callExternalInterface(name, ...args),
+      musicFocus: focused => window.armorMusic.focus(focused),
+    });
+    if(params.has('boss')){
+      const ready=setInterval(()=>{
+        if(p.armorState){clearInterval(ready);p.ruffle().callExternalInterface('armorBossMenu');}
+      },150);
+    }
+  }catch(e){
+    const message=document.createElement('div');
+    message.className='failed';
+    message.textContent='游戏未能加载，请通过“启动游戏.command”打开。'+String(e);
+    game.replaceChildren(message);
+  }
+});
+</script><script src="runtime/ruffle/ruffle.js"></script>
+</html>

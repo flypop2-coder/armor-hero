@@ -1,0 +1,1 @@
+package { public dynamic class JG_turn extends DT_turn { public function JG_turn(){super();} } }

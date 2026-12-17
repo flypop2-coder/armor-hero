@@ -1,0 +1,79 @@
+{
+  "sourceSwf": "build/armor-hero-campaign-0.128.0.swf",
+  "sourceSha256": "286f1d6ac218b9315d60c45c526a269e1b6c8b8b119de8740cf53a121ba18250",
+  "sourceSymbol": "EM_sk_p1",
+  "boundsTwips": {
+    "xMin": -874,
+    "xMax": 1126,
+    "yMin": -2665,
+    "yMax": 61
+  },
+  "sourceFrameSequence": [
+    1,
+    1,
+    3,
+    4,
+    4,
+    6,
+    7,
+    9,
+    9
+  ],
+  "sampling": "native 1x raster; non-smoothed clipped bitmap; no tween",
+  "frames": [
+    {
+      "sourceFrame": 1,
+      "file": "assets/emperor-punch/frames/01.png",
+      "size": [
+        100,
+        137
+      ],
+      "sha256": "f4b019aafab747d41f92240f2cd999317f28a333ef637956d3282d0737695be2"
+    },
+    {
+      "sourceFrame": 3,
+      "file": "assets/emperor-punch/frames/03.png",
+      "size": [
+        100,
+        137
+      ],
+      "sha256": "5d5f652175906a4cac8c33f0e19e331d9a631c0e5f5b8ec528be7c6fcfa91baf"
+    },
+    {
+      "sourceFrame": 4,
+      "file": "assets/emperor-punch/frames/04.png",
+      "size": [
+        100,
+        137
+      ],
+      "sha256": "87beeaa7181dd60761c6894c166ce9a59444bb76ef37fb4bdc59c9662890eb22"
+    },
+    {
+      "sourceFrame": 6,
+      "file": "assets/emperor-punch/frames/06.png",
+      "size": [
+        100,
+        137
+      ],
+      "sha256": "ae65503ba1873d66e0d118b9e0643b25abedded5dd460f1e9b9e4a161fe6e6a8"
+    },
+    {
+      "sourceFrame": 7,
+      "file": "assets/emperor-punch/frames/07.png",
+      "size": [
+        100,
+        137
+      ],
+      "sha256": "3601f6c2ef0ade2ca81ffce3584c7b6b59c6180bfd99636a98b8a79fa6cb837d"
+    },
+    {
+      "sourceFrame": 9,
+      "file": "assets/emperor-punch/frames/09.png",
+      "size": [
+        100,
+        137
+      ],
+      "sha256": "f4b019aafab747d41f92240f2cd999317f28a333ef637956d3282d0737695be2"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "appid": "",
+  "projectname": "铠甲勇士手机版",
+  "description": "铠甲勇士触屏横版游戏",
+  "compileType": "game",
+  "setting": {
+    "es6": true,
+    "minified": true,
+    "urlCheck": true
+  }
+}

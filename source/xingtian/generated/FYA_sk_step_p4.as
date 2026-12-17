@@ -1,0 +1,1 @@
+package { public dynamic class FYA_sk_step_p4 extends ArmorMeleeClip { public function FYA_sk_step_p4(){super({"name": "飞影拳", "frames": 18, "hit": 5, "activeFrames": 4, "damage": 36, "reach": 112, "step": 4, "advanceStep": 27, "combo": 4, "heavy": false, "chain": 13, "recovery": 15, "hitStop": 2});} } }

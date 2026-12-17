@@ -1,0 +1,1 @@
+package { public dynamic class JG_stand extends ArmorIdleClip { public function JG_stand(){super();} } }

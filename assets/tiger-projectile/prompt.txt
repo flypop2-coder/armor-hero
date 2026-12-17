@@ -1,0 +1,22 @@
+Initial generation
+
+Use case: precise-object-edit
+Asset type: transparent pixel-art animation atlas for the existing Armor Hero game.
+Reference image 1 is the game's normal standing Earth Tiger Armor (地虎铠甲) and is the mandatory identity AND BODY PROPORTION master. Reference image 2 is the existing six-frame projectile release sequence; it is only a movement-order guide. Correct its smaller pointed head, skinny elongated legs and narrow torso to match image 1.
+Create exactly SIX full-body sprites in a strict 3-column by 2-row equally spaced atlas, read left to right then top to bottom. True transparent background, no floor, shadow, grid, text or effects. Every character faces screen RIGHT at the same three-quarter game camera as the references. Keep the existing orange tiger helmet with silver cheek/jaw surround and dark visor, broad orange/silver chest plates, BLUE circular shoulder emblems, black undersuit, silver segmented gauntlets, gold belt medallion, orange kneecaps, silver shin guards and silver boots.
+Match the STANDING reference's proportions: adult athletic build about 6.3–6.5 helmet heights, normal sized head and neck, substantial chest, thighs/calves of normal length and thickness, no giant long legs or tiny head. Crisp 2D pixel sprite shading, small hard color clusters, no blurred painting, no chibi proportions, no costume redesign. Body-part size, limb lengths, helmet size and camera scale must be IDENTICAL across all six cells. Only joint poses change, NOT scale.
+Frame 1: grounded preparation with relaxed slightly bent knees, torso nearly upright, right-facing forward hand near chest, rear fist at waist.
+Frame 2: gather energy with forward elbow bent and palm near lower chest; shift weight slightly onto rear leg, both boots planted.
+Frame 3: drive the forearm forward, palm moving to the right, shoulders rotate modestly, maintain normal adult body proportions.
+Frame 4: release the projectile with a straight forward arm and open palm facing right at LOWER CHEST height, other fist guards at waist. Palm center at roughly 40 percent of the standing height below the top of the helmet. Feet planted, subtle forward lean, no extravagant lunge, no ball or glow drawn into the sprite.
+Frame 5: retract the arm with bent elbow, settle hips over the planted feet.
+Frame 6: return toward the normal upright standing reference with both arms lowering. Same helmet/chest scale as the first frame.
+Registration: fixed camera, equal cell size. Center the belt in every cell; set soles on the same baseline within each cell. Entire body, raised fingers and boots fully inside the cell with generous transparent margins. Poses should be continuous, modest and believable for a fast 18-tick energy release. Preserve normal limb lengths during crouching instead of stretching the figure to a fixed bounding height. Keep color palette and detailed original armor silhouette. No extra weapons, no energy effects, no captions.
+
+Refinement (selected output)
+
+Edit target: image 1, the SIX-pose, 3-column 2-row Earth Tiger sprite sheet just generated. Image 2 is the unchanged in-game standing sprite as the mandatory adult body-proportion reference.
+Two precise corrections only:
+1. Remove EVERY bit of the black/gray/brown background, glow, light, vignette, floor/shadow and translucent mist. Deliver actual completely transparent RGBA pixels outside the six characters. No glow halos. The sprite silhouette must have a clean hard pixel-art edge. Keep black undersuit and dark armor pixels inside the character.
+2. The helmets on image 1 are too large. Reduce each whole helmet and face uniformly to 78 percent of its current size, centered at its neck attachment. Keep every head correctly joined to its neck, and keep the existing shoulder/body/leg scale and location. The normal adult figure should be roughly 6.3 helmet-heights tall, matching image 2, not a toy. Same helmet scale in all six cells; preserve identity and all costume details.
+Preserve exactly the six existing full-body poses and 3x2 grid and planted foot locations. Do not change the rest of the artwork, pose sizes, pixel style or colors. Frame 4 is lower-left open-palm release, with palm at lower chest height. Keep all limbs and every fingertip completely inside its cell. True transparent background. No text or frame borders.

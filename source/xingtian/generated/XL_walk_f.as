@@ -1,0 +1,1 @@
+package { public dynamic class XL_walk_f extends DT_walk_f { public function XL_walk_f(){super();} } }

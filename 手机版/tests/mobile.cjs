@@ -1,0 +1,24 @@
+const{chromium}=require(process.env.PLAYWRIGHT_MODULE);const fs=require('fs');
+(async()=>{const b=await chromium.launch({headless:true,channel:'chrome'}),p=await b.newPage({viewport:{width:844,height:390},deviceScaleFactor:2});const checks=[],errors=[];
+const check=(name,ok,detail)=>{checks.push({name,passed:!!ok,detail});if(!ok)throw Error(name+': '+JSON.stringify(detail));console.log('PASS',name)};
+const call=(name,...args)=>p.evaluate(({name,args})=>armorMobile.call(name,...args),{name,args});
+const touch=async(type,key,id)=>{await p.evaluate(({type,key,id})=>{const c=armorMobile.call('armorMobileState').controls.find(c=>c.key===key);if(!c)throw Error('No control '+key);deliverMobileTouch(type,{changedTouches:[{identifier:id,clientX:c.x+c.width/2,clientY:c.y+c.height/2}]});},{type,key,id});};
+p.on('pageerror',e=>errors.push(e.message));
+try{await p.goto('http://127.0.0.1:61144/手机版/web/?test');await p.waitForFunction(()=>window.armorMobile);await p.waitForTimeout(1200);
+await p.mouse.click(422,274);await p.waitForTimeout(700);check('native menu responds to touch', (await call('armorState')).page!=='[object MainMenuPage]',(await call('armorState')).page);
+await call('armorSelect',5,'story',1,1);await p.waitForFunction(()=>armorMobile.call('armorMobileState').controls.length===16);await call('armorTrainingClear');await call('armorTrainingCooldown',true);await p.waitForTimeout(250);
+const start=(await call('armorState')).p1.x;await touch('start',68,1);await p.waitForTimeout(350);const moved=(await call('armorState')).p1.x;check('right button moves Emperor',moved>start+10,{start,moved});
+await touch('start',74,2);await p.waitForTimeout(90);check('two fingers hold movement and attack',await p.evaluate(()=>armorMobile.controls.snapshot().keys.length===2));await touch('end',74,2);check('releasing attack keeps direction held',await p.evaluate(()=>armorMobile.controls.snapshot().keys.includes(68)));await touch('end',68,1);await p.waitForTimeout(650);const stopped=(await call('armorState')).p1.x;await p.waitForTimeout(250);check('release stops walking',Math.abs((await call('armorState')).p1.x-stopped)<1);
+await touch('start',65,3);await p.waitForTimeout(100);await p.evaluate(()=>deliverMobileTouch('hide',{}));check('hide clears fingers',await p.evaluate(()=>armorMobile.controls.snapshot().keys.length===0));await p.waitForTimeout(250);
+await touch('start',79,4);await touch('end',79,4);await p.waitForTimeout(100);check('five-gates button casts real skill',(await call('armorState')).effects.some(e=>e.slot===2));await p.waitForTimeout(1900);
+await touch('start',75,5);await p.waitForTimeout(700);check('holding K charges electric orb',(await call('armorState')).p1.melee?.chargeProgress>0);await touch('end',75,5);await p.waitForTimeout(200);check('releasing K launches projectile',(await call('armorState')).pulses.length>0);
+for(const [w,h] of [[932,430],[740,360],[390,844]]){await p.setViewportSize({width:w,height:h});await p.waitForTimeout(250);const m=await call('armorMobileState');check('buttons fit '+w+'x'+h,m.controls.every(c=>c.x>=0&&c.y>=0&&c.x+c.width<=w+1&&c.y+c.height<=h+1),m);}
+await p.setViewportSize({width:844,height:390});await p.waitForTimeout(300);const scene=await call('armorSceneAudit');check('background expands for long screen',scene.maps.some(m=>m.expanded&&m.surfaceWidth>660),scene.maps);
+await p.screenshot({path:'手机版/qa/mobile-final.png'});
+await touch('start',-2,9);check('exit waits for release',!!(await call('armorState')).p1);await p.evaluate(()=>deliverMobileTouch('hide',{}));check('cancelling exit does not leave battle',!!(await call('armorState')).p1);
+await touch('start',-2,10);await touch('end',-2,10);await p.waitForTimeout(250);check('exit returns to main menu',(await call('armorState')).page==='[object MainMenuPage]');
+check('touch surface shields canvas',await p.evaluate(()=>document.elementFromPoint(400,200).id==='touch-surface'));
+check('long press context menu is cancelled',await p.evaluate(()=>!document.getElementById('touch-surface').dispatchEvent(new Event('contextmenu',{bubbles:true,cancelable:true}))));
+check('native touch default is cancelled',await p.evaluate(()=>!document.getElementById('touch-surface').dispatchEvent(new Event('touchstart',{bubbles:true,cancelable:true}))));
+check('no JavaScript errors',!errors.length,errors);
+}catch(e){errors.push(e.stack);console.error(e.stack);process.exitCode=1;await p.screenshot({path:'手机版/qa/mobile-failure.png'});}finally{fs.writeFileSync('手机版/qa/mobile-verification.json',JSON.stringify({checks,errors,passed:!errors.length},null,2));await b.close();}})();

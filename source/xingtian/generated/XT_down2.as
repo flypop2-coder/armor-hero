@@ -1,0 +1,1 @@
+package { public dynamic class XT_down2 extends DT_down2 { public function XT_down2(){super();} } }

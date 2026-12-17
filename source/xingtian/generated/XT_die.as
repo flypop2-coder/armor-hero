@@ -1,0 +1,1 @@
+package { public dynamic class XT_die extends DT_die { public function XT_die(){super();} } }

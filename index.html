@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#09121e">
+<title>铠甲勇士 · 选择游玩版本</title>
+<style>
+*{box-sizing:border-box}html{min-height:100%;background:#09121e}body{min-height:100vh;min-height:100svh;margin:0;display:grid;place-items:center;padding:30px max(24px,env(safe-area-inset-right)) 30px max(24px,env(safe-area-inset-left));color:#f5eee0;font-family:system-ui,-apple-system,"PingFang SC",sans-serif;background:radial-gradient(ellipse at 50% 0%,#263649 0,transparent 65%)}main{width:min(760px,100%);text-align:center}.eyebrow{color:#d4ae69;font-size:12px;letter-spacing:5px;margin:0 0 14px}h1{font-size:clamp(30px,6vw,48px);letter-spacing:4px;margin:0 0 10px}.subtitle{color:#afbac8;font-size:15px;margin:0 0 32px}.choices{display:grid;grid-template-columns:1fr 1fr;gap:18px}.choice{display:flex;flex-direction:column;align-items:center;gap:13px;padding:30px 18px;border:1px solid #536075;border-radius:16px;background:#152233;color:inherit;text-decoration:none;transition:background .15s,border-color .15s;touch-action:manipulation;-webkit-touch-callout:none;user-select:none}.choice:hover{background:#20334b;border-color:#d4ae69}.choice:focus-visible{outline:3px solid #ecc985;outline-offset:5px}.icon{width:48px;height:48px;color:#e8c080}.choice strong{font-size:21px}.choice span{font-size:13px;color:#bbc6d4;line-height:1.6}.hint{margin:24px 0 0;color:#8898aa;font-size:12px;line-height:1.8}@media(max-width:520px){.choices{grid-template-columns:1fr;gap:12px}.choice{padding:22px 16px;gap:10px}.icon{width:36px;height:36px}.subtitle{margin-bottom:24px}}@media(max-height:450px) and (orientation:landscape){body{padding-top:16px;padding-bottom:16px}.eyebrow{margin-bottom:5px}h1{font-size:28px}.subtitle{margin-bottom:16px}.choice{padding:15px;gap:8px}.icon{width:30px;height:30px}.hint{margin-top:12px}}
+</style>
+</head>
+<body>
+<main>
+<p class="eyebrow">ARMOR HERO</p>
+<h1>铠甲勇士 · 激斗传</h1>
+<p class="subtitle">选择你的游玩方式</p>
+<div class="choices">
+<a class="choice" id="mobile-choice" href="手机版/web/index.html">
+<svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="13" y="4" width="22" height="40" rx="5"/><path d="M20 9h8M21 38h6"/></svg>
+<strong>我是手机玩家</strong><span>触屏按钮操作 · 横屏畅玩</span></a>
+<a class="choice" id="desktop-choice" href="desktop.html">
+<svg class="icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="7" width="40" height="28" rx="3"/><path d="M4 29h40M24 35v7M15 42h18"/></svg>
+<strong>我是电脑玩家</strong><span>键盘操作 · 大屏战斗</span></a>
+</div>
+<p class="hint">进入后可点击“切换版本”返回这里<br>游戏使用匿名标识统计玩家数量与对局活跃情况</p>
+</main>
+<script>
+// Preserve explicit testing shortcuts without loading either game on this page.
+const incoming=new URLSearchParams(location.search);
+for(const link of document.querySelectorAll('.choice')){
+ const url=new URL(link.href);for(const key of ['test','boss'])if(incoming.has(key))url.searchParams.set(key,incoming.get(key));link.href=url.href;
+}
+</script>
+</body>
+</html>

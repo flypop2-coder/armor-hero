@@ -1,0 +1,51 @@
+const fs=require('node:fs'),path=require('node:path');
+const {chromium}=require(process.env.PLAYWRIGHT_MODULE||'playwright');
+const out=path.resolve('build/auto-campaign-qa'),report={checks:[],armors:[],errors:[]};let b,p;
+function check(name,ok,detail){report.checks.push({name,passed:!!ok,detail});if(!ok)throw Error(name+': '+JSON.stringify(detail));}
+(async()=>{
+ b=await chromium.launch({headless:true,channel:'chrome'});p=await b.newPage({viewport:{width:960,height:720}});
+ p.on('pageerror',e=>report.errors.push(String(e)));p.on('console',m=>{if(m.type()==='error'&&!m.text().includes('404'))report.errors.push(m.text());});
+ const c=(n,...a)=>p.evaluate(([n,a])=>player.ruffle().callExternalInterface(n,...a),[n,a]),game=()=>c('armorState'),auto=()=>c('armorAutoState'),wait=ms=>p.waitForTimeout(ms);
+ const point=async(x,y)=>{const r=await p.locator('ruffle-player').boundingBox(),s=Math.min(r.width/660,r.height/460);await p.mouse.click(r.x+(r.width-660*s)/2+x*s,r.y+(r.height-460*s)/2+y*s);};
+ const start=async(index,mode='story',second=5)=>{await c('armorBack');await c('armorAutoCombat',1,false);await c('armorAutoCombat',2,false);await c('armorSelect',index,mode,second,1);await wait(700);await c('armorTrainingCooldown',false);await c('armorTrainingClear');await c('armorTestSetup');await c('armorTestPosition',220);await c('armorTestEnemyPosition',345);await point(500,400);};
+ const observe=async(ms,done)=>{const rows=[],end=Date.now()+ms;while(Date.now()<end){const g=await game(),a=await auto();rows.push({tick:g.tick,p1:g.p1,p2:g.p2,auto:a.players});if(done&&done(g,a))break;await wait(60);}return rows;};
+ await p.goto('http://127.0.0.1:61144/build/auto-campaign-qa/preview.html?test');await p.locator('#campaign-intro-close').click();await p.waitForFunction(()=>window.player?.armorAutoState,null,{timeout:60000});
+ check('new version loads',(await game()).version==='0.133.0');
+ await start(5);await c('armorTrainingOpen',true);await point(330,126);check('automatic battle tab opens',(await game()).testPanel.tab==='auto');
+ await point(150,291);let a=await auto();check('new UI button enables campaign mode',a.players[0].enabled&&a.players[0].mode==='campaign');
+ const tick=(await game()).tick;await wait(250);check('panel pauses the new mode',(await game()).tick===tick&&(await auto()).players[0].keys.length===0);await p.screenshot({path:path.join(out,'panel-solo.png')});
+ await point(560,84);await wait(900);check('closing the panel starts automatic attacks',(await auto()).players[0].attacks+(await auto()).players[0].skills>0);
+ await c('armorAutoCombat',2,true,'campaign');check('absent second player stays disabled',!(await auto()).players[1].enabled);
+ for(const [index,id] of ['YL','FY','DT','HX','XA','EM','XT','FYA','JG','XL'].entries()){
+  await start(index);const before=await auto(),s0=await game(),target=s0.p1.enemies[0];
+  await c('armorAutoCombat',1,true,'campaign');
+  const rows=await observe(12500,(g,a)=>a.players[0].attacks>before.players[0].attacks&&a.players[0].skills>before.players[0].skills&&g.p1.enemies.some(e=>e.name===target.name&&e.hp<e.maxHp));
+  const s=await game();a=(await auto()).players[0];const foe=s.p1.enemies.find(e=>e.name===target.name);
+  check(id+' mixes normals and skills',a.attacks>before.players[0].attacks&&a.skills>before.players[0].skills,a);
+  check(id+' causes actual enemy damage',!foe||foe.hp<foe.maxHp,{before:foe?.maxHp||target.hp,after:foe?.hp});
+  check(id+' sends no evasive input',a.evades===before.players[0].evades&&rows.every(v=>v.auto[0].keys.every(k=>![76,87,99,38].includes(k))),a.keys);
+  check(id+' respects energy costs',rows.every(v=>v.p1.energy>=0)&&a.lastSkill.energyBefore>=a.lastSkill.cost,a.lastSkill);
+  if(index>=6)check(id+' does not use escape or defensive slot 3',rows.every(v=>!v.auto[0].lastSkill||v.auto[0].lastSkill.tick<before.players[0].lastSkill?.tick||v.auto[0].lastSkill.slot!==3));
+  report.armors.push({id,attacks:a.attacks-before.players[0].attacks,skills:a.skills-before.players[0].skills,damage:(foe?.maxHp||target.hp)-(foe?.hp||0),lastSkill:a.lastSkill});console.log(id+' combat passed');
+ }
+ await start(3);await c('armorTestPosition',460);await c('armorTestEnemyPosition',190);await c('armorTestEnergy',0);await c('armorAutoCombat',1,true,'campaign');
+ let rows=await observe(5000,(g,a)=>g.p1.dir===-1&&a.players[0].lastAttack?.direction===-1);check('finds and attacks enemies behind',rows.at(-1).p1.dir===-1&&rows.at(-1).auto[0].lastAttack.direction===-1);
+ await p.keyboard.down('d');await wait(250);check('human movement temporarily takes over',(await auto()).players[0].status==='手动接管'&&(await auto()).players[0].keys.length===0);await p.keyboard.up('d');
+ await observe(3000,(_,a)=>a.players[0].status!=='手动接管');check('campaign resumes after manual input',(await auto()).players[0].enabled&&(await auto()).players[0].status!=='手动接管');
+ await c('armorTrainingOpen',true);const paused=await game();await wait(200);check('pause freezes position and releases keys',(await game()).p1.x===paused.p1.x&&(await auto()).players[0].keys.length===0);
+ await c('armorAutoCombat',1,false,'campaign');await c('armorTrainingOpen',false);await wait(650);check('stop button releases automated input',!(await auto()).players[0].enabled&&(await auto()).players[0].keys.length===0);
+ await start(5);await c('armorTrainingClear');await c('armorTestShadow',420,false);await c('armorTestPosition',250);await c('armorTestEnergy',0);const evades=(await auto()).players[0].evades;await c('armorAutoCombat',1,true,'campaign');await c('armorTestShadowAttack','chest');
+ rows=await observe(2200);check('boss telegraph does not trigger dodge or retreat mode',(await auto()).players[0].evades===evades&&rows.every(v=>v.auto[0].keys.every(k=>![76,87].includes(k))));
+ await start(5,'double',6);await c('armorTrainingRestore',2);await c('armorTestPosition',140,370,2);await c('armorAutoCombat',1,true,'campaign');await c('armorAutoCombat',2,true,'campaign');const initial=await auto();
+ await observe(4000,(_,a)=>a.players.every((x,i)=>x.attacks+x.skills>initial.players[i].attacks+initial.players[i].skills));a=await auto();
+ check('co-op players independently attack enemies',a.players.every((x,i)=>x.enabled&&x.mode==='campaign'&&x.attacks+x.skills>initial.players[i].attacks+initial.players[i].skills&&!['EM','XT'].includes(x.targetRole)),a.players);
+ await c('armorTrainingOpen',true);await point(330,126);await p.screenshot({path:path.join(out,'panel-coop.png')});await c('armorTrainingOpen',false);await c('armorAutoCombat',1,false,'campaign');check('stopping P1 leaves P2 active',!(await auto()).players[0].enabled&&(await auto()).players[1].enabled);
+ await c('armorBack');check('leaving the match stops campaign mode',(await auto()).players.every(x=>!x.enabled&&x.keys.length===0));
+ await start(5);await c('armorAutoCombat',1,true,'campaign');await point(646,445);await wait(400);check('native back button stops campaign mode',(await game()).page==='[object MainMenuPage]'&&(await auto()).players.every(x=>!x.enabled&&x.keys.length===0));
+ await start(2,'pk',5);await c('armorAutoCombat',1,true,'campaign');check('campaign mode is unavailable in versus',!(await auto()).players[0].enabled);
+ await c('armorTrainingOpen',true);await point(330,126);await p.screenshot({path:path.join(out,'panel-versus.png')});await c('armorTrainingOpen',false);await c('armorAutoCombat',1,true);check('legacy auto mode still works in versus',(await auto()).players[0].enabled&&(await auto()).players[0].mode==='battle');
+ await start(0);await c('armorTrainingClear');await c('armorTestPosition',250);await c('armorTestShadow',420,false);await c('armorTestEnergy',0);const legacyEvades=(await auto()).players[0].evades;await c('armorAutoCombat',1,true,'battle');await c('armorTestShadowAttack','chest');
+ await observe(3000,(_,a)=>a.players[0].evades>legacyEvades);check('ordinary auto mode still evades dangerous boss attacks',(await auto()).players[0].evades>legacyEvades);
+ await c('armorBack');await c('armorAutoCombat',1,false);await start(2);await c('armorAutoCombat',1,true,'campaign');await c('armorTestDamage',999999);await wait(300);check('death stops automatic campaign input',!(await auto()).players[0].enabled&&(await auto()).players[0].keys.length===0);
+ check('audio upgrade remains installed',(await c('armorAudioState')).combatRevision==='0.132.0');check('no runtime errors',report.errors.length===0,report.errors);report.passed=true;
+})().catch(async e=>{report.passed=false;report.failure=String(e);process.exitCode=1;console.error(e);if(p)try{report.state=await p.evaluate(()=>({game:player.ruffle().callExternalInterface('armorState'),auto:player.ruffle().callExternalInterface('armorAutoState'),campaign:player.ruffle().callExternalInterface('armorCampaignState')}));await p.screenshot({path:path.join(out,'combat-failure.png')});}catch{}}).finally(async()=>{fs.writeFileSync(path.join(out,'combat-tests.json'),JSON.stringify(report,null,2)+'\n');console.log(JSON.stringify({passed:report.passed,checks:report.checks.length,armors:report.armors.length,failure:report.failure,errors:report.errors}));if(b)await b.close();});

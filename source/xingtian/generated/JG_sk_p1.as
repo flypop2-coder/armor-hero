@@ -1,0 +1,1 @@
+package { public dynamic class JG_sk_p1 extends ArmorMeleeClip { public function JG_sk_p1(){super({"name": "金刚拳", "frames": 22, "hit": 9, "activeFrames": 4, "damage": 40, "reach": 112, "step": 4, "advanceStep": 18, "combo": 1, "heavy": false, "chain": 17, "recovery": 19, "hitStop": 3});} } }

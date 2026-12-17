@@ -1,0 +1,15 @@
+{
+  "mode": "built-in image_gen",
+  "transparent_background": true,
+  "assets": [
+    {
+      "file": "XL-helmet-v2.png",
+      "prompt": "Use case: precise-object-edit.\nAsset type: existing game pixel-art sprite atlas correction.\nInput image 1 is the EDIT TARGET: the 1536x1024 Shura armor sprite sheet, exactly 6 columns x 4 rows of 256x256 cells, 24 poses. Input image 2 is the authoritative COSTUME AND HELMET REFERENCE photo of 修罗铠甲 / Shura Armor from Armor Hero.\nEdit ONLY the helmet/head in EVERY ONE of the 24 poses to accurately match image 2. Preserve each original pose, position, head angle, body anatomy, silver black gold red armor colors, purple cape, weapons, hands, boots and adult proportions. Keep the entire sheet layout, exact canvas dimensions and each figure's foot baseline. The body should look unchanged at gameplay scale.\nHelmet corrections, applied consistently even to hurt/downed poses:\n- Remove the inaccurate elongated curved SILVER CRESCENT / scythe horn currently projecting from the skull.\n- Match the reference's compact, angular SILVER HELMET with a broad tapered upright central ridge and pointed top, gold incised detailing, and a GOLD V-shaped brow/crown whose two short sharp wings sweep upwards at the temples.\n- Clear small ROUND PURPLE FOREHEAD GEM in its gold/silver setting between the gold V wings. This round forehead detail is crucial, not a third eye painted red.\n- A narrow sharply angled RED eye visor band under the golden brow, visible as a crisp red slash following the helmet contour.\n- Below the red visor, the dark charcoal / gunmetal faceplate narrows to a pointed silver-edged chin, matching the photo. No mouth, no visible human face, no long beak.\nKeep helmet appropriately small for an adult armored fighter. Do not enlarge head relative to body. Preserve readable neck separation.\nStyle: exactly the reference atlas's fine arcade PIXEL ART, stepped pixel contour, limited clusters of metal highlights, no soft painterly rendering, no blur, no antialias smoothing. A genuinely transparent background is mandatory; preserve alpha. No checkerboard, gradient, ground shadow, text, grid, logos, extra figures, or effects.\nThe result must be the same 24 poses with corrected helmets, not a new arrangement or a character design sheet.",
+      "references": [
+        "../xingtian/pixel-sheets/XL.png",
+        "../xingtian/references/XL.jpg"
+      ]
+    }
+  ],
+  "helmetReference": "../../build/shura-refinement-qa/helmet-reference.png"
+}

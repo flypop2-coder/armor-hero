@@ -1,0 +1,1 @@
+package { public dynamic class JG_jump_far extends DT_jump_far { public function JG_jump_far(){super();} } }
