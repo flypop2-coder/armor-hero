@@ -34,11 +34,37 @@ python3 tools/serve.py
 
 战斗脚本按版本在已有 SWF 上增量修改。各工具的输入、输出版本见脚本开头，历史脚本可能覆盖同版本文件。修改前建议另存副本。部分工具需要 JDK、JPEXS FFDec、Pillow、NumPy 或 SciPy。使用 FFDec 时按脚本参数传入 `--ffdec`，或为读取环境变量的脚本设置 `FFDEC_JAR`。
 
+### 重建当前版本
+
+`tools/build_xingtian_arcade.py` 从仓库里的电脑版 0.135.9 和手机版 0.1.10 读取上一版时间轴，再导入 `assets/xingtian-arcade/` 中的动作帧。它会覆盖两个当前版本的 SWF，建议在干净的副本中运行。以下为 macOS / Linux 示例。
+
+```sh
+python3 -m venv .venv
+.venv/bin/python -m pip install numpy Pillow
+.venv/bin/python tools/build_xingtian_arcade.py
+git diff --exit-code -- build/armor-hero-web-0.135.10.swf 手机版/web/assets/armor-mobile-web-0.1.11.swf
+```
+
+若最后一条命令没有输出且退出码为 0，说明两个生成文件均与提交的版本一致。历史版本的构建与测试资料分散在 `build/` 下。仓库保留了各阶段 SWF、参考脚本、动作帧、音频及来源索引，省略本机记录、日志和重复打包产物。原始版本记录中的部分路径指向当时的测试输出。
+
+### 测试
+
 使用 Node.js 在本地运行触控与画面测试。
 
 ```sh
 node 手机版/tests/adapter-events.cjs
 node 手机版/tests/native-present.cjs
+```
+
+运行双端回归测试还需要 Chrome 和 Playwright。先启动本地服务，再在另一终端执行以下命令。激励视频测试使用模拟广告。
+
+```sh
+npm install --no-save --package-lock=false playwright
+export GAME_BASE=http://127.0.0.1:61144
+node tests/rewarded-ads.cjs
+node tests/rewarded-ads.cjs --mobile
+node tests/battle-flow.cjs
+node tests/battle-flow.cjs --mobile
 ```
 
 ## 推广视频
