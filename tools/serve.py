@@ -61,11 +61,11 @@ if __name__ == '__main__':
                 raise RuntimeError('端口已被其他程序使用')
         except Exception:
             raise SystemExit('游戏端口 61144 已被其他程序占用，请关闭占用该端口的程序后重试。')
-        print('游戏服务已在运行，正在打开 0.135.0：\n' + url, flush=True)
+        print('游戏服务已在运行，正在打开游戏：\n' + url, flush=True)
         webbrowser.open(url)
         raise SystemExit(0)
     url = f'http://127.0.0.1:{server.server_port}/'
-    print('铠甲勇士激斗传 · 帝皇巨大化技能 0.135.0\n' + url + '\n关闭此窗口可停止游戏服务。', flush=True)
+    print('铠甲勇士激斗传 · 电脑版与手机版\n' + url + '\n关闭此窗口可停止游戏服务。', flush=True)
     threading.Timer(.4, lambda: webbrowser.open(url)).start()
     try: server.serve_forever()
     except KeyboardInterrupt: pass

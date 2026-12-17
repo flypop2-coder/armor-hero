@@ -41,6 +41,14 @@ node 手机版/tests/adapter-events.cjs
 node 手机版/tests/native-present.cjs
 ```
 
+## 推广视频
+
+[推广视频素材剪辑](推广视频素材剪辑/) 中的三段对战视频可直接播放。完整解说版和男声解说版原本指向同一份 342,775,914 字节的 MP4。仓库以 8 个分卷保存这份视频，无转码。运行以下命令会校验 SHA-256 并恢复两个文件名。游玩无需执行这一步。
+
+```sh
+python3 tools/restore_video.py
+```
+
 如需接入 TapTap 广告，请在加载 `runtime/taptap-ads.js` 前设置自己的 `window.armorAdUnitId`。
 
 ## 许可与素材来源
